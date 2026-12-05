@@ -282,7 +282,7 @@ h2 { font-family: var(--serif); font-size: clamp(38px, 5vw, 68px); line-height: 
 .tl-toggle { margin-left: auto; color: var(--dim); font-size: 18px; transition: transform .35s var(--ease); }
 .tl-item.is-open .tl-toggle { transform: rotate(45deg); color: var(--accent); }
 .tl-body { max-height: 0; overflow: hidden; transition: max-height .45s var(--ease); }
-.tl-item.is-open .tl-body { max-height: 400px; }
+.tl-item.is-open .tl-body { max-height: 520px; }
 .tl-body-inner { padding: 4px 22px 22px; }
 .tl-body p { color: var(--muted); font-size: 14px; line-height: 1.75; margin: 0; }
 .tl-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
@@ -292,6 +292,85 @@ h2 { font-family: var(--serif); font-size: clamp(38px, 5vw, 68px); line-height: 
   color: var(--accent);
 }
 .tl-link:hover { text-decoration: underline; }
+
+/* ---------- 3D DIGITAL TWIN ---------- */
+.twin-feature {
+  display: grid; grid-template-columns: .86fr 1.14fr; margin-top: 56px;
+  border: 1px solid var(--border); border-radius: 18px; overflow: hidden;
+  background: var(--surface);
+}
+.twin-feature-copy { padding: clamp(26px, 3.5vw, 42px); border-right: 1px solid var(--border); }
+.twin-kicker {
+  display: inline-flex; align-items: center; gap: 8px; font-size: 10px; font-weight: 700;
+  letter-spacing: .18em; color: var(--accent);
+}
+.twin-kicker i { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+.twin-feature-copy h3 { font-family: var(--serif); font-size: clamp(28px, 3.2vw, 42px); line-height: 1.12; margin: 20px 0 0; }
+.twin-feature-copy h3 em { color: var(--accent); }
+.twin-feature-copy > p { color: var(--muted); font-size: 14px; line-height: 1.75; margin: 20px 0 0; }
+.twin-channels { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 24px; }
+.twin-channels span {
+  font-size: 9px; font-weight: 600; letter-spacing: .12em; padding: 6px 9px;
+  border: 1px solid var(--border); border-radius: 100px; color: var(--muted);
+}
+.twin-credit { font-size: 11px !important; color: var(--dim) !important; margin-top: 22px !important; }
+
+.twin-feature-viewer { display: flex; flex-direction: column; min-width: 0; }
+.twin-stage {
+  position: relative; flex: 1; min-height: 400px; overflow: hidden; touch-action: none;
+  background: radial-gradient(ellipse at 55% 40%, rgba(255,255,255,.045), transparent 70%);
+}
+.twin-stage canvas { display: block; width: 100% !important; height: 100% !important; touch-action: none; }
+.twin-loading {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 12px;
+  font-size: 10px; font-weight: 600; letter-spacing: .18em; color: var(--dim);
+}
+.twin-spinner {
+  width: 13px; height: 13px; border-radius: 50%; border: 1px solid var(--border-strong);
+  border-top-color: var(--accent); animation: twin-spin 1s linear infinite;
+}
+@keyframes twin-spin { to { transform: rotate(360deg); } }
+.twin-stage.is-ready::after {
+  content: ''; position: absolute; left: 18px; bottom: 16px; width: 4px; height: 4px;
+  border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); pointer-events: none;
+}
+.twin-controls {
+  display: flex; flex-wrap: wrap; gap: 7px; padding: 16px 20px;
+  border-top: 1px solid var(--border);
+}
+.twin-controls button {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  font-size: 10px; font-weight: 600; letter-spacing: .08em; color: var(--muted);
+  padding: 8px 11px; border-radius: 100px; border: 1px solid var(--border);
+  background: transparent; transition: color .3s, border-color .3s, background .3s;
+}
+.twin-controls button span { font-size: 9px; letter-spacing: .1em; }
+.twin-controls button:hover { color: var(--text); border-color: var(--border-strong); }
+.twin-controls button.on {
+  color: var(--text); border-color: var(--accent); background: var(--accent-soft);
+}
+.twin-controls button.on::before {
+  content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--accent);
+}
+.twin-controls button.playing::before { animation: twin-pulse 1.4s ease-in-out infinite; }
+@keyframes twin-pulse { 50% { opacity: .25; transform: scale(.7); } }
+.twin-hint {
+  margin: 0; padding: 0 20px 16px; font-size: 9px; letter-spacing: .16em; color: var(--dim);
+}
+.twin-hint span { color: var(--accent); margin: 0 4px; }
+@media (max-width: 900px) {
+  .twin-feature { grid-template-columns: 1fr; }
+  .twin-feature-copy { border-right: 0; border-bottom: 1px solid var(--border); }
+  .twin-stage { min-height: 320px; }
+}
+@media (max-width: 520px) {
+  .twin-controls { padding: 12px; }
+  .twin-controls button { padding: 7px 9px; }
+  .twin-controls button span { display: none; }
+  .twin-controls button::after {
+    content: attr(data-short); font-size: 9px; font-weight: 600; letter-spacing: .1em; color: inherit;
+  }
+}
 
 /* ---------- CAPABILITIES ---------- */
 .cap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }

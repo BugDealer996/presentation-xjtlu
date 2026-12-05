@@ -183,6 +183,33 @@
     <div class="timeline" id="timeline">
       <!-- rendered by js/ui/timeline.js -->
     </div>
+
+    <!-- The real delivered Blender model, rendered live from its GLB -->
+    <div class="twin-feature reveal" id="twinFeature">
+      <div class="twin-feature-copy">
+        <span class="twin-kicker"><i></i> THE MODEL, NOT A MOCK-UP</span>
+        <h3>Six axes. One machine.<br><em>Your hands.</em></h3>
+        <p>This is the actual digital-twin model delivered for a bucket-wheel reclaimer — bound to travel, slew, luff, wheel, belt and tripper. Drag to orbit it, switch camera presets, or run a mechanism to see how the binding keeps the animation faithful to the real machine.</p>
+        <div class="twin-channels">
+          <span>TRAVEL</span><span>SLEW</span><span>LUFF</span><span>WHEEL</span><span>BELT</span><span>TRIPPER</span>
+        </div>
+        <p class="twin-credit">Blender → GLB → three.js · node-binding spec delivered for the client’s FStudio 3D component.</p>
+      </div>
+
+      <div class="twin-feature-viewer">
+        <div class="twin-stage" id="twinStage" aria-label="Interactive 3D model of a bucket-wheel reclaimer">
+          <div class="twin-loading" id="twinLoading"><span class="twin-spinner" aria-hidden="true"></span> LOADING 3D MODEL…</div>
+        </div>
+        <div class="twin-controls" id="twinControls" role="group" aria-label="3D model views and motion demos">
+          <button type="button" class="on" data-view="0" data-short="ALL" aria-pressed="true">01 <span>OVERVIEW</span></button>
+          <button type="button" data-view="1" data-short="WHEEL" aria-pressed="false">02 <span>BUCKET WHEEL</span></button>
+          <button type="button" data-view="2" data-short="SIDE" aria-pressed="false">03 <span>SIDE VIEW</span></button>
+          <button type="button" data-demo="slew" data-short="SLEW" aria-pressed="false">04 <span>SLEW DEMO</span></button>
+          <button type="button" data-demo="luff" data-short="LUFF" aria-pressed="false">05 <span>LUFF DEMO</span></button>
+        </div>
+        <p class="twin-hint">DRAG TO ROTATE <span>·</span> CLICK A MODE TO INSPECT</p>
+      </div>
+    </div>
   </section>
 
   <!-- CAPABILITIES -->
@@ -239,6 +266,14 @@
   <a href="#top">Back to top ↑</a>
 </footer>
 
+<script type="importmap">
+{
+  "imports": {
+    "three": "./js/vendor/three.module.min.js",
+    "three/addons/": "./js/vendor/addons/"
+  }
+}
+</script>
 <script type="module" src="js/main.js"></script>
 </body>
 </html>

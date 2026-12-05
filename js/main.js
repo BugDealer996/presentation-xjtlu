@@ -5,6 +5,7 @@ import { createPixelTemperature } from './core/pixel-temperature.js';
 import { createProbe } from './ui/probe.js';
 import { createCompareSlider } from './ui/compare.js';
 import { createTimeline } from './ui/timeline.js';
+import { createTwin3D } from './ui/twin3d.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -125,4 +126,9 @@ createCompareSlider({
   handle: $('compareHandle')
 });
 createTimeline($('timeline'));
+createTwin3D({
+  stage: $('twinStage'),
+  loading: $('twinLoading'),
+  controlsRoot: $('twinControls')
+});
 initProbe();

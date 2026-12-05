@@ -8,7 +8,8 @@ export const roles = [
     role: 'Digital Twin Developer',
     org: 'Changsha University of Science & Technology · Bucket-wheel Reclaimer',
     detail: 'Built a digital-twin HMI binding a 3D model to six motion channels — travel, slew, luff, wheel, belt and tripper — and audited axes and limits so the animation matched the real machine. Delivered the node-binding spec and Blender model for the client’s FStudio component.',
-    tags: ['3D / HMI', 'Blender', 'FStudio', 'Systems audit']
+    tags: ['3D / HMI', 'Blender', 'FStudio', 'Systems audit'],
+    link: { label: 'Explore the 3D model', href: '#twinFeature' }
   },
   {
     date: '2026.09 — 2026.12',
