@@ -25,6 +25,7 @@
     <a href="#project">Project</a>
     <a href="#pipeline">How it works</a>
     <a href="#experience">Experience</a>
+    <a href="#work">Work</a>
     <a href="#capabilities">Capabilities</a>
   </nav>
   <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
@@ -212,10 +213,22 @@
     </div>
   </section>
 
+  <!-- SELECTED WORK · GLASS CARDS -->
+  <section class="section" id="work">
+    <div class="section-head reveal">
+      <span class="num">05 <span>/</span> SELECTED WORK</span>
+      <h2>Projects behind<br><em>the keywords.</em></h2>
+      <p>Seven real pieces of work from the CV — course systems, tender models, flood terrain, edge hardware and the interactions that led here. Open a card to explore each one.</p>
+    </div>
+    <div class="work-grid" id="workGrid">
+      <!-- rendered by js/ui/work-gallery.js -->
+    </div>
+  </section>
+
   <!-- CAPABILITIES -->
   <section class="section" id="capabilities">
     <div class="section-head reveal">
-      <span class="num">05 <span>/</span> CAPABILITIES</span>
+      <span class="num">06 <span>/</span> CAPABILITIES</span>
       <h2>The stack<br><em>behind the story.</em></h2>
       <p>Drawn from real coursework, jobs and field work — not a keyword list.</p>
     </div>
@@ -243,7 +256,7 @@
   <!-- CONTACT -->
   <section class="section contact" id="contact">
     <div class="contact-inner reveal">
-      <span class="num">06 <span>/</span> CONTACT</span>
+      <span class="num">07 <span>/</span> CONTACT</span>
       <h2>Have a problem<br><em>worth seeing clearly?</em></h2>
       <p>I'm looking for a 2027 role or a first pilot site — and I'm happiest where an image, a sensor and a decision need to meet. If that sounds like your challenge, let's talk.</p>
       <div class="contact-actions">
@@ -265,6 +278,29 @@
   <span>Suzhou, China · Built with AI · Imagery anonymised</span>
   <a href="#top">Back to top ↑</a>
 </footer>
+
+<!-- GLASS WORK DIALOG -->
+<div class="wg-overlay" id="workOverlay" aria-hidden="true">
+  <div class="wg-dialog" id="workDialog" role="dialog" aria-modal="true" aria-labelledby="wgTitle" tabindex="-1">
+    <button class="wg-close" type="button" aria-label="Close">×</button>
+    <div class="wg-head">
+      <span class="wg-kicker"></span>
+      <h2 class="wg-title" id="wgTitle"></h2>
+    </div>
+    <div class="wg-body">
+      <div class="wg-stage" aria-live="polite"></div>
+      <div class="wg-side">
+        <ul class="wg-list" role="group" aria-label="Views"></ul>
+        <div class="wg-detail">
+          <span class="wg-role"></span>
+          <p class="wg-text"></p>
+          <div class="wg-tags"></div>
+        </div>
+        <div class="wg-foot"><span>CLICK A VIEW TO INSPECT</span><span class="wg-count"></span></div>
+      </div>
+    </div>
+  </div>
+</div>
 
 <script type="importmap">
 {

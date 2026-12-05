@@ -6,6 +6,7 @@ import { createProbe } from './ui/probe.js';
 import { createCompareSlider } from './ui/compare.js';
 import { createTimeline } from './ui/timeline.js';
 import { createTwin3D } from './ui/twin3d.js';
+import { createWorkGallery } from './ui/work-gallery.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -130,5 +131,10 @@ createTwin3D({
   stage: $('twinStage'),
   loading: $('twinLoading'),
   controlsRoot: $('twinControls')
+});
+createWorkGallery({
+  grid: $('workGrid'),
+  overlay: $('workOverlay'),
+  dialog: $('workDialog')
 });
 initProbe();

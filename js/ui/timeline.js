@@ -21,7 +21,7 @@ export function createTimeline(root) {
         <div class="tl-body-inner">
           <p>${item.detail}</p>
           <div class="tl-tags">${item.tags.map((t) => `<span>${t}</span>`).join('')}</div>
-          ${item.link ? `<a class="tl-link" href="${item.link.href}">${item.link.label} <span aria-hidden="true">↗</span></a>` : ''}
+          ${item.link ? `<a class="tl-link" ${item.link.work ? `data-work-open="${item.link.work}"` : ''} href="${item.link.href}">${item.link.label} <span aria-hidden="true">↗</span></a>` : ''}
         </div>
       </div>
     `;
