@@ -1,1 +1,270 @@
-LyoqCiAqIFNlbGVjdGVkIHdvcmsg4oCUIHRoZSByZWFsIHByb2plY3RzIGJlaGluZCB0aGUgQ1YncyBnbGFzcyBjYXJkcy4KICogQ29weSBhbmQgaW1hZ2VyeSBjb21lIGZyb20gdGhlIGludGVyYWN0aXZlIENWOyBpbWFnZXMgYXJlIGxvY2FsIHdlYnAgZXhwb3J0cy4KICovCmV4cG9ydCBjb25zdCB3b3JrQ2FyZHMgPSBbCiAgewogICAgaWQ6ICd0d2luJywKICAgIGtpY2tlcjogJ0RJR0lUQUwgVFdJTiDCtyAyMDI2JywKICAgIHRpdGxlOiAnU2l4IGF4ZXMuIE9uZSBtYWNoaW5lLicsCiAgICBibHVyYjogJ1RoZSBhY3R1YWwgZGVsaXZlcmVkIEJsZW5kZXIgbW9kZWwgb2YgYSBidWNrZXQtd2hlZWwgcmVjbGFpbWVyLCBib3VuZCBsaXZlIHRvIHRyYXZlbCwgc2xldywgbHVmZiwgd2hlZWwsIGJlbHQgYW5kIHRyaXBwZXIuJywKICAgIGNvdmVyOiAnJywKICAgIHNjZW5lOiAndHdpbicsCiAgICB0YWdzOiBbJzNEIC8gSE1JJywgJ0JsZW5kZXInLCAnRlN0dWRpbycsICdTeXN0ZW1zIGF1ZGl0J10sCiAgICBzdGVwczogWwogICAgICB7CiAgICAgICAgbGFiZWw6ICdUaGUgYmluZGluZycsCiAgICAgICAgcm9sZTogJ1NJWCBNT1RJT04gQ0hBTk5FTFMgwrcgT05FIE1PREVMJywKICAgICAgICB0ZXh0OiAnVGhpcyBpcyB0aGUgcmVhbCBHTEIgZGVsaXZlcmVkIGZvciB0aGUgY2xpZW504oCZcyBGU3R1ZGlvIGNvbXBvbmVudC4gU2l4IG5hbWVkIG5vZGVzIOKAlCB0cmF2ZWwsIHNsZXcsIGx1ZmYsIHdoZWVsLCBiZWx0IGFuZCB0cmlwcGVyIOKAlCBhcmUgYm91bmQgdG8gdGhlIEhNSSwgd2l0aCB0aGUgYXhlcyBhbmQgbGltaXRzIGF1ZGl0ZWQgc28gdGhlIGFuaW1hdGlvbiBmb2xsb3dzIHRoZSBhY3R1YWwgbWFjaGluZSByYXRoZXIgdGhhbiBhIGRlY29yYXRpdmUgbW9jay11cC4nLAogICAgICAgIHN0YWNrOiBbJ0JsZW5kZXInLCAnR0xCJywgJ05vZGUgYmluZGluZycsICdGU3R1ZGlvJ10KICAgICAgfSwKICAgICAgewogICAgICAgIGxhYmVsOiAnSW5zcGVjdCBpdCcsCiAgICAgICAgcm9sZTogJ1lPVVIgSEFORFMgwrcgVEhSRUUuSlMgVklFV0VSJywKICAgICAgICB0ZXh0OiAnRHJhZyB0byBvcmJpdCB0aGUgbW9kZWwuIFN3aXRjaCBiZXR3ZWVuIHRoZSBvdmVydmlldywgYnVja2V0LXdoZWVsIGNsb3NlLXVwIGFuZCBzaWRlIGVsZXZhdGlvbiwgb3IgcnVuIHRoZSBzbGV3IGFuZCBsdWZmIG1lY2hhbmlzbXMgdG8gc2VlIGhvdyB0aGUgYmluZGluZyBkcml2ZXMgZWFjaCBwYXJ0LiBUaGUgY29udmV5b3IgYmVsdCB0ZXh0dXJlIGFuZCBpdHMgY2xlYXRzIG1vdmUgd2l0aCB0aGUgd2hlZWwuJywKICAgICAgICBzdGFjazogWyd0aHJlZS5qcycsICdPcmJpdENvbnRyb2xzJywgJ0NhbWVyYSBwcmVzZXRzJywgJ01lY2hhbmlzbSBkZW1vcyddCiAgICAgIH0KICAgIF0KICB9LAogIHsKICAgIGlkOiAnbWVudG9yc2hpcCcsCiAgICBraWNrZXI6ICdNRU5UT1JTSElQIC8gMjAyNicsCiAgICB0aXRsZTogJ1doYXQgSSBidWlsdCBmb3Igc3R1ZGVudHMnLAogICAgYmx1cmI6ICdGaXZlIHJlYWwgY291cnNlIHByb2plY3RzIOKAlCBrbm93bGVkZ2Ugc2VhcmNoLCBhbmFseXNpcyBjb2FjaGluZywgc3VibWlzc2lvbiBzeXN0ZW1zIGFuZCBhIHN0dWR5IHBsYW5uZXIuJywKICAgIGNvdmVyOiAnYXNzZXRzL2NhcmRzL3RhLWtub3dsZWRnZS53ZWJwJywKICAgIHRhZ3M6IFsnRmxhc2snLCAnUG9zdGdyZVNRTCcsICdEZWVwU2VlayBBUEknLCAnRnVsbC1zdGFjayddLAogICAgc3RlcHM6IFsKICAgICAgewogICAgICAgIGxhYmVsOiAnS25vd2xlZGdlIEh1YicsCiAgICAgICAgcm9sZTogJ0ZVTEwtU1RBQ0sgwrcgRkxBU0sgKyBQT1NUR1JFU1FMJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy90YS1rbm93bGVkZ2Uud2VicCcsCiAgICAgICAgdGV4dDogJ0Ega25vd2xlZGdlLXBvaW50IHNlYXJjaCBzeXN0ZW0gZm9yIGZvdXIgY291cnNlcy4gU3R1ZGVudHMgdHlwZSBhIHF1ZXN0aW9uLCBnZXQgdGhlIGV4YWN0IGNvdXJzZXdhcmUgZmlsZSBhbmQgcGFnZSB3aGVyZSBhIHRvcGljIGlzIGNvdmVyZWQsIGFuZCBjYW4gZ2VuZXJhdGUgQUkgc3VtbWFyaWVzLiBJIGRlc2lnbmVkIHRoZSBub3JtYWxpemVkIFNRTCBzY2hlbWEsIGZ1enp5ICsgc2VtYW50aWMgc2VhcmNoLCBhbiBhZG1pbiB1cGxvYWQgZmxvdyBhbmQgdGhlIGJpbGluZ3VhbCBVSS4nLAogICAgICAgIHN0YWNrOiBbJ0ZsYXNrJywgJ1Bvc3RncmVTUUwnLCAnRGVlcFNlZWsgQVBJJywgJ1NRTEFsY2hlbXknXQogICAgICB9LAogICAgICB7CiAgICAgICAgbGFiZWw6ICdEYXRhIEFuYWx5c2lzJywKICAgICAgICByb2xlOiAnREFUQSBBTkFMWVNJUyDCtyBNQUNISU5FIExFQVJOSU5HJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy90YS1hbmFseXNpcy53ZWJwJywKICAgICAgICB0ZXh0OiAnR3VpZGVkIGEgc3R1ZGVudCB0aHJvdWdoIGEgY2xhc3NpZmljYXRpb24gY291cnNld29yazogZmVhdHVyZS1zcGFjZSB2aXN1YWxpc2F0aW9uLCBSQkYtU1ZNIHRyYWluaW5nIGFuZCBoZWxkLW91dCBldmFsdWF0aW9uIHdpdGggY29uZnVzaW9uIG1hdHJpY2VzLiBIZWxwZWQgaW50ZXJwcmV0IHRoZSBzY2F0dGVyIHN0cnVjdHVyZSBhbmQgcmVhZCB0aGUgcGVyLWNsYXNzIGVycm9ycywgdHVybmluZyByYXcgcmVzdWx0cyBpbnRvIGFuIGV4cGxhaW5hYmxlIHdyaXRlLXVwLicsCiAgICAgICAgc3RhY2s6IFsnUHl0aG9uJywgJ3NjaWtpdC1sZWFybicsICdTVk0nLCAnTWF0cGxvdGxpYiddCiAgICAgIH0sCiAgICAgIHsKICAgICAgICBsYWJlbDogJ1N1Ym1pdENoZWNrIMK3IFN0dWRlbnQnLAogICAgICAgIHJvbGU6ICdGVUxMLVNUQUNLIMK3IEZMQVNLICsgU1FMSVRFJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy90YS1zdHVkZW50LndlYnAnLAogICAgICAgIHRleHQ6ICdCdWlsdCBhIGNvdXJzZXdvcmsgc3VibWlzc2lvbiBzeXN0ZW0gd2l0aCBhIHN0dWRlbnQgd29ya3NwYWNlOiBlYWNoIGFzc2lnbm1lbnQgc2hvd3MgbGl2ZSBkZWFkbGluZXMsIGZpbGUgcmVxdWlyZW1lbnRzIGFuZCBkcmFmdC9maW5hbCBzdGF0dXMgYXQgYSBnbGFuY2UuIEkgZGVzaWduZWQgdGhlIHJlcXVpcmVtZW50LXZhbGlkYXRpb24gcnVsZXMsIGxhdGUtc3VibWlzc2lvbiBoYW5kbGluZyBhbmQgdGhlIGNsZWFuIGNhcmQtYmFzZWQgaW50ZXJmYWNlLicsCiAgICAgICAgc3RhY2s6IFsnRmxhc2snLCAnU1FMaXRlJywgJ1ZhbGlkYXRpb24nLCAnSTE4biddCiAgICAgIH0sCiAgICAgIHsKICAgICAgICBsYWJlbDogJ1N1Ym1pdENoZWNrIMK3IFRlYWNoZXInLAogICAgICAgIHJvbGU6ICdGVUxMLVNUQUNLIMK3IEZMQVNLICsgU1FMSVRFJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy90YS10ZWFjaGVyLndlYnAnLAogICAgICAgIHRleHQ6ICdUaGUgdGVhY2hlciBzaWRlIG9mIHRoZSBzYW1lIHN5c3RlbTogcHVibGlzaCBhc3NpZ25tZW50cyB3aXRoIHN0cnVjdHVyZWQgZmlsZSBydWxlcywgdGhlbiByZXZpZXcgc3VibWlzc2lvbnMgd2l0aCBhdXRvbWF0ZWQgY2hlY2tzIGFuZCBBSS1hc3Npc3RlZCBmZWVkYmFjay4gSSBidWlsdCB0aGUgcHVibGlzaGluZyBmbG93LCByZXZpZXcgdmlld3MgYW5kIGJpbGluZ3VhbCBpbnRlcmZhY2UgZm9yIHRlYWNoaW5nIHN0YWZmLicsCiAgICAgICAgc3RhY2s6IFsnRmxhc2snLCAnU1FMaXRlJywgJ1JldmlldyBGbG93JywgJ0RlZXBTZWVrJ10KICAgICAgfSwKICAgICAgewogICAgICAgIGxhYmVsOiAnQ2xhcmlvJywKICAgICAgICByb2xlOiAnRlJPTlQtRU5EIMK3IFNUVURZIFBMQU5ORVInLAogICAgICAgIGltYWdlOiAnYXNzZXRzL2NhcmRzL3RhLWxlYXJuaW5nLndlYnAnLAogICAgICAgIHRleHQ6ICdBIG1pbmltYWxpc3Qgc3R1ZHktcGxhbm5pbmcgd2Vic2l0ZTogc2V0IHdlZWtseSBnb2FscywgY2hlY2sgaW4gd2l0aCB5b3Vyc2VsZiBhbmQgZ2V0IGd1aWRlZCByZWZsZWN0aW9ucy4gQ2xlYW4gcmVzcG9uc2l2ZSBsYXlvdXQsIHN1YnRsZSBtb3Rpb24gYW5kIGEgY2FsbSBpbnRlcmZhY2UgZGVzaWduZWQgdG8gbWFrZSBwbGFubmluZyBmZWVsIGxpZ2h0IHJhdGhlciB0aGFuIGhlYXZ5LicsCiAgICAgICAgc3RhY2s6IFsnSFRNTCcsICdDU1MnLCAnSmF2YVNjcmlwdCcsICdVWCddCiAgICAgIH0KICAgIF0KICB9LAogIHsKICAgIGlkOiAndGVuZGVyJywKICAgIGtpY2tlcjogJ1RFTkRFUiBJTlRFTExJR0VOQ0UgLyAyMDI2JywKICAgIHRpdGxlOiAnTW9kZWxsaW5nIHRoZSB3aW5uaW5nIHF1b3RlJywKICAgIGJsdXJiOiAnSHVuYW4g4oCcc2l4LXJhbmRvbSwgZml2ZS1pbnRlcnZhbOKAnSB3YXRlciB0ZW5kZXJzIOKAlCAxLDI4NCBwcm9qZWN0cywgbm9ybWFsaXNlZCBxdW90ZXMgYW5kIGEgbG9naXN0aWMgd2luIG1vZGVsLicsCiAgICBjb3ZlcjogJ2Fzc2V0cy9jYXJkcy9iaWQtbG9naXN0aWMud2VicCcsCiAgICB0YWdzOiBbJ1NjcmFweScsICdQYW5kYXMnLCAnTG9naXN0aWMgcmVncmVzc2lvbicsICdEZWNpc2lvbiBzdXBwb3J0J10sCiAgICBzdGVwczogWwogICAgICB7CiAgICAgICAgbGFiZWw6ICdRdW90ZSBiYW5kcycsCiAgICAgICAgcm9sZTogJ0NSQVdMRVIgwrcgMSwyODQgUFJPSkVDVFMnLAogICAgICAgIGltYWdlOiAnYXNzZXRzL2NhcmRzL2JpZC1iYW5kcy53ZWJwJywKICAgICAgICB0ZXh0OiAnU2NyYXBlZCBldmVyeSB3YXRlci1yZXNvdXJjZSB0ZW5kZXIgb24gdGhlIEh1bmFuIHB1YmxpYyBiaWRkaW5nIHBvcnRhbCBzaW5jZSBtYWNoaW5lLWxlZCB0ZW5kZXJpbmcuIEVhY2ggcmVjb3JkIGtlZXBzIHRoZSBzY29yaW5nIHdlaWdodHMsIGV2ZXJ5IGJpZGRlciBxdW90ZSBhbmQgdGhlIHdpbm5pbmcgcHJpY2UuIE5vcm1hbGlzaW5nIGVhY2ggcXVvdGUgYWdhaW5zdCB0aGUgY29udHJvbCBwcmljZSByZXZlYWxzIHRoZSBiYW5kcyBjb21wYW5pZXMgYWN0dWFsbHkgYmlkIGluIOKAlCBhbmQgaG93IHRob3NlIGJhbmRzIGRpZmZlciBhY3Jvc3MgcmVzZXJ2b2lycywgZW1iYW5rbWVudHMsIHB1bXAgc3RhdGlvbnMsIGlycmlnYXRpb24gYW5kIHJpdmVyIHdvcmtzLicsCiAgICAgICAgc3RhY2s6IFsnU2NyYXB5JywgJ1BhbmRhcycsICdOb3JtYWxpc2F0aW9uJywgJ0VEQSddCiAgICAgIH0sCiAgICAgIHsKICAgICAgICBsYWJlbDogJ0xvZ2lzdGljIHJlZ3Jlc3Npb24nLAogICAgICAgIHJvbGU6ICdMT0dJU1RJQyBSRUdSRVNTSU9OIMK3IFAoV0lOKScsCiAgICAgICAgaW1hZ2U6ICdhc3NldHMvY2FyZHMvYmlkLWxvZ2lzdGljLndlYnAnLAogICAgICAgIHRleHQ6ICdBIGxvZ2lzdGljIG1vZGVsIGZpdHMgdGhlIHByb2JhYmlsaXR5IG9mIHdpbm5pbmcgYWdhaW5zdCB0aGUgcXVvdGUgcmF0aW8uIEJlY2F1c2UgdGhlIHF1b3RlIGNhcnJpZXMgdGhlIGxhcmdlc3Qgd2VpZ2h0IGluIHRoZSBzY29yZSwgYSBsb3dlciByYXRpbyBsaWZ0cyB0aGUgd2luIHByb2JhYmlsaXR5IOKAlCB0aGUgZml0dGVkIGN1cnZlIGNyb3NzZXMgNTAlIGFyb3VuZCAwLjkzLiBUaGUgMC44NuKAkzAuOTAgYmFuZCBpcyB3aGVyZSB0aGUgbW9kZWwgZXhwZWN0cyBhIHdpbiBwcm9iYWJpbGl0eSBhYm92ZSByb3VnaGx5IDAuNzksIGJhbGFuY2luZyBjb21wZXRpdGl2ZW5lc3MgYWdhaW5zdCBhbiB1bnJlYWxpc3RpY2FsbHkgbG93IGJpZC4nLAogICAgICAgIHN0YWNrOiBbJ3NjaWtpdC1sZWFybicsICdMb2dpc3RpYyByZWdyZXNzaW9uJywgJ1Byb2JhYmlsaXR5JywgJ0N1cnZlIGZpdHRpbmcnXQogICAgICB9LAogICAgICB7CiAgICAgICAgbGFiZWw6ICdSZWNvbW1lbmRhdGlvbicsCiAgICAgICAgcm9sZTogJ0RFQ0lTSU9OIFNVUFBPUlQgwrcgSU5TVElUVVRFJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy9iaWQtcmVjb21tZW5kLndlYnAnLAogICAgICAgIHRleHQ6ICdGb3IgZWFjaCBwcm9qZWN0IGNhdGVnb3J5IHRoZSBtb2RlbCByZWNvbW1lbmRzIGEgcXVvdGUgcmF0aW8sIGNvbXBhcmVkIGhlcmUgd2l0aCB0aGUgaGlzdG9yaWNhbCB3aW5uaW5nIGF2ZXJhZ2UgYW5kIHRoZSAxMHRo4oCTOTB0aCBwZXJjZW50aWxlIG9mIHBhc3Qgd2lucy4gVGhlIHN1Z2dlc3Rpb24gc2l0cyBhYm91dCAxLjcgcG9pbnRzIGJlbG93IHRoZSBoaXN0b3JpY2FsIGF2ZXJhZ2UsIHRhcmdldGluZyB0aGUgaGlnaGVzdC1zY29yaW5nIGJhbmQgdW5kZXIgdGhlIGZpdmUtaW50ZXJ2YWwgcnVsZSDigJQgYW4gZXN0aW1hdGVkIDE4JSBsaWZ0IGluIHdpbiByYXRlLicsCiAgICAgICAgc3RhY2s6IFsnSW5mZXJlbmNlJywgJ1JlY29tbWVuZGF0aW9uJywgJ0RlY2lzaW9uIHN1cHBvcnQnLCAnUmVwb3J0aW5nJ10KICAgICAgfQogICAgXQogIH0sCiAgewogICAgaWQ6ICdmbG9vZCcsCiAgICBraWNrZXI6ICdPRUNVU1NFIMK3IFRJTU9SLUxFU1RFIC8gMjAyNicsCiAgICB0aXRsZTogJ1NlZWluZyB0aGUgZmxvb2QgYmVmb3JlIGl0IGhhcHBlbnMnLAogICAgYmx1cmI6ICdSZWFsIGRyb25lLXN1cnZleWVkIHRlcnJhaW4sIGNhdGNobWVudC1iYXNlZCBydW5vZmYgYW5kIGEgcmFpbmZhbGwgc2xpZGVyIGJ1aWx0IGZvciBkZWNpc2lvbi1tYWtlcnMuJywKICAgIGNvdmVyOiAnYXNzZXRzL2NhcmRzL2Zsb29kLXRlcnJhaW4ud2VicCcsCiAgICBzY2VuZTogJ2Zsb29kJywKICAgIHRhZ3M6IFsnTkFTQURFTScsICdHSVMgbGF5ZXJzJywgJ1J1bm9mZiBtb2RlbCcsICdUaHJlZS5qcyddLAogICAgc3RlcHM6IFsKICAgICAgewogICAgICAgIGxhYmVsOiAnVGhlIGJyaWVmJywKICAgICAgICByb2xlOiAnSU5URVJQUkVURVIgwrcgVEVDSE5JQ0FMIFRSQU5TTEFUSU9OJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy9mbG9vZC10ZXJyYWluLndlYnAnLAogICAgICAgIHRleHQ6ICdBcyBpbnRlcnByZXRlciBmb3IgdGhlIE9lY3Vzc2UgUmVzZXJ2b2lyIFByb2plY3QgSSBzYXQgaW4gaGlnaC1sZXZlbCBuZWdvdGlhdGlvbnMgYW5kIGJpZGRpbmcgbWVldGluZ3MsIGFuZCB0cmFuc2xhdGVkIGEgbGFyZ2UgYm9keSBvZiB3YXRlci1lbmdpbmVlcmluZyBkb2N1bWVudHMg4oCUIGRlc2lnbnMsIG1ldGhvZCBzdGF0ZW1lbnRzIGFuZCB0ZWNobmljYWwgc3BlY2lmaWNhdGlvbnMuIFRoYXQgd29yayBnYXZlIG1lIHRoZSB2b2NhYnVsYXJ5IHRvIG1ha2UgY29tcGxleCBlbmdpbmVlcmluZyBpZGVhcyB1c2FibGUgaW4gYSBkZWNpc2lvbiByb29tLicsCiAgICAgICAgc3RhY2s6IFsnSW50ZXJwcmV0YXRpb24nLCAnVGVjaG5pY2FsIHRyYW5zbGF0aW9uJywgJ1dhdGVyIGVuZ2luZWVyaW5nJ10KICAgICAgfSwKICAgICAgewogICAgICAgIGxhYmVsOiAnRHJvbmUtc3VydmV5ZWQgdGVycmFpbicsCiAgICAgICAgcm9sZTogJ1JFQUwgR1JPVU5EIMK3IE5PVCBJTlZFTlRFRCcsCiAgICAgICAgaW1hZ2U6ICdhc3NldHMvY2FyZHMvZmxvb2QtdGVycmFpbi53ZWJwJywKICAgICAgICB0ZXh0OiAnVGhlIHRlcnJhaW4gaXMgYnVpbHQgZnJvbSBOQVNBIGVsZXZhdGlvbiBkYXRhIGFuZCBhIHNhdGVsbGl0ZSB0ZXh0dXJlIG9mIHRoZSBhY3R1YWwgdmFsbGV5LCBtYXRjaGluZyB0aGUgYXJlYSBzdXJ2ZXllZCBieSBkcm9uZS4gRml2ZSBzaXRlcyDigJQgUGFudGUgTWFjYXNzYXIsIFRvbm8gRGFtLCBQYXNzYWJlLCBPZW1hbnUgYW5kIFF1aW5hdCDigJQgYXJlIG1hcmtlZCBvbiB0aGUgcmVhbCBncm91bmQgc28gdGhlIEdvdmVybm9yIGNvdWxkIG9yaWVudCBoaW1zZWxmIGltbWVkaWF0ZWx5LicsCiAgICAgICAgc3RhY2s6IFsnTkFTQURFTScsICdTYXRlbGxpdGUgaW1hZ2VyeScsICdEcm9uZSBzdXJ2ZXknLCAnR0lTIGxheWVycyddCiAgICAgIH0sCiAgICAgIHsKICAgICAgICBsYWJlbDogJ0Zsb29kIHNpbXVsYXRpb24nLAogICAgICAgIHJvbGU6ICdSVU5PRkYgwrcgSU5VTkRBVElPTicsCiAgICAgICAgaW1hZ2U6ICdhc3NldHMvY2FyZHMvZmxvb2QtdGVycmFpbi53ZWJwJywKICAgICAgICB0ZXh0OiAnUmFpbmZhbGwgaXMgY29udmVydGVkIHRvIHJ1bm9mZiB0aHJvdWdoIHRoZSBjYXRjaG1lbnQgYXJlYXMgb2YgZWFjaCByaXZlciByZWFjaDsgd2F0ZXIgbGV2ZWwgdGhlbiBwcm9wYWdhdGVzIGRvd25zdHJlYW0gYW5kIHNwaWxscyBhY3Jvc3MgbG93IGdyb3VuZC4gSW4gdGhlIG9yaWdpbmFsIHZpZXdlciB0aGUgaW51bmRhdGlvbiBvdmVybGF5IGdyZXcgd2l0aCBhIDDigJMyMDAgbW0vZGF5IHNsaWRlciwgc28gdGhlIHNhbWUgdmFsbGV5IGNvdWxkIGJlIGluc3BlY3RlZCB1bmRlciBhIG5vcm1hbCBzdG9ybSBhbmQgYSBodW5kcmVkLXllYXIgZXZlbnQuJywKICAgICAgICBzdGFjazogWydSdW5vZmYgbW9kZWwnLCAnQ2F0Y2htZW50IGFyZWFzJywgJ0ludW5kYXRpb24nLCAnSW50ZXJhY3RpdmUnXQogICAgICB9LAogICAgICB7CiAgICAgICAgbGFiZWw6ICdGb3IgZGVjaXNpb24tbWFrZXJzJywKICAgICAgICByb2xlOiAnVklTVUFMIFNUT1JZVEVMTElORycsCiAgICAgICAgaW1hZ2U6ICdhc3NldHMvY2FyZHMvZmxvb2QtdGVycmFpbi53ZWJwJywKICAgICAgICB0ZXh0OiAnQnVpbHQgZm9yIGEgbm9uLXRlY2huaWNhbCBhdWRpZW5jZTogbm8gc3ByZWFkc2hlZXRzLCBqdXN0IGEgdGVycmFpbiB5b3UgY2FuIHJvdGF0ZSBhbmQgYSBzbGlkZXIgeW91IGNhbiBwdWxsLiBUaGUgcG9pbnQgd2FzIHRvIGxldCBvZmZpY2lhbHMgc2VlIHdoaWNoIHNldHRsZW1lbnRzIGFuZCBmYXJtbGFuZCBzaXQgYmVsb3cgdGhlIGZsb29kIGxpbmUsIGFuZCB0byBtYWtlIHRoYXQganVkZ2VtZW50IGluIHNlY29uZHMgcmF0aGVyIHRoYW4gcmVhZGluZyBhIHJlcG9ydC4nLAogICAgICAgIHN0YWNrOiBbJ1RocmVlLmpzJywgJ0RlY2lzaW9uIHN1cHBvcnQnLCAnVmlzdWFsIHN0b3J5dGVsbGluZyddCiAgICAgIH0KICAgIF0KICB9LAogIHsKICAgIGlkOiAncnR1JywKICAgIGtpY2tlcjogJ0VER0UgQ09NUFVUSU5HIMK3IFJUVSAvIDIwMjUnLAogICAgdGl0bGU6ICdGcm9tIHJlbW90ZSB0ZXJtaW5hbCB0byBlZGdlIGludGVsbGlnZW5jZScsCiAgICBibHVyYjogJ1JlLWFyY2hpdGVjdGVkIGEgbGVnYWN5IHdhdGVyIFJUVSBhcm91bmQgYSBoaWdoLXBlcmZvcm1hbmNlIENQVSBzbyB2aXNpb24gcnVucyBvbiB0aGUgYm9hcmQuJywKICAgIGNvdmVyOiAnYXNzZXRzL2NhcmRzL3J0dS10b3Aud2VicCcsCiAgICBzY2VuZTogJ3J0dScsCiAgICB0YWdzOiBbJ0VkZ2UgQUknLCAnUlRVJywgJ1JLLXNlcmllcyBDUFUnLCAnSHVtYW4taW4tdGhlLWxvb3AnXSwKICAgIHN0ZXBzOiBbCiAgICAgIHsKICAgICAgICBsYWJlbDogJ1RoZSBhcmNoaXRlY3R1cmUnLAogICAgICAgIHJvbGU6ICdNQ1Ug4oaSIEhJR0gtUEVSRk9STUFOQ0UgQ1BVJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy9ydHUtdG9wLndlYnAnLAogICAgICAgIHRleHQ6ICdJIHByb3Bvc2VkIG1pZ3JhdGluZyB0aGUgbGVnYWN5IFJUVSBmcm9tIGEgc21hbGwgTUNVIHRvIGEgaGlnaC1wZXJmb3JtYW5jZSBDUFUgc28gdGhlIGJvYXJkIGl0c2VsZiBjYW4gcnVuIGFuIG9uLWRldmljZSB2aXNpb24gbW9kZWwuIFRoZSBtb2RlbCByZWFkcyB3YXRlciBsZXZlbCBhdCB0aGUgZWRnZSBhbmQgc2VuZHMgb25seSB0aGUgcmVzdWx0IHRvIHRoZSBjb250cm9sIGNlbnRyZSDigJQgbm90IGEgcmF3IHZpZGVvIHN0cmVhbS4nLAogICAgICAgIHN0YWNrOiBbJ0VkZ2UgY29tcHV0aW5nJywgJ1JLLXNlcmllcyBDUFUnLCAnQXJjaGl0ZWN0dXJlIHByb3Bvc2FsJ10KICAgICAgfSwKICAgICAgewogICAgICAgIGxhYmVsOiAnVGhlIGJvYXJkJywKICAgICAgICByb2xlOiAnSEFSRFdBUkUgwrcgQk9BUkQgUkVWSUVXJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy9ydHUtYm90dG9tLndlYnAnLAogICAgICAgIHRleHQ6ICdXb3JraW5nIGZyb20gdGhlIHJlYWwgYm9hcmQgbGF5b3V0LCBJIHRyYWNlZCB0aGUgc2lnbmFsIGFuZCBwb3dlciBwYXRocyBhcm91bmQgdGhlIENQVSwgbWVtb3J5IGFuZCBpbnRlcmZhY2VzIHRvIGdyb3VuZCB0aGUgYXJjaGl0ZWN0dXJlIHByb3Bvc2FsIGluIHdoYXQgdGhlIGhhcmR3YXJlIGNvdWxkIGFjdHVhbGx5IGNhcnJ5LicsCiAgICAgICAgc3RhY2s6IFsnQm9hcmQgaW5zcGVjdGlvbicsICdTaWduYWwgcGF0aHMnLCAnSW50ZXJmYWNlcyddCiAgICAgIH0sCiAgICAgIHsKICAgICAgICBsYWJlbDogJ1RoZSBzYWZldHkgZ2F0ZScsCiAgICAgICAgcm9sZTogJ0hVTUFOLUlOLVRIRS1MT09QJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy9ydHUtc2lnbmFsLndlYnAnLAogICAgICAgIHRleHQ6ICdUaGUgdmlzaW9uIG1vZGVsIHByb2R1Y2VzIGEgcmVhZGluZywgbm90IGEgY29tbWFuZC4gT3BlbmluZyBhIGdhdGUgc3RheXMgd2l0aCB0aGUgc3RhZmYgYXQgdGhlIGNvbnRyb2wgY2VudHJlIOKAlCBhdXRvbWF0aW9uIG5hcnJvd3MgdGhlIHVuY2VydGFpbnR5LCBpdCBkb2VzIG5vdCByZW1vdmUgdGhlIGh1bWFuIGRlY2lzaW9uLicsCiAgICAgICAgc3RhY2s6IFsnV2F0ZXIgbGV2ZWwnLCAnRGVjaXNpb24gc3VwcG9ydCcsICdPcGVyYXRvciBhdXRob3JpdHknXQogICAgICB9CiAgICBdCiAgfSwKICB7CiAgICBpZDogJ2Ryb25lJywKICAgIGtpY2tlcjogJ0lORlJBUkVEIElOU1BFQ1RJT04gLyAyMDI1JywKICAgIHRpdGxlOiAnU2VlaW5nIHdoYXQgdGhlIGV5ZSBjYW5ub3Qgc2VlJywKICAgIGJsdXJiOiAnVGhlIGludGVybnNoaXAgd2hlcmUgVGhlcm1vU2lnaHQgYmVnYW46IFJHQiBmdXNpb24sIM6UVCBhbm9tYWxpZXMgYW5kIFJUSyBjb29yZGluYXRlcyBvbiBhIG1hcC4nLAogICAgY292ZXI6ICdhc3NldHMvY2FyZHMvZHJvbmUtdGhlcm1hbC53ZWJwJywKICAgIHRhZ3M6IFsnVGhlcm1hbCBpbWFnaW5nJywgJ1JHQiBmdXNpb24nLCAnUlRLIGdlbycsICdPcmlnaW4gb2YgVGhlcm1vU2lnaHQnXSwKICAgIHN0ZXBzOiBbCiAgICAgIHsKICAgICAgICBsYWJlbDogJ1Zpc2libGUgbGlnaHQnLAogICAgICAgIHJvbGU6ICdWSVNJQkxFIExJR0hUIMK3IEJBU0VMSU5FJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy9kcm9uZS12aXNpYmxlLndlYnAnLAogICAgICAgIHRleHQ6ICdUaGUgZGFtIGxvb2tzIGludGFjdCB0byB0aGUgbmFrZWQgZXllIOKAlCBzZWVwYWdlIGFuZCBwaXBpbmcgbGVhdmUgYWxtb3N0IG5vIHRyYWNlIGluIFJHQiBpbWFnZXJ5LiBUaGlzIGlzIHRoZSBwcm9ibGVtIHRoZSBpbnRlcm5zaGlwIHNldCBvdXQgdG8gc29sdmU6IGEgY29tcGxldGVseSBkaWZmZXJlbnQgc2Vuc2luZyBhbmdsZS4nLAogICAgICAgIHN0YWNrOiBbJ1JHQiBjYW1lcmEnLCAnSHVtYW4tZXllIGJhc2VsaW5lJywgJ05vIHZpc2libGUgYW5vbWFseSddCiAgICAgIH0sCiAgICAgIHsKICAgICAgICBsYWJlbDogJ0luZnJhcmVkJywKICAgICAgICByb2xlOiAnVEhFUk1BTCDCtyBURU1QRVJBVFVSRSBGSUVMRCcsCiAgICAgICAgaW1hZ2U6ICdhc3NldHMvY2FyZHMvZHJvbmUtdGhlcm1hbC53ZWJwJywKICAgICAgICB0ZXh0OiAnSW5mcmFyZWQgdHVybnMgdGVtcGVyYXR1cmUgaW50byBjb2xvdXI6IHRoZSBjb29sZXIgc2VlcGFnZSBiYW5kIHN0YW5kcyBvdXQgYWdhaW5zdCB0aGUgd2FybWVyIHN1cmZhY2UuIENvbWJpbmVkIHdpdGggUkdCIHRvIGZpbHRlciB2ZWdldGF0aW9uIGFuZCB3YXRlciwgYW5kIFJUSyBjb29yZGluYXRlcyBwbG90dGVkIG9uIGEgbWFwLCBhIHRlbXBlcmF0dXJlIGRpZmZlcmVuY2UgYmVjb21lcyBhIGxvY2F0aW9uIGEgY3JldyBjYW4gdmlzaXQuJywKICAgICAgICBzdGFjazogWydUaGVybWFsIGNhbWVyYScsICfOlFQgYW5vbWFseScsICdSR0IgZnVzaW9uJywgJ1JUSyBnZW8nXQogICAgICB9CiAgICBdCiAgfSwKICB7CiAgICBpZDogJ3V4JywKICAgIGtpY2tlcjogJ01JRERMRS1QTEFURk9STSBPUEVSQVRJT05TIC8gMjAyNCcsCiAgICB0aXRsZTogJ0lmIHRoZSB0b29scyBsb29rIHdyb25nLCBkZXNpZ24gdGhlbSB5b3Vyc2VsZicsCiAgICBibHVyYjogJ0ZpdmUgY29tcG9uZW50IG1pY3JvLWludGVyYWN0aW9ucyBwcm90b3R5cGVkIGluLWhvdXNlIGluc3RlYWQgb2YgYWNjZXB0aW5nIHN0aWZmIHZlbmRvciBkZW1vcy4nLAogICAgY292ZXI6ICcnLAogICAgdGFnczogWydVSSAvIFVYJywgJ0Rlc2lnbiBzeXN0ZW1zJywgJ1Byb3RvdHlwaW5nJ10sCiAgICBzdGVwczogWwogICAgICB7CiAgICAgICAgbGFiZWw6ICdFaWdodCBEb3QgT3JiaXQnLAogICAgICAgIHJvbGU6ICcwMSAvIDA1IMK3IENPTVBPTkVOVCBJTlRFUkFDVElPTicsCiAgICAgICAgdmlzdWFsOiAnb3JiaXQnLAogICAgICAgIHRleHQ6ICdBIGNhbG0gbG9hZGluZyBzdGF0ZSBmb3IgdGhlIEVSUCBzaGVsbCDigJQgZWlnaHQgZG90cyB0aGF0IGdhdGhlciBhbmQgcmVsZWFzZSBpbnN0ZWFkIG9mIGEgaGFyc2ggc3Bpbm5lci4nLAogICAgICAgIHN0YWNrOiBbJ0xvYWRpbmcgc3RhdGUnLCAnTW90aW9uIGRlc2lnbiddCiAgICAgIH0sCiAgICAgIHsKICAgICAgICBsYWJlbDogJ1dhdmUgU2Nhbm5lcicsCiAgICAgICAgcm9sZTogJzAyIC8gMDUgwrcgQ09NUE9ORU5UIElOVEVSQUNUSU9OJywKICAgICAgICB2aXN1YWw6ICd3YXZlJywKICAgICAgICB0ZXh0OiAnVmFsaWRhdGlvbiB0aGF0IHJlYWRzIGFzIGEgZ2VudGxlIHN3ZWVwIGFjcm9zcyB0aGUgZm9ybSwgbm90IGEgd2FsbCBvZiByZWQgZXJyb3IgdGV4dC4nLAogICAgICAgIHN0YWNrOiBbJ0Zvcm0gdmFsaWRhdGlvbicsICdNb3Rpb24gZGVzaWduJ10KICAgICAgfSwKICAgICAgewogICAgICAgIGxhYmVsOiAnVHJpcGxlIFBldGFsJywKICAgICAgICByb2xlOiAnMDMgLyAwNSDCtyBDT01QT05FTlQgSU5URVJBQ1RJT04nLAogICAgICAgIHZpc3VhbDogJ3BldGFsJywKICAgICAgICB0ZXh0OiAnVGhyZWUgZmFjZXRzIHVuZm9sZCBmcm9tIGEgc2hhcmVkIGNlbnRyZSwgdGhlbiBzZXR0bGUgYmFjayDigJQgb25lIHBsYXRmb3JtIGJ1aWx0IGZyb20gaW5kZXBlbmRlbnQgYnVzaW5lc3MgbW9kdWxlcy4nLAogICAgICAgIHN0YWNrOiBbJ05hdmlnYXRpb24nLCAnU1ZHJ10KICAgICAgfSwKICAgICAgewogICAgICAgIGxhYmVsOiAnRm9sZGVyIERyb3AnLAogICAgICAgIHJvbGU6ICcwNCAvIDA1IMK3IENPTVBPTkVOVCBJTlRFUkFDVElPTicsCiAgICAgICAgdmlzdWFsOiAnZm9sZGVyJywKICAgICAgICB0ZXh0OiAnQmF0Y2ggdXBsb2FkIGZvciB0aGUgRVJQOiBkcmFnIGEgZG9jdW1lbnQgaW4sIHRoZSBmb2xkZXIgb3BlbnMgYW5kIHN3YWxsb3dzIGl0IHdpdGggYSBzb2Z0IGJvdW5jZS4nLAogICAgICAgIHN0YWNrOiBbJ0RyYWcgJiBkcm9wJywgJ1VwbG9hZCBmbG93J10KICAgICAgfSwKICAgICAgewogICAgICAgIGxhYmVsOiAnQ2FyZCBTdGFjaycsCiAgICAgICAgcm9sZTogJzA1IC8gMDUgwrcgQ09NUE9ORU5UIElOVEVSQUNUSU9OJywKICAgICAgICB2aXN1YWw6ICdzdGFjaycsCiAgICAgICAgdGV4dDogJ1RocmVlIGxpc3QgY2FyZHMgc2xpZGUgaW50byBhIG5ldyBvcmRlciDigJQgb25lIGNsZWFuIGRyYWcsIGFuZCB0aGUgd2hvbGUgdmlldyBmb2xsb3dzLicsCiAgICAgICAgc3RhY2s6IFsnTGlzdCByZW9yZGVyaW5nJywgJ1NWRyddCiAgICAgIH0KICAgIF0KICB9LAogIHsKICAgIGlkOiAnbW90b3InLAogICAga2lja2VyOiAnRU1CRURERUQgU1lTVEVNUyDCtyBTVEVQUEVSIE1PVE9SIC8gMjAyMycsCiAgICB0aXRsZTogJ0luc2lkZSB0aGUgbW90b3IgSSBsZWFybmVkIHRvIGNvbnRyb2wnLAogICAgYmx1cmI6ICdTdGF0b3Igd2luZGluZ3MsIHJvdG9yLCBiZWFyaW5ncyBhbmQgZW5kIGNhcHMg4oCUIHRoZSBoYXJkd2FyZSBiZWhpbmQgdGhlIFNUTTMyIGNvbnRyb2wgbG9naWMuJywKICAgIGNvdmVyOiAnJywKICAgIHNjZW5lOiAnc3RlcHBlcicsCiAgICB0YWdzOiBbJ1NUTTMyJywgJ0VtYmVkZGVkIEMnLCAnTW90b3IgY29udHJvbCddLAogICAgc3RlcHM6IFsKICAgICAgewogICAgICAgIGxhYmVsOiAnRXhwbG9kZWQgdmlldycsCiAgICAgICAgcm9sZTogJ0hBUkRXQVJFIMK3IEZST00gVEhFIElOU0lERSBPVVQnLAogICAgICAgIHZpc3VhbDogJ21vdG9yJywKICAgICAgICB0ZXh0OiAnU3RhdG9yIHdpbmRpbmdzLCByb3RvciwgYmVhcmluZ3MgYW5kIGVuZCBjYXBzIHNsaWRlIHRvZ2V0aGVyIGludG8gb25lIGNvbXBhY3QgY29yZS4gSSBsZWFybmVkIHRoZSBtb3RvciBhcyBhIHNldCBvZiBpbnRlcmFjdGluZyBwYXJ0cyDigJQgc3RhdG9yIHdpbmRpbmdzLCByb3RvciBhbmQgYmVhcmluZ3Mg4oCUIHJhdGhlciB0aGFuIHRyZWF0aW5nIGl0IGFzIGEgYmxhY2sgYm94LicsCiAgICAgICAgc3RhY2s6IFsnU3RhdG9yJywgJ1JvdG9yJywgJ0JlYXJpbmdzJywgJ0VuZCBjYXBzJ10KICAgICAgfSwKICAgICAgewogICAgICAgIGxhYmVsOiAnQ29udHJvbCBsb2dpYycsCiAgICAgICAgcm9sZTogJ1NUTTMyIMK3IEZJUk1XQVJFJywKICAgICAgICBpbWFnZTogJ2Fzc2V0cy9jYXJkcy9ydHUtc2lnbmFsLndlYnAnLAogICAgICAgIHRleHQ6ICdJIGRldmVsb3BlZCBhbmQgZGVidWdnZWQgc3RlcHBlci1tb3RvciBjb250cm9sIGxvZ2ljIG9uIFNUTTMyLCB1c2luZyB0aGF0IG1lY2hhbmljYWwgdW5kZXJzdGFuZGluZyB0byByZWFzb24gYWJvdXQgcGhhc2Ugc2VxdWVuY2UsIGhvbGRpbmcgdG9ycXVlIGFuZCB0aGUgZmFpbHVyZSBtb2RlcyB0aGF0IHNob3cgdXAgb24gcmVhbCBoYXJkd2FyZSByYXRoZXIgdGhhbiBpbiBhIHNpbXVsYXRpb24uJywKICAgICAgICBzdGFjazogWydTVE0zMicsICdFbWJlZGRlZCBDJywgJ01vdG9yIGNvbnRyb2wnLCAnRGVidWdnaW5nJ10KICAgICAgfQogICAgXQogIH0KXTsK
+/**
+ * Selected work — the real projects behind the CV's glass cards.
+ * Copy and imagery come from the interactive CV; images are local webp exports.
+ */
+export const workCards = [
+  {
+    id: 'twin',
+    kicker: 'DIGITAL TWIN · 2026',
+    title: 'Six axes. One machine.',
+    blurb: 'The actual delivered Blender model of a bucket-wheel reclaimer, bound live to travel, slew, luff, wheel, belt and tripper.',
+    cover: '',
+    scene: 'twin',
+    tags: ['3D / HMI', 'Blender', 'FStudio', 'Systems audit'],
+    steps: [
+      {
+        label: 'The binding',
+        role: 'SIX MOTION CHANNELS · ONE MODEL',
+        text: 'This is the real GLB delivered for the client’s FStudio component. Six named nodes — travel, slew, luff, wheel, belt and tripper — are bound to the HMI, with the axes and limits audited so the animation follows the actual machine rather than a decorative mock-up.',
+        stack: ['Blender', 'GLB', 'Node binding', 'FStudio']
+      },
+      {
+        label: 'Inspect it',
+        role: 'YOUR HANDS · THREE.JS VIEWER',
+        text: 'Drag to orbit the model. Switch between the overview, bucket-wheel close-up and side elevation, or run the slew and luff mechanisms to see how the binding drives each part. The conveyor belt texture and its cleats move with the wheel.',
+        stack: ['three.js', 'OrbitControls', 'Camera presets', 'Mechanism demos']
+      }
+    ]
+  },
+  {
+    id: 'mentorship',
+    kicker: 'MENTORSHIP / 2026',
+    title: 'What I built for students',
+    blurb: 'Five real course projects — knowledge search, analysis coaching, submission systems and a study planner.',
+    cover: 'assets/cards/ta-knowledge.webp',
+    tags: ['Flask', 'PostgreSQL', 'DeepSeek API', 'Full-stack'],
+    steps: [
+      {
+        label: 'Knowledge Hub',
+        role: 'FULL-STACK · FLASK + POSTGRESQL',
+        image: 'assets/cards/ta-knowledge.webp',
+        text: 'A knowledge-point search system for four courses. Students type a question, get the exact courseware file and page where a topic is covered, and can generate AI summaries. I designed the normalized SQL schema, fuzzy + semantic search, an admin upload flow and the bilingual UI.',
+        stack: ['Flask', 'PostgreSQL', 'DeepSeek API', 'SQLAlchemy']
+      },
+      {
+        label: 'Data Analysis',
+        role: 'DATA ANALYSIS · MACHINE LEARNING',
+        image: 'assets/cards/ta-analysis.webp',
+        text: 'Guided a student through a classification coursework: feature-space visualisation, RBF-SVM training and held-out evaluation with confusion matrices. Helped interpret the scatter structure and read the per-class errors, turning raw results into an explainable write-up.',
+        stack: ['Python', 'scikit-learn', 'SVM', 'Matplotlib']
+      },
+      {
+        label: 'SubmitCheck · Student',
+        role: 'FULL-STACK · FLASK + SQLITE',
+        image: 'assets/cards/ta-student.webp',
+        text: 'Built a coursework submission system with a student workspace: each assignment shows live deadlines, file requirements and draft/final status at a glance. I designed the requirement-validation rules, late-submission handling and the clean card-based interface.',
+        stack: ['Flask', 'SQLite', 'Validation', 'I18n']
+      },
+      {
+        label: 'SubmitCheck · Teacher',
+        role: 'FULL-STACK · FLASK + SQLITE',
+        image: 'assets/cards/ta-teacher.webp',
+        text: 'The teacher side of the same system: publish assignments with structured file rules, then review submissions with automated checks and AI-assisted feedback. I built the publishing flow, review views and bilingual interface for teaching staff.',
+        stack: ['Flask', 'SQLite', 'Review Flow', 'DeepSeek']
+      },
+      {
+        label: 'Clario',
+        role: 'FRONT-END · STUDY PLANNER',
+        image: 'assets/cards/ta-learning.webp',
+        text: 'A minimalist study-planning website: set weekly goals, check in with yourself and get guided reflections. Clean responsive layout, subtle motion and a calm interface designed to make planning feel light rather than heavy.',
+        stack: ['HTML', 'CSS', 'JavaScript', 'UX']
+      }
+    ]
+  },
+  {
+    id: 'tender',
+    kicker: 'TENDER INTELLIGENCE / 2026',
+    title: 'Modelling the winning quote',
+    blurb: 'Hunan “six-random, five-interval” water tenders — 1,284 projects, normalised quotes and a logistic win model.',
+    cover: 'assets/cards/bid-logistic.webp',
+    tags: ['Scrapy', 'Pandas', 'Logistic regression', 'Decision support'],
+    steps: [
+      {
+        label: 'Quote bands',
+        role: 'CRAWLER · 1,284 PROJECTS',
+        image: 'assets/cards/bid-bands.webp',
+        text: 'Scraped every water-resource tender on the Hunan public bidding portal since machine-led tendering. Each record keeps the scoring weights, every bidder quote and the winning price. Normalising each quote against the control price reveals the bands companies actually bid in — and how those bands differ across reservoirs, embankments, pump stations, irrigation and river works.',
+        stack: ['Scrapy', 'Pandas', 'Normalisation', 'EDA']
+      },
+      {
+        label: 'Logistic regression',
+        role: 'LOGISTIC REGRESSION · P(WIN)',
+        image: 'assets/cards/bid-logistic.webp',
+        text: 'A logistic model fits the probability of winning against the quote ratio. Because the quote carries the largest weight in the score, a lower ratio lifts the win probability — the fitted curve crosses 50% around 0.93. The 0.86–0.90 band is where the model expects a win probability above roughly 0.79, balancing competitiveness against an unrealistically low bid.',
+        stack: ['scikit-learn', 'Logistic regression', 'Probability', 'Curve fitting']
+      },
+      {
+        label: 'Recommendation',
+        role: 'DECISION SUPPORT · INSTITUTE',
+        image: 'assets/cards/bid-recommend.webp',
+        text: 'For each project category the model recommends a quote ratio, compared here with the historical winning average and the 10th–90th percentile of past wins. The suggestion sits about 1.7 points below the historical average, targeting the highest-scoring band under the five-interval rule — an estimated 18% lift in win rate.',
+        stack: ['Inference', 'Recommendation', 'Decision support', 'Reporting']
+      }
+    ]
+  },
+  {
+    id: 'flood',
+    kicker: 'OECUSSE · TIMOR-LESTE / 2026',
+    title: 'Seeing the flood before it happens',
+    blurb: 'Real drone-surveyed terrain, catchment-based runoff and a rainfall slider built for decision-makers.',
+    cover: 'assets/cards/flood-terrain.webp',
+    scene: 'flood',
+    tags: ['NASADEM', 'GIS layers', 'Runoff model', 'Three.js'],
+    steps: [
+      {
+        label: 'The brief',
+        role: 'INTERPRETER · TECHNICAL TRANSLATION',
+        image: 'assets/cards/flood-terrain.webp',
+        text: 'As interpreter for the Oecusse Reservoir Project I sat in high-level negotiations and bidding meetings, and translated a large body of water-engineering documents — designs, method statements and technical specifications. That work gave me the vocabulary to make complex engineering ideas usable in a decision room.',
+        stack: ['Interpretation', 'Technical translation', 'Water engineering']
+      },
+      {
+        label: 'Drone-surveyed terrain',
+        role: 'REAL GROUND · NOT INVENTED',
+        image: 'assets/cards/flood-terrain.webp',
+        text: 'The terrain is built from NASA elevation data and a satellite texture of the actual valley, matching the area surveyed by drone. Five sites — Pante Macassar, Tono Dam, Passabe, Oemanu and Quinat — are marked on the real ground so the Governor could orient himself immediately.',
+        stack: ['NASADEM', 'Satellite imagery', 'Drone survey', 'GIS layers']
+      },
+      {
+        label: 'Flood simulation',
+        role: 'RUNOFF · INUNDATION',
+        image: 'assets/cards/flood-terrain.webp',
+        text: 'Rainfall is converted to runoff through the catchment areas of each river reach; water level then propagates downstream and spills across low ground. In the original viewer the inundation overlay grew with a 0–200 mm/day slider, so the same valley could be inspected under a normal storm and a hundred-year event.',
+        stack: ['Runoff model', 'Catchment areas', 'Inundation', 'Interactive']
+      },
+      {
+        label: 'For decision-makers',
+        role: 'VISUAL STORYTELLING',
+        image: 'assets/cards/flood-terrain.webp',
+        text: 'Built for a non-technical audience: no spreadsheets, just a terrain you can rotate and a slider you can pull. The point was to let officials see which settlements and farmland sit below the flood line, and to make that judgement in seconds rather than reading a report.',
+        stack: ['Three.js', 'Decision support', 'Visual storytelling']
+      }
+    ]
+  },
+  {
+    id: 'rtu',
+    kicker: 'EDGE COMPUTING · RTU / 2025',
+    title: 'From remote terminal to edge intelligence',
+    blurb: 'Re-architected a legacy water RTU around a high-performance CPU so vision runs on the board.',
+    cover: 'assets/cards/rtu-top.webp',
+    scene: 'rtu',
+    tags: ['Edge AI', 'RTU', 'RK-series CPU', 'Human-in-the-loop'],
+    steps: [
+      {
+        label: 'The architecture',
+        role: 'MCU → HIGH-PERFORMANCE CPU',
+        image: 'assets/cards/rtu-top.webp',
+        text: 'I proposed migrating the legacy RTU from a small MCU to a high-performance CPU so the board itself can run an on-device vision model. The model reads water level at the edge and sends only the result to the control centre — not a raw video stream.',
+        stack: ['Edge computing', 'RK-series CPU', 'Architecture proposal']
+      },
+      {
+        label: 'The board',
+        role: 'HARDWARE · BOARD REVIEW',
+        image: 'assets/cards/rtu-bottom.webp',
+        text: 'Working from the real board layout, I traced the signal and power paths around the CPU, memory and interfaces to ground the architecture proposal in what the hardware could actually carry.',
+        stack: ['Board inspection', 'Signal paths', 'Interfaces']
+      },
+      {
+        label: 'The safety gate',
+        role: 'HUMAN-IN-THE-LOOP',
+        image: 'assets/cards/rtu-signal.webp',
+        text: 'The vision model produces a reading, not a command. Opening a gate stays with the staff at the control centre — automation narrows the uncertainty, it does not remove the human decision.',
+        stack: ['Water level', 'Decision support', 'Operator authority']
+      }
+    ]
+  },
+  {
+    id: 'drone',
+    kicker: 'INFRARED INSPECTION / 2025',
+    title: 'Seeing what the eye cannot see',
+    blurb: 'The internship where ThermoSight began: RGB fusion, ΔT anomalies and RTK coordinates on a map.',
+    cover: 'assets/cards/drone-thermal.webp',
+    tags: ['Thermal imaging', 'RGB fusion', 'RTK geo', 'Origin of ThermoSight'],
+    steps: [
+      {
+        label: 'Visible light',
+        role: 'VISIBLE LIGHT · BASELINE',
+        image: 'assets/cards/drone-visible.webp',
+        text: 'The dam looks intact to the naked eye — seepage and piping leave almost no trace in RGB imagery. This is the problem the internship set out to solve: a completely different sensing angle.',
+        stack: ['RGB camera', 'Human-eye baseline', 'No visible anomaly']
+      },
+      {
+        label: 'Infrared',
+        role: 'THERMAL · TEMPERATURE FIELD',
+        image: 'assets/cards/drone-thermal.webp',
+        text: 'Infrared turns temperature into colour: the cooler seepage band stands out against the warmer surface. Combined with RGB to filter vegetation and water, and RTK coordinates plotted on a map, a temperature difference becomes a location a crew can visit.',
+        stack: ['Thermal camera', 'ΔT anomaly', 'RGB fusion', 'RTK geo']
+      }
+    ]
+  },
+  {
+    id: 'ux',
+    kicker: 'MIDDLE-PLATFORM OPERATIONS / 2024',
+    title: 'If the tools look wrong, design them yourself',
+    blurb: 'Five component micro-interactions prototyped in-house instead of accepting stiff vendor demos.',
+    cover: '',
+    tags: ['UI / UX', 'Design systems', 'Prototyping'],
+    steps: [
+      {
+        label: 'Eight Dot Orbit',
+        role: '01 / 05 · COMPONENT INTERACTION',
+        visual: 'orbit',
+        text: 'A calm loading state for the ERP shell — eight dots that gather and release instead of a harsh spinner.',
+        stack: ['Loading state', 'Motion design']
+      },
+      {
+        label: 'Wave Scanner',
+        role: '02 / 05 · COMPONENT INTERACTION',
+        visual: 'wave',
+        text: 'Validation that reads as a gentle sweep across the form, not a wall of red error text.',
+        stack: ['Form validation', 'Motion design']
+      },
+      {
+        label: 'Triple Petal',
+        role: '03 / 05 · COMPONENT INTERACTION',
+        visual: 'petal',
+        text: 'Three facets unfold from a shared centre, then settle back — one platform built from independent business modules.',
+        stack: ['Navigation', 'SVG']
+      },
+      {
+        label: 'Folder Drop',
+        role: '04 / 05 · COMPONENT INTERACTION',
+        visual: 'folder',
+        text: 'Batch upload for the ERP: drag a document in, the folder opens and swallows it with a soft bounce.',
+        stack: ['Drag & drop', 'Upload flow']
+      },
+      {
+        label: 'Card Stack',
+        role: '05 / 05 · COMPONENT INTERACTION',
+        visual: 'stack',
+        text: 'Three list cards slide into a new order — one clean drag, and the whole view follows.',
+        stack: ['List reordering', 'SVG']
+      }
+    ]
+  },
+  {
+    id: 'motor',
+    kicker: 'EMBEDDED SYSTEMS · STEPPER MOTOR / 2023',
+    title: 'Inside the motor I learned to control',
+    blurb: 'Stator windings, rotor, bearings and end caps — the hardware behind the STM32 control logic.',
+    cover: '',
+    scene: 'stepper',
+    tags: ['STM32', 'Embedded C', 'Motor control'],
+    steps: [
+      {
+        label: 'Exploded view',
+        role: 'HARDWARE · FROM THE INSIDE OUT',
+        visual: 'motor',
+        text: 'Stator windings, rotor, bearings and end caps slide together into one compact core. I learned the motor as a set of interacting parts — stator windings, rotor and bearings — rather than treating it as a black box.',
+        stack: ['Stator', 'Rotor', 'Bearings', 'End caps']
+      },
+      {
+        label: 'Control logic',
+        role: 'STM32 · FIRMWARE',
+        image: 'assets/cards/rtu-signal.webp',
+        text: 'I developed and debugged stepper-motor control logic on STM32, using that mechanical understanding to reason about phase sequence, holding torque and the failure modes that show up on real hardware rather than in a simulation.',
+        stack: ['STM32', 'Embedded C', 'Motor control', 'Debugging']
+      }
+    ]
+  }
+];

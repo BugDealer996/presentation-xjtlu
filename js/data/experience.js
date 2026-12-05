@@ -1,1 +1,70 @@
-LyoqCiAqIFJlYWwgd29yayBoaXN0b3J5IGZyb20gdGhlIGludGVyYWN0aXZlIENWLiBFYWNoIHJvbGUgc2hvd3MgdGhlIGNhcGFiaWxpdHkKICogaXQgYWRkZWQg4oCUIHRoZSB0aHJvdWdoLWxpbmUgdGhhdCBtYWtlcyB0aGUgVGhlcm1vU2lnaHQgYnVpbGQgY3JlZGlibGUuCiAqLwpleHBvcnQgY29uc3Qgcm9sZXMgPSBbCiAgewogICAgZGF0ZTogJzIwMjYuMTAg4oCUIDIwMjYuMTEnLAogICAgcm9sZTogJ0RpZ2l0YWwgVHdpbiBEZXZlbG9wZXInLAogICAgb3JnOiAnQ2hhbmdzaGEgVW5pdmVyc2l0eSBvZiBTY2llbmNlICYgVGVjaG5vbG9neSDCtyBCdWNrZXQtd2hlZWwgUmVjbGFpbWVyJywKICAgIGRldGFpbDogJ0J1aWx0IGEgZGlnaXRhbC10d2luIEhNSSBiaW5kaW5nIGEgM0QgbW9kZWwgdG8gc2l4IG1vdGlvbiBjaGFubmVscyDigJQgdHJhdmVsLCBzbGV3LCBsdWZmLCB3aGVlbCwgYmVsdCBhbmQgdHJpcHBlciDigJQgYW5kIGF1ZGl0ZWQgYXhlcyBhbmQgbGltaXRzIHNvIHRoZSBhbmltYXRpb24gbWF0Y2hlZCB0aGUgcmVhbCBtYWNoaW5lLiBEZWxpdmVyZWQgdGhlIG5vZGUtYmluZGluZyBzcGVjIGFuZCBCbGVuZGVyIG1vZGVsIGZvciB0aGUgY2xpZW504oCZcyBGU3R1ZGlvIGNvbXBvbmVudC4nLAogICAgdGFnczogWyczRCAvIEhNSScsICdCbGVuZGVyJywgJ0ZTdHVkaW8nLCAnU3lzdGVtcyBhdWRpdCddLAogICAgbGluazogeyBsYWJlbDogJ0V4cGxvcmUgdGhlIDNEIG1vZGVsJywgaHJlZjogJyN3b3JrJywgd29yazogJ3R3aW4nIH0KICB9LAogIHsKICAgIGRhdGU6ICcyMDI2LjA5IOKAlCAyMDI2LjEyJywKICAgIHJvbGU6ICdUZWFjaGluZyBBc3Npc3RhbnQnLAogICAgb3JnOiAnWGnigJlhbiBKaWFvdG9uZy1MaXZlcnBvb2wgVW5pdmVyc2l0eSDCtyBTdXpob3UnLAogICAgZGV0YWlsOiAnVEEgZm9yIE1hdGhlbWF0aWNzIGZvciBBSSAmIERhdGEgU2NpZW5jZSwgTmV0d29ya2luZyAmIERpc3RyaWJ1dGVkIENvbXB1dGluZyBhbmQgVGVjaG5vbG9neSBGdW5kYW1lbnRhbHMg4oCUIDUgY2xhc3NlcywgYWJvdXQgMTUwIHN0dWRlbnRzLiBNZW50b3JlZCBsYWIgc2Vzc2lvbnMgb24gZGVidWdnaW5nIGFuZCBwcm9ibGVtLXNvbHZpbmcuJywKICAgIHRhZ3M6IFsnVGVhY2hpbmcnLCAnTWVudG9yaW5nJywgJ0NvbW11bmljYXRpb24nXSwKICAgIGxpbms6IHsgbGFiZWw6ICdTZWUgbWVudG9yc2hpcCB3b3JrJywgaHJlZjogJyN3b3JrJywgd29yazogJ21lbnRvcnNoaXAnIH0KICB9LAogIHsKICAgIGRhdGU6ICcyMDI2LjA3IOKAlCAyMDI2LjA5JywKICAgIHJvbGU6ICdBSSBBbGdvcml0aG0gSW50ZXJuJywKICAgIG9yZzogJ0h1bmFuIFdhdGVyIFBsYW5uaW5nICYgRGVzaWduIEluc3RpdHV0ZScsCiAgICBkZXRhaWw6ICdDcmF3bGVkIGV2ZXJ5IHdhdGVyLXJlc291cmNlIHRlbmRlciBvbiBIdW5hbuKAmXMgcHVibGljIGJpZGRpbmcgcG9ydGFsIHNpbmNlIG1hY2hpbmUtbGVkIHRlbmRlcmluZy4gRml0dGVkIGEgbG9naXN0aWMgcmVncmVzc2lvbiB0byBsZWFybiB0aGUgcXVvdGUgYmFuZHMgY29tcGFuaWVzIGZhdm91ciBhbmQgZGVyaXZlZCB0aGUgd2lubmluZy1wcm9iYWJpbGl0eSBxdW90ZSBmb3IgdGhlIGluc3RpdHV0ZTsgYSBEZWVwU2VlayBsYXllciBzY29yZWQgY29tcGFueeKAk3Byb2plY3QgZml0LicsCiAgICB0YWdzOiBbJ0NyYXdsZXInLCAnTG9naXN0aWMgcmVncmVzc2lvbicsICdEZWVwU2VlayddLAogICAgbGluazogeyBsYWJlbDogJ1ZpZXcgdGhlIHRlbmRlciBtb2RlbCcsIGhyZWY6ICcjd29yaycsIHdvcms6ICd0ZW5kZXInIH0KICB9LAogIHsKICAgIGRhdGU6ICcyMDI2LjA2JywKICAgIHJvbGU6ICdTaW11bHRhbmVvdXMgSW50ZXJwcmV0ZXIgJiBUZWNobmljYWwgVHJhbnNsYXRvcicsCiAgICBvcmc6ICdPZWN1c3NlIFJlc2Vydm9pciBQcm9qZWN0IMK3IFRpbW9yLUxlc3RlJywKICAgIGRldGFpbDogJ0ludGVycHJldGVkIGhpZ2gtbGV2ZWwgbmVnb3RpYXRpb24gYW5kIGJpZGRpbmcgbWVldGluZ3MgYW5kIHRyYW5zbGF0ZWQgYSBsYXJnZSBib2R5IG9mIHdhdGVyLWVuZ2luZWVyaW5nIGRvY3VtZW50cy4gQWxzbyBidWlsdCBhbiBpbnRlcmFjdGl2ZSBmbG9vZCB2aXN1YWxpc2F0aW9uIGZvciB0aGUgR292ZXJub3Igb2YgT2VjdXNzZTogcmVhbCBkcm9uZS1zdXJ2ZXllZCB0ZXJyYWluIHdpdGggYSByYWluZmFsbCBzbGlkZXIgdGhhdCBmbG9vZHMgdGhlIHZhbGxleS4nLAogICAgdGFnczogWydJbnRlcnByZXRhdGlvbicsICdXYXRlciBlbmdpbmVlcmluZycsICdXZWIgdmlzdWFsaXNhdGlvbiddLAogICAgbGluazogeyBsYWJlbDogJ0V4cGxvcmUgdGhlIGZsb29kIG1vZGVsJywgaHJlZjogJyN3b3JrJywgd29yazogJ2Zsb29kJyB9CiAgfSwKICB7CiAgICBkYXRlOiAnMjAyNS4wNiDigJQgMjAyNS4wOScsCiAgICByb2xlOiAnRWRnZSBDb21wdXRpbmcgUiZEIEludGVybicsCiAgICBvcmc6ICdIdW5hbiBXYXRlciBQbGFubmluZyAmIERlc2lnbiBJbnN0aXR1dGUnLAogICAgZGV0YWlsOiAnUHJvcG9zZWQgbWlncmF0aW5nIGxlZ2FjeSBSVFVzIGZyb20gTUNVcyB0byBoaWdoLXBlcmZvcm1hbmNlIENQVXMgc28gdGhlIGJvYXJkIGNhbiBydW4gYW4gb24tZGV2aWNlIHZpc2lvbiBtb2RlbCB0aGF0IHJlYWRzIHdhdGVyIGxldmVsIGF0IHRoZSBlZGdlIGFuZCBzZW5kcyBvbmx5IHRoZSByZXN1bHQg4oCUIHdpdGggdGhlIGZpbmFsIGdhdGUgZGVjaXNpb24ga2VwdCBieSBzdGFmZi4nLAogICAgdGFnczogWydFZGdlIEFJJywgJ1JUVScsICdDViBhdCB0aGUgZWRnZScsICdIdW1hbi1pbi10aGUtbG9vcCddLAogICAgbGluazogeyBsYWJlbDogJ0V4cGxvcmUgdGhlIFJUVSBib2FyZCcsIGhyZWY6ICcjd29yaycsIHdvcms6ICdydHUnIH0KICB9LAogIHsKICAgIGRhdGU6ICcyMDI1LjAyIOKAlCAyMDI1LjA2JywKICAgIHJvbGU6ICdBSSArIERyb25lIFJlc2VhcmNoIEludGVybicsCiAgICBvcmc6ICdaaGljaGVuZyBIdWlzaGFuZyBJbmZvIFRlY2ggwrcgRGFtIFNhZmV0eSBDZW50ZXInLAogICAgZGV0YWlsOiAnVXNlZCBpbmZyYXJlZCB0ZW1wZXJhdHVyZSBkaWZmZXJlbmNlcyB0byBmaW5kIHNlZXBhZ2UgYW5kIHBpcGluZyBpbnZpc2libGUgaW4gdmlzaWJsZSBsaWdodC4gRnVzZWQgUkdCIHRvIGZpbHRlciB2ZWdldGF0aW9uIGFuZCB3YXRlciwgcmVhZCBSVEsgY29vcmRpbmF0ZXMgZnJvbSBkcm9uZSBpbWFnZXJ5IGFuZCBwbG90dGVkIHRoZW0gb24gbWFwcyBzbyBjcmV3cyBjb3VsZCBuYXZpZ2F0ZSBzdHJhaWdodCB0byBlYWNoIHByb2JsZW0gcG9pbnQuIFRoaXMgaXMgd2hlcmUgVGhlcm1vU2lnaHQgYmVnYW4uJywKICAgIHRhZ3M6IFsnVGhlcm1hbCBpbWFnaW5nJywgJ1JHQiBmdXNpb24nLCAnUlRLIGdlbycsICdPcmlnaW4gb2YgVGhlcm1vU2lnaHQnXSwKICAgIGxpbms6IHsgbGFiZWw6ICdTZWUgdGhlIGluZnJhcmVkIHdvcmsnLCBocmVmOiAnI3dvcmsnLCB3b3JrOiAnZHJvbmUnIH0KICB9LAogIHsKICAgIGRhdGU6ICcyMDI0LjA2IOKAlCAyMDI0LjA4JywKICAgIHJvbGU6ICdTb2Z0d2FyZSBBcmNoaXRlY3R1cmUgJiBVSSBEZXNpZ24gSW50ZXJuJywKICAgIG9yZzogJ1pob25neGlhbmcgSW50ZWxsaWdlbnQgQ29uc3RydWN0aW9uIMK3IE1pZGRsZSBQbGF0Zm9ybScsCiAgICBkZXRhaWw6ICdUaGUgY29tcGFueSB3YW50ZWQgb25lIEVSUCBhY3Jvc3MgZXZlcnkgYnVzaW5lc3MgbGluZTsgdmVuZG9yIGRlbW9zIGxvb2tlZCB1Z2x5IGFuZCBmZWx0IHN0aWZmLCBzbyB0aGUgdGVhbSBkZXNpZ25lZCB0aGUgY29tcG9uZW50IGludGVyYWN0aW9ucyBpbi1ob3VzZSDigJQgZWlnaHQtZG90IGxvYWRpbmcsIHdhdmUgdmFsaWRhdGlvbiwgdHJpcGxlLXBldGFsIGV4cGFuc2lvbiwgZm9sZGVyIGRyb3AgYW5kIGNhcmQgc3RhY2suJywKICAgIHRhZ3M6IFsnVUkgLyBVWCcsICdEZXNpZ24gc3lzdGVtcycsICdQcm90b3R5cGluZyddLAogICAgbGluazogeyBsYWJlbDogJ1ZpZXcgdGhlIG1pY3JvLWludGVyYWN0aW9ucycsIGhyZWY6ICcjd29yaycsIHdvcms6ICd1eCcgfQogIH0sCiAgewogICAgZGF0ZTogJzIwMjMuMDYg4oCUIDIwMjMuMDgnLAogICAgcm9sZTogJ0VtYmVkZGVkIFN5c3RlbXMgSW50ZXJuJywKICAgIG9yZzogJ1poaWNoZW5nIEh1aXNoYW5nIEluZm9ybWF0aW9uIFRlY2hub2xvZ3knLAogICAgZGV0YWlsOiAnSGFuZHMtb24gU1RNMzIgd29yazogZGV2ZWxvcGVkIGFuZCBkZWJ1Z2dlZCBzdGVwcGVyLW1vdG9yIGNvbnRyb2wgbG9naWMgYnkgcmVhZGluZyB0aGUgbW90b3IgYXMgc3RhdG9yIHdpbmRpbmdzLCByb3RvciBhbmQgYmVhcmluZ3MgcmF0aGVyIHRoYW4gYSBibGFjayBib3guJywKICAgIHRhZ3M6IFsnU1RNMzInLCAnRW1iZWRkZWQgQycsICdNb3RvciBjb250cm9sJ10sCiAgICBsaW5rOiB7IGxhYmVsOiAnSW5zaWRlIHRoZSBtb3RvcicsIGhyZWY6ICcjd29yaycsIHdvcms6ICdtb3RvcicgfQogIH0KXTsK
+/**
+ * Real work history from the interactive CV. Each role shows the capability
+ * it added — the through-line that makes the ThermoSight build credible.
+ */
+export const roles = [
+  {
+    date: '2026.10 — 2026.11',
+    role: 'Digital Twin Developer',
+    org: 'Changsha University of Science & Technology · Bucket-wheel Reclaimer',
+    detail: 'Built a digital-twin HMI binding a 3D model to six motion channels — travel, slew, luff, wheel, belt and tripper — and audited axes and limits so the animation matched the real machine. Delivered the node-binding spec and Blender model for the client’s FStudio component.',
+    tags: ['3D / HMI', 'Blender', 'FStudio', 'Systems audit'],
+    link: { label: 'Explore the 3D model', href: '#work', work: 'twin' }
+  },
+  {
+    date: '2026.09 — 2026.12',
+    role: 'Teaching Assistant',
+    org: 'Xi’an Jiaotong-Liverpool University · Suzhou',
+    detail: 'TA for Mathematics for AI & Data Science, Networking & Distributed Computing and Technology Fundamentals — 5 classes, about 150 students. Mentored lab sessions on debugging and problem-solving.',
+    tags: ['Teaching', 'Mentoring', 'Communication'],
+    link: { label: 'See mentorship work', href: '#work', work: 'mentorship' }
+  },
+  {
+    date: '2026.07 — 2026.09',
+    role: 'AI Algorithm Intern',
+    org: 'Hunan Water Planning & Design Institute',
+    detail: 'Crawled every water-resource tender on Hunan’s public bidding portal since machine-led tendering. Fitted a logistic regression to learn the quote bands companies favour and derived the winning-probability quote for the institute; a DeepSeek layer scored company–project fit.',
+    tags: ['Crawler', 'Logistic regression', 'DeepSeek'],
+    link: { label: 'View the tender model', href: '#work', work: 'tender' }
+  },
+  {
+    date: '2026.06',
+    role: 'Simultaneous Interpreter & Technical Translator',
+    org: 'Oecusse Reservoir Project · Timor-Leste',
+    detail: 'Interpreted high-level negotiation and bidding meetings and translated a large body of water-engineering documents. Also built an interactive flood visualisation for the Governor of Oecusse: real drone-surveyed terrain with a rainfall slider that floods the valley.',
+    tags: ['Interpretation', 'Water engineering', 'Web visualisation'],
+    link: { label: 'Explore the flood model', href: '#work', work: 'flood' }
+  },
+  {
+    date: '2025.06 — 2025.09',
+    role: 'Edge Computing R&D Intern',
+    org: 'Hunan Water Planning & Design Institute',
+    detail: 'Proposed migrating legacy RTUs from MCUs to high-performance CPUs so the board can run an on-device vision model that reads water level at the edge and sends only the result — with the final gate decision kept by staff.',
+    tags: ['Edge AI', 'RTU', 'CV at the edge', 'Human-in-the-loop'],
+    link: { label: 'Explore the RTU board', href: '#work', work: 'rtu' }
+  },
+  {
+    date: '2025.02 — 2025.06',
+    role: 'AI + Drone Research Intern',
+    org: 'Zhicheng Huishang Info Tech · Dam Safety Center',
+    detail: 'Used infrared temperature differences to find seepage and piping invisible in visible light. Fused RGB to filter vegetation and water, read RTK coordinates from drone imagery and plotted them on maps so crews could navigate straight to each problem point. This is where ThermoSight began.',
+    tags: ['Thermal imaging', 'RGB fusion', 'RTK geo', 'Origin of ThermoSight'],
+    link: { label: 'See the infrared work', href: '#work', work: 'drone' }
+  },
+  {
+    date: '2024.06 — 2024.08',
+    role: 'Software Architecture & UI Design Intern',
+    org: 'Zhongxiang Intelligent Construction · Middle Platform',
+    detail: 'The company wanted one ERP across every business line; vendor demos looked ugly and felt stiff, so the team designed the component interactions in-house — eight-dot loading, wave validation, triple-petal expansion, folder drop and card stack.',
+    tags: ['UI / UX', 'Design systems', 'Prototyping'],
+    link: { label: 'View the micro-interactions', href: '#work', work: 'ux' }
+  },
+  {
+    date: '2023.06 — 2023.08',
+    role: 'Embedded Systems Intern',
+    org: 'Zhicheng Huishang Information Technology',
+    detail: 'Hands-on STM32 work: developed and debugged stepper-motor control logic by reading the motor as stator windings, rotor and bearings rather than a black box.',
+    tags: ['STM32', 'Embedded C', 'Motor control'],
+    link: { label: 'Inside the motor', href: '#work', work: 'motor' }
+  }
+];

@@ -1,1 +1,264 @@
-LyoqCiAqIFdvcmsgZGlhbG9nIOKAlCB0aGUgcmVhbCBwcm9qZWN0cyBiZWhpbmQgdGhlIENWLgogKiBTdGF0aWMgY2FyZHMgc2hvdyBpbWFnZXJ5OyBmbG9vZCAvIFJUVSAvIG1vdG9yIGNhcmRzIG1vdW50IHRoZSBhY3R1YWwKICogdGhyZWUuanMgc2NlbmVzIGZyb20gdGhlIENWIChsYXp5IGltcG9ydGVkIG9uIGZpcnN0IG9wZW4pLgogKi8KaW1wb3J0IHsgd29ya0NhcmRzIH0gZnJvbSAnLi4vZGF0YS93b3JrLmpzJzsKCmNvbnN0IFZJU1VBTFMgPSB7CiAgb3JiaXQ6IGA8ZGl2IGNsYXNzPSJ3Zy1vcmJpdCI+JHtBcnJheS5mcm9tKHsgbGVuZ3RoOiA4IH0sIChfLCBpKSA9PiBgPGkgc3R5bGU9Ii0taToke2l9Ij48L2k+YCkuam9pbignJyl9PC9kaXY+YCwKICB3YXZlOiBgPGRpdiBjbGFzcz0id2ctd2F2ZSI+JHtBcnJheS5mcm9tKHsgbGVuZ3RoOiA1IH0sIChfLCBpKSA9PiBgPGkgc3R5bGU9Ii0taToke2l9Ij48L2k+YCkuam9pbignJyl9PC9kaXY+YCwKICBwZXRhbDogYDxzdmcgY2xhc3M9IndnLXN2ZyIgdmlld0JveD0iMCAwIDY0IDY0IiBhcmlhLWhpZGRlbj0idHJ1ZSI+CiAgICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgwIDMyIDMyKSI+PHBhdGggZD0iTTMyIDMyIEMyNCAyNiAyNCAxNCAzMiAxMCBDNDAgMTQgNDAgMjYgMzIgMzIgWiIgZmlsbD0iI2U4NTUyZiIvPjwvZz4KICAgIDxnIHRyYW5zZm9ybT0icm90YXRlKDEyMCAzMiAzMikiPjxwYXRoIGQ9Ik0zMiAzMiBDMjQgMjYgMjQgMTQgMzIgMTAgQzQwIDE0IDQwIDI2IDMyIDMyIFoiIGZpbGw9IiNmMmYwZWUiLz48L2c+CiAgICA8ZyB0cmFuc2Zvcm09InJvdGF0ZSgyNDAgMzIgMzIpIj48cGF0aCBkPSJNMzIgMzIgQzI0IDI2IDI0IDE0IDMyIDEwIEM0MCAxNCA0MCAyNiAzMiAzMiBaIiBmaWxsPSIjZjJmMGVlIiBvcGFjaXR5PSIuMzUiLz48L2c+CiAgPC9zdmc+YCwKICBmb2xkZXI6IGA8ZGl2IGNsYXNzPSJ3Zy1mb2xkZXIiPjxkaXYgY2xhc3M9IndnLWZvbGRlci10cmF5Ij48c3BhbiBjbGFzcz0id2ctZG9jIj48L3NwYW4+PC9kaXY+PC9kaXY+YCwKICBzdGFjazogYDxzdmcgY2xhc3M9IndnLXN2ZyIgdmlld0JveD0iMCAwIDY0IDY0IiBhcmlhLWhpZGRlbj0idHJ1ZSI+CiAgICA8cmVjdCB4PSIxMiIgeT0iMTQiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxMiIgcng9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YyZjBlZSIgc3Ryb2tlLW9wYWNpdHk9Ii4yNSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDxyZWN0IHg9IjE3IiB5PSIzOCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjEyIiByeD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjJmMGVlIiBzdHJva2Utb3BhY2l0eT0iLjI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMTIiIHk9IjI2IiB3aWR0aD0iMzQiIGhlaWdodD0iMTIiIHJ4PSIzIiBmaWxsPSIjZjJmMGVlIiBzdHJva2U9IiNmMmYwZWUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8cGF0aCBkPSJNNTMgMjh2MTBtMCAwLTMtM20zIDMgMy0zIiBmaWxsPSJub25lIiBzdHJva2U9IiNlODU1MmYiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPC9zdmc+YCwKICBtb3RvcjogYDxzdmcgY2xhc3M9IndnLXN2ZyB3Zy1tb3RvciIgdmlld0JveD0iMCAwIDIyMCAxNDAiIGFyaWEtaGlkZGVuPSJ0cnVlIj4KICAgIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YyZjBlZSIgc3Ryb2tlLXdpZHRoPSIxLjYiPgogICAgICA8cmVjdCB4PSIxNiIgeT0iNDYiIHdpZHRoPSIzMCIgaGVpZ2h0PSI0OCIgcng9IjQiIHN0cm9rZS1vcGFjaXR5PSIuNTUiLz4KICAgICAgPHJlY3QgeD0iNTIiIHk9IjM0IiB3aWR0aD0iMzQiIGhlaWdodD0iNzIiIHJ4PSI1IiBzdHJva2Utb3BhY2l0eT0iLjgiLz4KICAgICAgPGNpcmNsZSBjeD0iMTEyIiBjeT0iNzAiIHI9IjI3IiBzdHJva2U9IiNlODU1MmYiLz4KICAgICAgPGNpcmNsZSBjeD0iMTEyIiBjeT0iNzAiIHI9IjkiIHN0cm9rZS1vcGFjaXR5PSIuOSIvPgogICAgICA8cmVjdCB4PSIxNDgiIHk9IjQwIiB3aWR0aD0iMjYiIGhlaWdodD0iNjAiIHJ4PSI0IiBzdHJva2Utb3BhY2l0eT0iLjU1Ii8+CiAgICAgIDxyZWN0IHg9IjE4MCIgeT0iNDgiIHdpZHRoPSIyNCIgaGVpZ2h0PSI0NCIgcng9IjQiIHN0cm9rZS1vcGFjaXR5PSIuNCIvPgogICAgPC9nPgogICAgPGcgZmlsbD0iIzliOThhMyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOCIgbGV0dGVyLXNwYWNpbmc9IjEiPgogICAgICA8dGV4dCB4PSIxMiIgeT0iMTEwIj5FTkQgQ0FQPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTgiPlNUQVRPUjwvdGV4dD4KICAgICAgPHRleHQgeD0iOTYiIHk9IjExMCI+Uk9UT1I8L3RleHQ+PHRleHQgeD0iMTQ0IiB5PSIxMTIiPkJFQVJJTkc8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjE3NiIgeT0iMTA4Ij5DQVA8L3RleHQ+CiAgICA8L2c+CiAgICA8ZyBzdHJva2U9IiM2YzY5NzUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iMyA0Ij4KICAgICAgPGxpbmUgeDE9IjQ2IiB5MT0iNzAiIHgyPSI1MiIgeTI9IjcwIi8+PGxpbmUgeDE9Ijg2IiB5MT0iNzAiIHgyPSI4NSIgeTI9IjcwIi8+CiAgICAgIDxsaW5lIHgxPSIxMzkiIHkxPSI3MCIgeDI9IjE0OCIgeTI9IjcwIi8+PGxpbmUgeDE9IjE3NCIgeTE9IjcwIiB4Mj0iMTgwIiB5Mj0iNzAiLz4KICAgIDwvZz4KICA8L3N2Zz5gCn07Cgpjb25zdCBTQ0VORV9NT0RVTEVTID0gewogIGZsb29kOiAoKSA9PiBpbXBvcnQoJy4uLzNkL29lY3Vzc2UuanMnKSwKICBydHU6ICgpID0+IGltcG9ydCgnLi4vM2QvcnR1LmpzJyksCiAgc3RlcHBlcjogKCkgPT4gaW1wb3J0KCcuLi8zZC9zdGVwcGVyLmpzJyksCn07CmNvbnN0IHNjZW5lTG9hZHMgPSB7fTsKZnVuY3Rpb24gbG9hZFNjZW5lKG5hbWUpIHsKICBpZiAoIVNDRU5FX01PRFVMRVNbbmFtZV0pIHJldHVybiBQcm9taXNlLnJlc29sdmUoKTsKICBpZiAoIXNjZW5lTG9hZHNbbmFtZV0pIHsKICAgIHNjZW5lTG9hZHNbbmFtZV0gPSBTQ0VORV9NT0RVTEVTW25hbWVdKCkuY2F0Y2goKGUpID0+IHsKICAgICAgZGVsZXRlIHNjZW5lTG9hZHNbbmFtZV07CiAgICAgIGNvbnNvbGUuZXJyb3IoJ1t3b3JrXSAzRCBzY2VuZSBmYWlsZWQgdG8gbG9hZCcsIG5hbWUsIGUpOwogICAgICB0aHJvdyBlOwogICAgfSk7CiAgfQogIHJldHVybiBzY2VuZUxvYWRzW25hbWVdOwp9CgpmdW5jdGlvbiB2aXN1YWxNYXJrdXAoc3RlcCkgewogIGlmIChzdGVwLmltYWdlKSByZXR1cm4gYDxpbWcgc3JjPSIke3N0ZXAuaW1hZ2V9IiBhbHQ9IiR7c3RlcC5sYWJlbH0iPmA7CiAgcmV0dXJuIGA8ZGl2IGNsYXNzPSJ3Zy12aXN1YWwgd2ctdmlzdWFsLSR7c3RlcC52aXN1YWx9Ij4ke1ZJU1VBTFNbc3RlcC52aXN1YWxdIHx8ICcnfTwvZGl2PmA7Cn0KCmV4cG9ydCBmdW5jdGlvbiBjcmVhdGVXb3JrR2FsbGVyeSh7IG92ZXJsYXksIGRpYWxvZywgdHdpblZpZXdlciB9ID0ge30pIHsKICBpZiAoIW92ZXJsYXkgfHwgIWRpYWxvZykgcmV0dXJuOwoKICBjb25zdCBraWNrZXJFbCA9IGRpYWxvZy5xdWVyeVNlbGVjdG9yKCcud2cta2lja2VyJyk7CiAgY29uc3QgdGl0bGVFbCA9IGRpYWxvZy5xdWVyeVNlbGVjdG9yKCcud2ctdGl0bGUnKTsKICBjb25zdCBsaXN0RWwgPSBkaWFsb2cucXVlcnlTZWxlY3RvcignLndnLWxpc3QnKTsKICBjb25zdCByb2xlRWwgPSBkaWFsb2cucXVlcnlTZWxlY3RvcignLndnLXJvbGUnKTsKICBjb25zdCB0ZXh0RWwgPSBkaWFsb2cucXVlcnlTZWxlY3RvcignLndnLXRleHQnKTsKICBjb25zdCBzdGFja0VsID0gZGlhbG9nLnF1ZXJ5U2VsZWN0b3IoJy53Zy10YWdzJyk7CiAgY29uc3Qgc3RhdGljRWwgPSBkaWFsb2cucXVlcnlTZWxlY3RvcignI3dnU3RhdGljJyk7CiAgY29uc3QgY291bnRFbCA9IGRpYWxvZy5xdWVyeVNlbGVjdG9yKCcud2ctY291bnQnKTsKICBjb25zdCBjbG9zZUJ0biA9IGRpYWxvZy5xdWVyeVNlbGVjdG9yKCcud2ctY2xvc2UnKTsKICBjb25zdCBzY2VuZUVscyA9IHsKICAgIGZsb29kOiBkaWFsb2cucXVlcnlTZWxlY3RvcignI3NjZW5lRmxvb2QnKSwKICAgIHJ0dTogZGlhbG9nLnF1ZXJ5U2VsZWN0b3IoJyNzY2VuZVJ0dScpLAogICAgc3RlcHBlcjogZGlhbG9nLnF1ZXJ5U2VsZWN0b3IoJyNzY2VuZVN0ZXBwZXInKSwKICAgIHR3aW46IGRpYWxvZy5xdWVyeVNlbGVjdG9yKCcjc2NlbmVUd2luJyksCiAgfTsKICBjb25zdCBsb2FkaW5nRWwgPSBkaWFsb2cucXVlcnlTZWxlY3RvcignI29lYy1sb2FkaW5nJyk7CiAgY29uc3QgcmFpbklucHV0ID0gZGlhbG9nLnF1ZXJ5U2VsZWN0b3IoJyNvZWMtcmFpbicpOwogIGNvbnN0IHJhaW5WYWx1ZSA9IGRpYWxvZy5xdWVyeVNlbGVjdG9yKCcjb2VjLXJhaW4tdmFsdWUnKTsKICBjb25zdCBjdWVzID0gewogICAgcnR1OiBkaWFsb2cucXVlcnlTZWxlY3RvcignI3J0dS1jdWUnKSwKICAgIHN0ZXBwZXI6IGRpYWxvZy5xdWVyeVNlbGVjdG9yKCcjc3RlcHBlci1jdWUnKSwKICB9OwoKICBsZXQgYWN0aXZlID0gbnVsbDsKICBsZXQgaW5kZXggPSAwOwogIGxldCBsYXN0Rm9jdXMgPSBudWxsOwogIGxldCBhY3RpdmVTY2VuZSA9IG51bGw7CiAgbGV0IGN1ZVJhZiA9IDA7CiAgbGV0IGxvYWRUaW1lciA9IDA7CiAgbGV0IGxhc3RBc3NlbWJsZWQgPSBudWxsOwoKICBjb25zdCBieUlkID0gT2JqZWN0LmZyb21FbnRyaWVzKHdvcmtDYXJkcy5tYXAoKGNhcmQpID0+IFtjYXJkLmlkLCBjYXJkXSkpOwoKICAvLyBFeHBlcmllbmNlIHRpbWVsaW5lIGVudHJpZXMgb3BlbiBhIHNwZWNpZmljIGNhc2UgZGlyZWN0bHkuCiAgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnW2RhdGEtd29yay1vcGVuXScpLmZvckVhY2goKGxpbmspID0+IHsKICAgIGxpbmsuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCAoZSkgPT4gewogICAgICBjb25zdCBjYXJkID0gYnlJZFtsaW5rLmRhdGFzZXQud29ya09wZW5dOwogICAgICBpZiAoY2FyZCkgeyBlLnByZXZlbnREZWZhdWx0KCk7IG9wZW4oY2FyZCk7IH0KICAgIH0pOwogIH0pOwoKICAvKiAtLS0tLS0tLS0tIDNEIHNjZW5lIGxpZmVjeWNsZSAtLS0tLS0tLS0tICovCiAgZnVuY3Rpb24gc3RvcFNjZW5lKCkgewogICAgaWYgKGN1ZVJhZikgeyBjYW5jZWxBbmltYXRpb25GcmFtZShjdWVSYWYpOyBjdWVSYWYgPSAwOyB9CiAgICBpZiAobG9hZFRpbWVyKSB7IGNsZWFyVGltZW91dChsb2FkVGltZXIpOyBsb2FkVGltZXIgPSAwOyB9CiAgICBpZiAoYWN0aXZlU2NlbmUgPT09ICdmbG9vZCcpIHdpbmRvdy5vZWN1c3NlQWN0aXZlID0gZmFsc2U7CiAgICBpZiAoYWN0aXZlU2NlbmUgPT09ICdydHUnKSB3aW5kb3cucnR1QWN0aXZlID0gZmFsc2U7CiAgICBpZiAoYWN0aXZlU2NlbmUgPT09ICdzdGVwcGVyJykgd2luZG93LnN0ZXBwZXJBY3RpdmUgPSBmYWxzZTsKICAgIGlmIChhY3RpdmVTY2VuZSA9PT0gJ3R3aW4nKSB0d2luVmlld2VyPy5kZWFjdGl2YXRlKCk7CiAgICBPYmplY3QudmFsdWVzKHNjZW5lRWxzKS5mb3JFYWNoKChlbCkgPT4geyBpZiAoZWwpIGVsLmhpZGRlbiA9IHRydWU7IH0pOwogICAgYWN0aXZlU2NlbmUgPSBudWxsOwogICAgbGFzdEFzc2VtYmxlZCA9IG51bGw7CiAgfQoKICBmdW5jdGlvbiB1cGRhdGVDdWUoKSB7CiAgICBpZiAoIWFjdGl2ZVNjZW5lIHx8IG92ZXJsYXkuZ2V0QXR0cmlidXRlKCdhcmlhLWhpZGRlbicpICE9PSAnZmFsc2UnKSB7IGN1ZVJhZiA9IDA7IHJldHVybjsgfQogICAgaWYgKGFjdGl2ZVNjZW5lID09PSAncnR1JyB8fCBhY3RpdmVTY2VuZSA9PT0gJ3N0ZXBwZXInKSB7CiAgICAgIGNvbnN0IGdldCA9IGFjdGl2ZVNjZW5lID09PSAncnR1JyA/IHdpbmRvdy5ydHVBc3NlbWJseSA6IHdpbmRvdy5zdGVwcGVyQXNzZW1ibHk7CiAgICAgIGlmIChnZXQpIHsKICAgICAgICBjb25zdCBhc3NlbWJsZWQgPSBnZXQoKSA+PSAwLjkwOwogICAgICAgIGlmIChhc3NlbWJsZWQgIT09IGxhc3RBc3NlbWJsZWQpIHsKICAgICAgICAgIGxhc3RBc3NlbWJsZWQgPSBhc3NlbWJsZWQ7CiAgICAgICAgICBjb25zdCBjdWUgPSBjdWVzW2FjdGl2ZVNjZW5lXTsKICAgICAgICAgIGlmIChjdWUpIHsKICAgICAgICAgICAgY3VlLmNsYXNzTGlzdC50b2dnbGUoJ2RvbmUnLCBhc3NlbWJsZWQpOwogICAgICAgICAgICBjdWUudGV4dENvbnRlbnQgPSBhc3NlbWJsZWQKICAgICAgICAgICAgICA/ICfinJMgQVNTRU1CTEVEIMK3IFNDUk9MTCBVUCBUTyBFWFBMT0RFJwogICAgICAgICAgICAgIDogKGFjdGl2ZVNjZW5lID09PSAncnR1JyA/ICfihpMgU0NST0xMIFRPIEFTU0VNQkxFJyA6ICfihpMgU0NST0xMIFRPIEFTU0VNQkxFIMK3IFNDUk9MTCBVUCBUTyBFWFBMT0RFJyk7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICBjdWVSYWYgPSByZXF1ZXN0QW5pbWF0aW9uRnJhbWUodXBkYXRlQ3VlKTsKICB9CgogIGZ1bmN0aW9uIG1vdW50U2NlbmUobmFtZSkgewogICAgc3RvcFNjZW5lKCk7CiAgICBhY3RpdmVTY2VuZSA9IG5hbWU7CiAgICBpZiAobG9hZGluZ0VsICYmIG5hbWUgPT09ICdmbG9vZCcpIGxvYWRpbmdFbC5jbGFzc0xpc3QucmVtb3ZlKCdoaWRkZW4nKTsKICAgIE9iamVjdC5lbnRyaWVzKHNjZW5lRWxzKS5mb3JFYWNoKChba2V5LCBlbF0pID0+IHsgaWYgKGVsKSBlbC5oaWRkZW4gPSBrZXkgIT09IG5hbWU7IH0pOwogICAgaWYgKHN0YXRpY0VsKSBzdGF0aWNFbC5oaWRkZW4gPSB0cnVlOwoKICAgIGxvYWRTY2VuZShuYW1lKS50aGVuKCgpID0+IHJlcXVlc3RBbmltYXRpb25GcmFtZSgoKSA9PiB7CiAgICAgIGlmIChhY3RpdmVTY2VuZSAhPT0gbmFtZSB8fCBvdmVybGF5LmdldEF0dHJpYnV0ZSgnYXJpYS1oaWRkZW4nKSAhPT0gJ2ZhbHNlJykgcmV0dXJuOwogICAgICB3aW5kb3cuX19vZWNVc2VyTW92ZWQgPSBmYWxzZTsKICAgICAgd2luZG93Ll9fcnR1VXNlck1vdmVkID0gZmFsc2U7CiAgICAgIGlmIChuYW1lID09PSAnZmxvb2QnKSB7CiAgICAgICAgd2luZG93Lm9lY3Vzc2VSZXNpemU/LigpOwogICAgICAgIHdpbmRvdy5vZWN1c3NlU3RhcnRMb29wPy4oKTsKICAgICAgICBsb2FkVGltZXIgPSBzZXRUaW1lb3V0KCgpID0+IGxvYWRpbmdFbD8uY2xhc3NMaXN0LmFkZCgnaGlkZGVuJyksIDkwMDApOwogICAgICB9IGVsc2UgaWYgKG5hbWUgPT09ICdydHUnKSB7CiAgICAgICAgd2luZG93LnJ0dVJlc2V0Py4oKTsKICAgICAgICB3aW5kb3cucnR1UmVzaXplPy4oKTsKICAgICAgICB3aW5kb3cucnR1U3RhcnRMb29wPy4oKTsKICAgICAgfSBlbHNlIGlmIChuYW1lID09PSAnc3RlcHBlcicpIHsKICAgICAgICB3aW5kb3cuc3RlcHBlclJlc2V0Py4oKTsKICAgICAgICB3aW5kb3cuc3RlcHBlclJlc2l6ZT8uKCk7CiAgICAgICAgd2luZG93LnN0ZXBwZXJTdGFydExvb3A/LigpOwogICAgICB9IGVsc2UgaWYgKG5hbWUgPT09ICd0d2luJykgewogICAgICAgIHR3aW5WaWV3ZXI/LmFjdGl2YXRlKCk7CiAgICAgICAgcmVxdWVzdEFuaW1hdGlvbkZyYW1lKCgpID0+IHR3aW5WaWV3ZXI/LnJlc2l6ZSgpKTsKICAgICAgfQogICAgICBpZiAoIWN1ZVJhZikgY3VlUmFmID0gcmVxdWVzdEFuaW1hdGlvbkZyYW1lKHVwZGF0ZUN1ZSk7CiAgICB9KSkuY2F0Y2goKCkgPT4gewogICAgICBpZiAobG9hZGluZ0VsICYmIGFjdGl2ZVNjZW5lID09PSAnZmxvb2QnKSBsb2FkaW5nRWwudGV4dENvbnRlbnQgPSAnM0QgVU5BVkFJTEFCTEUnOwogICAgfSk7CiAgfQoKICB3aW5kb3cucnR1Q2xvc2VSZXF1ZXN0ID0gKCkgPT4gY2xvc2UoKTsKICB3aW5kb3cuc3RlcHBlckNsb3NlUmVxdWVzdCA9ICgpID0+IGNsb3NlKCk7CiAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoJ29lY3Vzc2UtcmVhZHknLCAoKSA9PiBsb2FkaW5nRWw/LmNsYXNzTGlzdC5hZGQoJ2hpZGRlbicpKTsKCiAgZGlhbG9nLnF1ZXJ5U2VsZWN0b3JBbGwoJ1tkYXRhLXNjZW5lLWFjdGlvbl0nKS5mb3JFYWNoKChidG4pID0+IHsKICAgIGJ0bi5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsIChlKSA9PiB7CiAgICAgIGUuc3RvcFByb3BhZ2F0aW9uKCk7CiAgICAgIGNvbnN0IHNldHRlciA9IGJ0bi5kYXRhc2V0LnNjZW5lID09PSAncnR1JyA/IHdpbmRvdy5ydHVTZXRBc3NlbWJseSA6IHdpbmRvdy5zdGVwcGVyU2V0QXNzZW1ibHk7CiAgICAgIHNldHRlcj8uKGJ0bi5kYXRhc2V0LnNjZW5lQWN0aW9uID09PSAnYXNzZW1ibGUnID8gMSA6IDApOwogICAgfSk7CiAgfSk7CgogIC8qIC0tLS0tLS0tLS0gZGlhbG9nIGNvbnRlbnQgLS0tLS0tLS0tLSAqLwogIGZ1bmN0aW9uIHNob3dTdGVwKGkpIHsKICAgIGlmICghYWN0aXZlKSByZXR1cm47CiAgICBpbmRleCA9IE1hdGgubWF4KDAsIE1hdGgubWluKGFjdGl2ZS5zdGVwcy5sZW5ndGggLSAxLCBpKSk7CiAgICBjb25zdCBzdGVwID0gYWN0aXZlLnN0ZXBzW2luZGV4XTsKICAgIHJvbGVFbC50ZXh0Q29udGVudCA9IHN0ZXAucm9sZTsKICAgIHRleHRFbC50ZXh0Q29udGVudCA9IHN0ZXAudGV4dDsKICAgIHN0YWNrRWwuaW5uZXJIVE1MID0gc3RlcC5zdGFjay5tYXAoKHMpID0+IGA8c3Bhbj4ke3N9PC9zcGFuPmApLmpvaW4oJycpOwogICAgY291bnRFbC50ZXh0Q29udGVudCA9IGAke1N0cmluZyhpbmRleCArIDEpLnBhZFN0YXJ0KDIsICcwJyl9IC8gJHtTdHJpbmcoYWN0aXZlLnN0ZXBzLmxlbmd0aCkucGFkU3RhcnQoMiwgJzAnKX1gOwogICAgbGlzdEVsLnF1ZXJ5U2VsZWN0b3JBbGwoJ2J1dHRvbicpLmZvckVhY2goKGIsIG4pID0+IHsKICAgICAgYi5jbGFzc0xpc3QudG9nZ2xlKCdvbicsIG4gPT09IGluZGV4KTsKICAgICAgYi5zZXRBdHRyaWJ1dGUoJ2FyaWEtcHJlc3NlZCcsIFN0cmluZyhuID09PSBpbmRleCkpOwogICAgfSk7CgogICAgaWYgKGFjdGl2ZS5zY2VuZSkgewogICAgICBpZiAoYWN0aXZlLnNjZW5lID09PSAnZmxvb2QnKSB7CiAgICAgICAgLy8gU3RlcCAzIGlzIHRoZSBzaW11bGF0aW9uIGl0c2VsZjogcmFpc2UgdGhlIHJhaW5mYWxsIGlmIHN0aWxsIGRyeS4KICAgICAgICBpZiAoaW5kZXggPT09IDIgJiYgcmFpbklucHV0ICYmIHBhcnNlRmxvYXQocmFpbklucHV0LnZhbHVlKSA8IDIwKSB7CiAgICAgICAgICByYWluSW5wdXQudmFsdWUgPSAnMTU4LjUnOwogICAgICAgICAgcmFpblZhbHVlICYmIChyYWluVmFsdWUudGV4dENvbnRlbnQgPSAnMTU4LjUnKTsKICAgICAgICAgIHdpbmRvdy5vZWN1c3NlU2ltdWxhdGU/LigxNTguNSk7CiAgICAgICAgfQogICAgICB9IGVsc2UgaWYgKGFjdGl2ZS5zY2VuZSAhPT0gJ3R3aW4nKSB7CiAgICAgICAgY29uc3Qgc2V0dGVyID0gYWN0aXZlLnNjZW5lID09PSAncnR1JyA/IHdpbmRvdy5ydHVTZXRBc3NlbWJseSA6IHdpbmRvdy5zdGVwcGVyU2V0QXNzZW1ibHk7CiAgICAgICAgLy8gRXhwbG9kZWQgdmlldyBmaXJzdCwgYXNzZW1ibGVkIGJvYXJkIC8gbW90b3Igd2hlbiB0aGUgZGV0YWlsIGlzIGRpc2N1c3NlZC4KICAgICAgICBzZXR0ZXI/LihpbmRleCA9PT0gMCA/IDAgOiAxKTsKICAgICAgfQogICAgfSBlbHNlIGlmIChzdGF0aWNFbCkgewogICAgICBzdGF0aWNFbC5oaWRkZW4gPSBmYWxzZTsKICAgICAgc3RhdGljRWwuaW5uZXJIVE1MID0gdmlzdWFsTWFya3VwKHN0ZXApOwogICAgfQogIH0KCiAgZnVuY3Rpb24gb3BlbihjYXJkKSB7CiAgICBhY3RpdmUgPSBjYXJkOwogICAgbGFzdEZvY3VzID0gZG9jdW1lbnQuYWN0aXZlRWxlbWVudDsKICAgIGtpY2tlckVsLnRleHRDb250ZW50ID0gY2FyZC5raWNrZXI7CiAgICB0aXRsZUVsLnRleHRDb250ZW50ID0gY2FyZC50aXRsZTsKICAgIGxpc3RFbC5pbm5lckhUTUwgPSBjYXJkLnN0ZXBzLm1hcCgoc3RlcCwgaSkgPT4KICAgICAgYDxsaT48YnV0dG9uIHR5cGU9ImJ1dHRvbiIgZGF0YS1zdGVwPSIke2l9IiBhcmlhLXByZXNzZWQ9ImZhbHNlIj48c3Bhbj4ke1N0cmluZyhpICsgMSkucGFkU3RhcnQoMiwgJzAnKX08L3NwYW4+JHtzdGVwLmxhYmVsfTwvYnV0dG9uPjwvbGk+YAogICAgKS5qb2luKCcnKTsKICAgIGxpc3RFbC5xdWVyeVNlbGVjdG9yQWxsKCdidXR0b24nKS5mb3JFYWNoKChiKSA9PiB7CiAgICAgIGIuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCAoKSA9PiBzaG93U3RlcChwYXJzZUludChiLmRhdGFzZXQuc3RlcCwgMTApKSk7CiAgICB9KTsKICAgIHNob3dTdGVwKDApOwogICAgaWYgKGNhcmQuc2NlbmUpIG1vdW50U2NlbmUoY2FyZC5zY2VuZSk7CiAgICBlbHNlIHsgc3RvcFNjZW5lKCk7IGlmIChzdGF0aWNFbCkgc3RhdGljRWwuaGlkZGVuID0gZmFsc2U7IH0KICAgIG92ZXJsYXkuc2V0QXR0cmlidXRlKCdhcmlhLWhpZGRlbicsICdmYWxzZScpOwogICAgZG9jdW1lbnQuYm9keS5zdHlsZS5vdmVyZmxvdyA9ICdoaWRkZW4nOwogICAgZGlhbG9nLnNjcm9sbFRvcCA9IDA7CiAgICBjbG9zZUJ0bj8uZm9jdXMoeyBwcmV2ZW50U2Nyb2xsOiB0cnVlIH0pOwogIH0KCiAgZnVuY3Rpb24gY2xvc2UoKSB7CiAgICBpZiAob3ZlcmxheS5nZXRBdHRyaWJ1dGUoJ2FyaWEtaGlkZGVuJykgPT09ICd0cnVlJykgcmV0dXJuOwogICAgc3RvcFNjZW5lKCk7CiAgICBvdmVybGF5LnNldEF0dHJpYnV0ZSgnYXJpYS1oaWRkZW4nLCAndHJ1ZScpOwogICAgZG9jdW1lbnQuYm9keS5zdHlsZS5vdmVyZmxvdyA9ICcnOwogICAgbGFzdEZvY3VzPy5mb2N1cz8uKHsgcHJldmVudFNjcm9sbDogdHJ1ZSB9KTsKICB9CgogIGNsb3NlQnRuPy5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsIGNsb3NlKTsKICBvdmVybGF5LmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJywgKGUpID0+IHsgaWYgKGUudGFyZ2V0ID09PSBvdmVybGF5KSBjbG9zZSgpOyB9KTsKICBkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdrZXlkb3duJywgKGUpID0+IHsKICAgIGlmIChlLmtleSA9PT0gJ0VzY2FwZScgJiYgb3ZlcmxheS5nZXRBdHRyaWJ1dGUoJ2FyaWEtaGlkZGVuJykgPT09ICdmYWxzZScpIGNsb3NlKCk7CiAgfSk7CiAgLy8gRG93bi1zY3JvbGwgb3V0c2lkZSB0aGUgM0Qgc3RhZ2UgY2xvc2VzOyBpbnNpZGUgdGhlIHN0YWdlIHRoZSBzY2VuZSBvd25zIGl0LgogIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCd3aGVlbCcsIChlKSA9PiB7CiAgICBpZiAob3ZlcmxheS5nZXRBdHRyaWJ1dGUoJ2FyaWEtaGlkZGVuJykgIT09ICdmYWxzZScgfHwgZS5kZWx0YVkgPD0gMikgcmV0dXJuOwogICAgY29uc3QgdCA9IGUudGFyZ2V0OwogICAgaWYgKHQ/LmNsb3Nlc3Q/LignLndnLTNkLCBpbnB1dCwgdGV4dGFyZWEsIHNlbGVjdCcpKSByZXR1cm47CiAgICBpZiAoZGlhbG9nLnNjcm9sbEhlaWdodCAtIGRpYWxvZy5zY3JvbGxUb3AgLSBkaWFsb2cuY2xpZW50SGVpZ2h0ID4gMikgcmV0dXJuOwogICAgY2xvc2UoKTsKICB9LCB7IHBhc3NpdmU6IHRydWUgfSk7Cn0K
+/**
+ * Work dialog — the real projects behind the CV.
+ * Static cards show imagery; flood / RTU / motor cards mount the actual
+ * three.js scenes from the CV (lazy imported on first open).
+ */
+import { workCards } from '../data/work.js';
+
+const VISUALS = {
+  orbit: `<div class="wg-orbit">${Array.from({ length: 8 }, (_, i) => `<i style="--i:${i}"></i>`).join('')}</div>`,
+  wave: `<div class="wg-wave">${Array.from({ length: 5 }, (_, i) => `<i style="--i:${i}"></i>`).join('')}</div>`,
+  petal: `<svg class="wg-svg" viewBox="0 0 64 64" aria-hidden="true">
+    <g transform="rotate(0 32 32)"><path d="M32 32 C24 26 24 14 32 10 C40 14 40 26 32 32 Z" fill="#e8552f"/></g>
+    <g transform="rotate(120 32 32)"><path d="M32 32 C24 26 24 14 32 10 C40 14 40 26 32 32 Z" fill="#f2f0ee"/></g>
+    <g transform="rotate(240 32 32)"><path d="M32 32 C24 26 24 14 32 10 C40 14 40 26 32 32 Z" fill="#f2f0ee" opacity=".35"/></g>
+  </svg>`,
+  folder: `<div class="wg-folder"><div class="wg-folder-tray"><span class="wg-doc"></span></div></div>`,
+  stack: `<svg class="wg-svg" viewBox="0 0 64 64" aria-hidden="true">
+    <rect x="12" y="14" width="34" height="12" rx="3" fill="none" stroke="#f2f0ee" stroke-opacity=".25" stroke-width="1.5"/>
+    <rect x="17" y="38" width="34" height="12" rx="3" fill="none" stroke="#f2f0ee" stroke-opacity=".25" stroke-width="1.5"/>
+    <rect x="12" y="26" width="34" height="12" rx="3" fill="#f2f0ee" stroke="#f2f0ee" stroke-width="1.5"/>
+    <path d="M53 28v10m0 0-3-3m3 3 3-3" fill="none" stroke="#e8552f" stroke-width="1.8"/>
+  </svg>`,
+  motor: `<svg class="wg-svg wg-motor" viewBox="0 0 220 140" aria-hidden="true">
+    <g fill="none" stroke="#f2f0ee" stroke-width="1.6">
+      <rect x="16" y="46" width="30" height="48" rx="4" stroke-opacity=".55"/>
+      <rect x="52" y="34" width="34" height="72" rx="5" stroke-opacity=".8"/>
+      <circle cx="112" cy="70" r="27" stroke="#e8552f"/>
+      <circle cx="112" cy="70" r="9" stroke-opacity=".9"/>
+      <rect x="148" y="40" width="26" height="60" rx="4" stroke-opacity=".55"/>
+      <rect x="180" y="48" width="24" height="44" rx="4" stroke-opacity=".4"/>
+    </g>
+    <g fill="#9b98a3" font-family="sans-serif" font-size="8" letter-spacing="1">
+      <text x="12" y="110">END CAP</text><text x="50" y="118">STATOR</text>
+      <text x="96" y="110">ROTOR</text><text x="144" y="112">BEARING</text>
+      <text x="176" y="108">CAP</text>
+    </g>
+    <g stroke="#6c6975" stroke-width="1" stroke-dasharray="3 4">
+      <line x1="46" y1="70" x2="52" y2="70"/><line x1="86" y1="70" x2="85" y2="70"/>
+      <line x1="139" y1="70" x2="148" y2="70"/><line x1="174" y1="70" x2="180" y2="70"/>
+    </g>
+  </svg>`
+};
+
+const SCENE_MODULES = {
+  flood: () => import('../3d/oecusse.js'),
+  rtu: () => import('../3d/rtu.js'),
+  stepper: () => import('../3d/stepper.js'),
+};
+const sceneLoads = {};
+function loadScene(name) {
+  if (!SCENE_MODULES[name]) return Promise.resolve();
+  if (!sceneLoads[name]) {
+    sceneLoads[name] = SCENE_MODULES[name]().catch((e) => {
+      delete sceneLoads[name];
+      console.error('[work] 3D scene failed to load', name, e);
+      throw e;
+    });
+  }
+  return sceneLoads[name];
+}
+
+function visualMarkup(step) {
+  if (step.image) return `<img src="${step.image}" alt="${step.label}">`;
+  return `<div class="wg-visual wg-visual-${step.visual}">${VISUALS[step.visual] || ''}</div>`;
+}
+
+export function createWorkGallery({ overlay, dialog, twinViewer } = {}) {
+  if (!overlay || !dialog) return;
+
+  const kickerEl = dialog.querySelector('.wg-kicker');
+  const titleEl = dialog.querySelector('.wg-title');
+  const listEl = dialog.querySelector('.wg-list');
+  const roleEl = dialog.querySelector('.wg-role');
+  const textEl = dialog.querySelector('.wg-text');
+  const stackEl = dialog.querySelector('.wg-tags');
+  const staticEl = dialog.querySelector('#wgStatic');
+  const countEl = dialog.querySelector('.wg-count');
+  const closeBtn = dialog.querySelector('.wg-close');
+  const sceneEls = {
+    flood: dialog.querySelector('#sceneFlood'),
+    rtu: dialog.querySelector('#sceneRtu'),
+    stepper: dialog.querySelector('#sceneStepper'),
+    twin: dialog.querySelector('#sceneTwin'),
+  };
+  const loadingEl = dialog.querySelector('#oec-loading');
+  const rainInput = dialog.querySelector('#oec-rain');
+  const rainValue = dialog.querySelector('#oec-rain-value');
+  const cues = {
+    rtu: dialog.querySelector('#rtu-cue'),
+    stepper: dialog.querySelector('#stepper-cue'),
+  };
+
+  let active = null;
+  let index = 0;
+  let lastFocus = null;
+  let activeScene = null;
+  let cueRaf = 0;
+  let loadTimer = 0;
+  let lastAssembled = null;
+
+  const byId = Object.fromEntries(workCards.map((card) => [card.id, card]));
+
+  // Experience timeline entries open a specific case directly.
+  document.querySelectorAll('[data-work-open]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      const card = byId[link.dataset.workOpen];
+      if (card) { e.preventDefault(); open(card); }
+    });
+  });
+
+  /* ---------- 3D scene lifecycle ---------- */
+  function stopScene() {
+    if (cueRaf) { cancelAnimationFrame(cueRaf); cueRaf = 0; }
+    if (loadTimer) { clearTimeout(loadTimer); loadTimer = 0; }
+    if (activeScene === 'flood') window.oecusseActive = false;
+    if (activeScene === 'rtu') window.rtuActive = false;
+    if (activeScene === 'stepper') window.stepperActive = false;
+    if (activeScene === 'twin') twinViewer?.deactivate();
+    Object.values(sceneEls).forEach((el) => { if (el) el.hidden = true; });
+    activeScene = null;
+    lastAssembled = null;
+  }
+
+  function updateCue() {
+    if (!activeScene || overlay.getAttribute('aria-hidden') !== 'false') { cueRaf = 0; return; }
+    if (activeScene === 'rtu' || activeScene === 'stepper') {
+      const get = activeScene === 'rtu' ? window.rtuAssembly : window.stepperAssembly;
+      if (get) {
+        const assembled = get() >= 0.90;
+        if (assembled !== lastAssembled) {
+          lastAssembled = assembled;
+          const cue = cues[activeScene];
+          if (cue) {
+            cue.classList.toggle('done', assembled);
+            cue.textContent = assembled
+              ? '✓ ASSEMBLED · SCROLL UP TO EXPLODE'
+              : (activeScene === 'rtu' ? '↓ SCROLL TO ASSEMBLE' : '↓ SCROLL TO ASSEMBLE · SCROLL UP TO EXPLODE');
+          }
+        }
+      }
+    }
+    cueRaf = requestAnimationFrame(updateCue);
+  }
+
+  function mountScene(name) {
+    stopScene();
+    activeScene = name;
+    if (loadingEl && name === 'flood') loadingEl.classList.remove('hidden');
+    Object.entries(sceneEls).forEach(([key, el]) => { if (el) el.hidden = key !== name; });
+    if (staticEl) staticEl.hidden = true;
+
+    loadScene(name).then(() => requestAnimationFrame(() => {
+      if (activeScene !== name || overlay.getAttribute('aria-hidden') !== 'false') return;
+      window.__oecUserMoved = false;
+      window.__rtuUserMoved = false;
+      if (name === 'flood') {
+        window.oecusseResize?.();
+        window.oecusseStartLoop?.();
+        loadTimer = setTimeout(() => loadingEl?.classList.add('hidden'), 9000);
+      } else if (name === 'rtu') {
+        window.rtuReset?.();
+        window.rtuResize?.();
+        window.rtuStartLoop?.();
+      } else if (name === 'stepper') {
+        window.stepperReset?.();
+        window.stepperResize?.();
+        window.stepperStartLoop?.();
+      } else if (name === 'twin') {
+        twinViewer?.activate();
+        requestAnimationFrame(() => twinViewer?.resize());
+      }
+      if (!cueRaf) cueRaf = requestAnimationFrame(updateCue);
+    })).catch(() => {
+      if (loadingEl && activeScene === 'flood') loadingEl.textContent = '3D UNAVAILABLE';
+    });
+  }
+
+  window.rtuCloseRequest = () => close();
+  window.stepperCloseRequest = () => close();
+  window.addEventListener('oecusse-ready', () => loadingEl?.classList.add('hidden'));
+
+  dialog.querySelectorAll('[data-scene-action]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const setter = btn.dataset.scene === 'rtu' ? window.rtuSetAssembly : window.stepperSetAssembly;
+      setter?.(btn.dataset.sceneAction === 'assemble' ? 1 : 0);
+    });
+  });
+
+  /* ---------- dialog content ---------- */
+  function showStep(i) {
+    if (!active) return;
+    index = Math.max(0, Math.min(active.steps.length - 1, i));
+    const step = active.steps[index];
+    roleEl.textContent = step.role;
+    textEl.textContent = step.text;
+    stackEl.innerHTML = step.stack.map((s) => `<span>${s}</span>`).join('');
+    countEl.textContent = `${String(index + 1).padStart(2, '0')} / ${String(active.steps.length).padStart(2, '0')}`;
+    listEl.querySelectorAll('button').forEach((b, n) => {
+      b.classList.toggle('on', n === index);
+      b.setAttribute('aria-pressed', String(n === index));
+    });
+
+    if (active.scene) {
+      if (active.scene === 'flood') {
+        // Step 3 is the simulation itself: raise the rainfall if still dry.
+        if (index === 2 && rainInput && parseFloat(rainInput.value) < 20) {
+          rainInput.value = '158.5';
+          rainValue && (rainValue.textContent = '158.5');
+          window.oecusseSimulate?.(158.5);
+        }
+      } else if (active.scene !== 'twin') {
+        const setter = active.scene === 'rtu' ? window.rtuSetAssembly : window.stepperSetAssembly;
+        // Exploded view first, assembled board / motor when the detail is discussed.
+        setter?.(index === 0 ? 0 : 1);
+      }
+    } else if (staticEl) {
+      staticEl.hidden = false;
+      staticEl.innerHTML = visualMarkup(step);
+    }
+  }
+
+  function open(card) {
+    active = card;
+    lastFocus = document.activeElement;
+    kickerEl.textContent = card.kicker;
+    titleEl.textContent = card.title;
+    listEl.innerHTML = card.steps.map((step, i) =>
+      `<li><button type="button" data-step="${i}" aria-pressed="false"><span>${String(i + 1).padStart(2, '0')}</span>${step.label}</button></li>`
+    ).join('');
+    listEl.querySelectorAll('button').forEach((b) => {
+      b.addEventListener('click', () => showStep(parseInt(b.dataset.step, 10)));
+    });
+    showStep(0);
+    if (card.scene) mountScene(card.scene);
+    else { stopScene(); if (staticEl) staticEl.hidden = false; }
+    overlay.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    dialog.scrollTop = 0;
+    closeBtn?.focus({ preventScroll: true });
+  }
+
+  function close() {
+    if (overlay.getAttribute('aria-hidden') === 'true') return;
+    stopScene();
+    overlay.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    lastFocus?.focus?.({ preventScroll: true });
+  }
+
+  closeBtn?.addEventListener('click', close);
+  overlay.addEventListener('click', (e) => { if (e.target === overlay) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && overlay.getAttribute('aria-hidden') === 'false') close();
+  });
+  // Down-scroll outside the 3D stage closes; inside the stage the scene owns it.
+  window.addEventListener('wheel', (e) => {
+    if (overlay.getAttribute('aria-hidden') !== 'false' || e.deltaY <= 2) return;
+    const t = e.target;
+    if (t?.closest?.('.wg-3d, input, textarea, select')) return;
+    if (dialog.scrollHeight - dialog.scrollTop - dialog.clientHeight > 2) return;
+    close();
+  }, { passive: true });
+}

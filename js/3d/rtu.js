@@ -1,1 +1,457 @@
-LyogPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiAgIFJUVSDCtyBFZGdlIENvbXB1dGluZyDigJQgcmVhbCBmaXZlLWxheWVyIFBDQgogICBPcGVuOiAxNSBjb21wb25lbnRzIGhvdmVyIGFib3ZlLCBmaXZlIGNvcHBlciBsYXllcnMgc3ByZWFkCiAgIGFwYXJ0IGJlbG93IChlYWNoIHNob3dpbmcgaXRzIG93biBFREEgYXJ0d29yaykuIFNjcm9sbCBkb3duCiAgIGluIHRoZSBzdGFnZTogbGF5ZXJzIHN0YWNrIGludG8gT05FIGJvYXJkIGFuZCBjb21wb25lbnRzIHNlYXQKICAgb24gdG9wOyB0YXAgYSBsYXllciB0byBsaWZ0IGl0IG91dC4gU2Nyb2xsIHVwIHJldmVyc2VzIGl0LgogICA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gKi8KaW1wb3J0ICogYXMgVEhSRUUgZnJvbSAndGhyZWUnOwppbXBvcnQgeyBPcmJpdENvbnRyb2xzIH0gZnJvbSAndGhyZWUvYWRkb25zL2NvbnRyb2xzL09yYml0Q29udHJvbHMuanMnOwoKY29uc3Qgc3RhZ2UgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncnR1LXN0YWdlJyk7CmlmIChzdGFnZSkgewogIC8vIHBvcyA9IHBoeXNpY2FsIHN0YWNrIHBvc2l0aW9uLCAwID0gdG9wIGxheWVyLCA0ID0gYm90dG9tIGxheWVyCiAgY29uc3QgTEFZRVJTID0gWwogICAgeyBrZXk6ICd0b3AnLCAgICAgICBlbjogJzAxICBUT1AgTEFZT1VUJywgICAgIHpoOiAnMDEgIOmhtuWxguW4g+WxgCcsICBmaWxlOiAnLi9hc3NldHMvcnR1L3RvcC1lbmgud2VicCcsICAgICAgIHBvczogMCB9LAogICAgeyBrZXk6ICd0b3Bjb3BwZXInLCBlbjogJzAyICBUT1AgQ09QUEVSJywgICAgIHpoOiAnMDIgIOmhtuWxgumTnOeulCcsICBmaWxlOiAnLi9hc3NldHMvcnR1L3RvcGNvcHBlci1lbmgud2VicCcsIHBvczogMSB9LAogICAgeyBrZXk6ICdib3R0b20nLCAgICBlbjogJzAzICBCT1RUT00gTEFZRVInLCAgIHpoOiAnMDMgIOW6leWxgicsICAgICAgZmlsZTogJy4vYXNzZXRzL3J0dS9ib3R0b20tZW5oLndlYnAnLCAgICBwb3M6IDQgfSwKICAgIHsga2V5OiAnc2lnbmFsMScsICAgZW46ICcwNCAgU0lHTkFMIExBWUVSIDEnLCB6aDogJzA0ICDkv6Hlj7flsYIgMScsICBmaWxlOiAnLi9hc3NldHMvcnR1L3NpZ25hbDEtZW5oLndlYnAnLCAgIHBvczogMiB9LAogICAgeyBrZXk6ICdzaWduYWwyJywgICBlbjogJzA1ICBTSUdOQUwgTEFZRVIgMicsIHpoOiAnMDUgIOS/oeWPt+WxgiAyJywgIGZpbGU6ICcuL2Fzc2V0cy9ydHUvc2lnbmFsMi1lbmgud2VicCcsICAgcG9zOiAzIH0sCiAgXTsKCiAgY29uc3Qgc2NlbmUgPSBuZXcgVEhSRUUuU2NlbmUoKTsKICBzY2VuZS5iYWNrZ3JvdW5kID0gbnVsbDsgICAgICAgICAgICAgICAgICAgICAgIC8vIOmAj+WHuua1heiJsuejqOeggueOu+eSg+iInuWPsAogIGNvbnN0IFcgPSAoKSA9PiBNYXRoLm1heCgxLCBzdGFnZS5jbGllbnRXaWR0aCk7CiAgY29uc3QgSCA9ICgpID0+IE1hdGgubWF4KDEsIHN0YWdlLmNsaWVudEhlaWdodCk7CgogIGNvbnN0IGNhbWVyYSA9IG5ldyBUSFJFRS5QZXJzcGVjdGl2ZUNhbWVyYSg0NSwgVygpIC8gSCgpLCAwLjAxLCAzMCk7CiAgLy8g54K45byA5pe26YCA6L+c55yL5YWo5bGA77yb5ZCI5oui5pe25o6o6L+R55yL5p2/5a2Q57uG6IqC77yI55So5oi35omL5Yqo5peL6L2s5ZCO5LiN5YaN5bmy6aKE77yJCiAgY29uc3QgY2FtUG9zZSA9IGZ1bmN0aW9uIChhKSB7CiAgICBjb25zdCBtb2JpbGUgPSB3aW5kb3cuaW5uZXJXaWR0aCA8PSA4NjA7CiAgICBjb25zdCBvcGVuID0gbW9iaWxlID8geyBwOlswLjQwLDEuNzUsNC43XSwgdDpbMC4zMCwwLjAyLDBdIH0KICAgICAgICAgICAgICAgICAgICAgICAgOiB7IHA6WzAuMzQsMS4zOCwzLjU1XSwgdDpbMC4zMCwwLjAwLDBdIH07CiAgICAvLyDmiYvmnLrkuIrljaHniYfmlLbotbfmoIfpopjlkI7vvIzplZzlpLTnlaXlvq7mjqjov5HlubbkuIvnp7vop4bngrnvvIzorqnmlbTlnZcgUENCIOWxheS4reWNoOa7oeiInuWPsOOAggogICAgY29uc3QgY2xvc2UgPSBtb2JpbGUKICAgICAgPyAod2luZG93Ll9fcnR1RnVsbFZpZXcgPyB7IHA6WzAuNDIsMS4zMiwzLjQ1XSwgdDpbMC40MCwtMC4yOCwwXSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDogeyBwOlswLjQyLDEuNTUsMy42XSwgIHQ6WzAuNDAsMC4wMiwwXSB9KQogICAgICA6IHsgcDpbMC4zMCwxLjEwLDIuNzVdLCB0OlswLjQyLDAuMDIsMF0gfTsKICAgIGNvbnN0IHEgPSBNYXRoLm1heCgwLCBNYXRoLm1pbigxLCBhIC8gMC45KSk7CiAgICBjb25zdCBrID0gcSA8IDAuNSA/IDQqcSpxKnEgOiAxIC0gTWF0aC5wb3coLTIqcSArIDIsIDMpLzI7CiAgICByZXR1cm4gewogICAgICBwOiBvcGVuLnAubWFwKCh2LCBpKSA9PiB2ICsgKGNsb3NlLnBbaV0gLSB2KSAqIGspLAogICAgICB0OiBvcGVuLnQubWFwKCh2LCBpKSA9PiB2ICsgKGNsb3NlLnRbaV0gLSB2KSAqIGspCiAgICB9OwogIH07CiAgewogICAgY29uc3QgaCA9IGNhbVBvc2UoMCk7CiAgICBjYW1lcmEucG9zaXRpb24uc2V0KC4uLmgucCk7CiAgfQogIGNvbnN0IHJlbmRlcmVyID0gbmV3IFRIUkVFLldlYkdMUmVuZGVyZXIoeyBhbnRpYWxpYXM6IHRydWUsIGFscGhhOiB0cnVlLCBwb3dlclByZWZlcmVuY2U6IHdpbmRvdy5tYXRjaE1lZGlhKCcobWF4LXdpZHRoOjc2MHB4KScpLm1hdGNoZXMgPyAnZGVmYXVsdCcgOiAnaGlnaC1wZXJmb3JtYW5jZScgfSk7CiAgcmVuZGVyZXIuc2V0Q2xlYXJBbHBoYSgwKTsKICByZW5kZXJlci5zZXRTaXplKFcoKSwgSCgpKTsKICByZW5kZXJlci5zZXRQaXhlbFJhdGlvKE1hdGgubWluKHdpbmRvdy5kZXZpY2VQaXhlbFJhdGlvIHx8IDEsIDIpKTsKICByZW5kZXJlci50b25lTWFwcGluZyA9IFRIUkVFLkFDRVNGaWxtaWNUb25lTWFwcGluZzsKICByZW5kZXJlci50b25lTWFwcGluZ0V4cG9zdXJlID0gMS4xNTsKICBzdGFnZS5hcHBlbmRDaGlsZChyZW5kZXJlci5kb21FbGVtZW50KTsKCiAgY29uc3QgY29udHJvbHMgPSBuZXcgT3JiaXRDb250cm9scyhjYW1lcmEsIHJlbmRlcmVyLmRvbUVsZW1lbnQpOwogIHsKICAgIGNvbnN0IGggPSBjYW1Qb3NlKDApOwogICAgY29udHJvbHMudGFyZ2V0LnNldCguLi5oLnQpOwogIH0KICBjb250cm9scy5lbmFibGVEYW1waW5nID0gdHJ1ZTsKICBjb250cm9scy5kYW1waW5nRmFjdG9yID0gMC4wNzsKICBjb250cm9scy5taW5EaXN0YW5jZSA9IDEuNjsKICBjb250cm9scy5tYXhEaXN0YW5jZSA9IDg7CiAgY29udHJvbHMubWF4UG9sYXJBbmdsZSA9IE1hdGguUEkgKiAwLjQ5OwogIGNvbnRyb2xzLnVwZGF0ZSgpOwoKICBzY2VuZS5hZGQobmV3IFRIUkVFLkFtYmllbnRMaWdodCgweGZmZmZmZiwgMC43OCkpOwogIGNvbnN0IGtleSA9IG5ldyBUSFJFRS5EaXJlY3Rpb25hbExpZ2h0KDB4ZmZmZmZmLCAxLjQ1KTsKICBrZXkucG9zaXRpb24uc2V0KDEuNiwgMi44LCAxLjYpOyBzY2VuZS5hZGQoa2V5KTsKICBjb25zdCBmaWxsID0gbmV3IFRIUkVFLkRpcmVjdGlvbmFsTGlnaHQoMHg5ZmM0ZmYsIDAuNDIpOwogIGZpbGwucG9zaXRpb24uc2V0KC0xLjUsIDEuNCwgLTEuNCk7IHNjZW5lLmFkZChmaWxsKTsKICBjb25zdCByaW0gPSBuZXcgVEhSRUUuUG9pbnRMaWdodCgweDdmZDhiOCwgMC41LCA3KTsKICByaW0ucG9zaXRpb24uc2V0KDEuNywgMS4xLCAwKTsgc2NlbmUuYWRkKHJpbSk7CgogIC8qIC0tLS0tLS0tLS0gZml2ZSBwaHlzaWNhbCBQQ0IgbGF5ZXJzIC0tLS0tLS0tLS0gKi8KICBjb25zdCBCT0FSRF9XID0gMi40LCBCT0FSRF9EID0gMS41LCBMQVlFUl9UID0gMC4wMTQ7CiAgY29uc3QgQ0xPU0VfR0FQID0gMC4wMTk7ICAgICAgICAgICAgICAvLyDlkIjmi6Lml7blsYLpl7Tot53vvIjlj6DmiJDkuIDlnZfljprmnb/vvIkKICBjb25zdCBDTE9TRURfVE9QID0gMC4wNDM7ICAgICAgICAgICAgIC8vIOWQiOaLouaXtuacgOS4iuWxguS4reW/gyB5CiAgY29uc3QgRVhQTE9ERV9UT1AgPSAwLjEwLCBTUFJFQUQgPSAwLjI1OyAvLyDngrjlvIDml7bmnIDkuIrlsYIgeSDkuI7lsYLpl7Tot50KICBjb25zdCBUT1BfWSA9IENMT1NFRF9UT1AgKyBMQVlFUl9UIC8gMjsgICAvLyDpm7bku7bokL3kvY3nmoTmnb/pnaLpq5jluqYKICBjb25zdCBjbGFtcCA9ICh2LCBhLCBiKSA9PiBNYXRoLm1heChhLCBNYXRoLm1pbihiLCB2KSk7CiAgY29uc3QgZWFzZSA9IHQgPT4gKHQgPCAwLjUgPyA0ICogdCAqIHQgKiB0IDogMSAtIE1hdGgucG93KC0yICogdCArIDIsIDMpIC8gMik7CiAgZnVuY3Rpb24gbGF5ZXJZKHBvcywgYSkgewogICAgY29uc3Qgb3BlbiA9IEVYUExPREVfVE9QIC0gcG9zICogU1BSRUFEOwogICAgY29uc3QgY2xvc2VkID0gQ0xPU0VEX1RPUCAtIHBvcyAqIENMT1NFX0dBUDsKICAgIHJldHVybiBvcGVuICsgKGNsb3NlZCAtIG9wZW4pICogYTsKICB9CgogIGNvbnN0IHJpbU1hdCA9IG5ldyBUSFJFRS5NZXNoU3RhbmRhcmRNYXRlcmlhbCh7CiAgICBjb2xvcjogMHhhOWNiYjksIHJvdWdobmVzczogMC41NSwgbWV0YWxuZXNzOiAwLjA1LAogICAgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAsIGRlcHRoV3JpdGU6IHRydWUKICB9KTsKICBjb25zdCBsYXllck9ianMgPSBMQVlFUlMubWFwKEwgPT4gewogICAgY29uc3QgZmFjZSA9IG5ldyBUSFJFRS5NZXNoU3RhbmRhcmRNYXRlcmlhbCh7CiAgICAgIGNvbG9yOiAweGVhZjZmMSwgcm91Z2huZXNzOiAwLjUsIG1ldGFsbmVzczogMC4wMiwKICAgICAgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAsIGRlcHRoV3JpdGU6IHRydWUKICAgIH0pOwogICAgLy8gQm94R2VvbWV0cnkgZmFjZXM6ICt4IC14ICt5IC15ICt6IC16ICDihpIg6aG26Z2iKCt5KeaUvueUtei3r+WbvgogICAgY29uc3QgbWF0cyA9IFtyaW1NYXQsIHJpbU1hdCwgZmFjZSwgcmltTWF0LCByaW1NYXQsIHJpbU1hdF07CiAgICBjb25zdCBtZXNoID0gbmV3IFRIUkVFLk1lc2gobmV3IFRIUkVFLkJveEdlb21ldHJ5KEJPQVJEX1csIExBWUVSX1QsIEJPQVJEX0QpLCBtYXRzKTsKICAgIG1lc2gucG9zaXRpb24ueSA9IGxheWVyWShMLnBvcywgMCk7CiAgICBzY2VuZS5hZGQobWVzaCk7CiAgICByZXR1cm4geyBMLCBtZXNoLCBmYWNlLCB0ZXg6IG51bGwgfTsKICB9KTsKICAvLyDmr4/lsYLlkIToh6rotLToh6rlt7HnmoQgRURBIOWbvu+8jOeCuOW8gOaXtuWNs+WPr+mAkOWxgueci+a4heOAggogIC8vIOi0tOWbvuWPquWcqOWNoeeJh+mmluasoeaJk+W8gOaXtuS4i+i9ve+8jOmmluWxj+S4jeS4uuayoeS6uueci+eahCAzRCDljaHmtarotLnmtYHph4/jgIIKICBsZXQgdGV4dHVyZXNMb2FkZWQgPSBmYWxzZTsKICBmdW5jdGlvbiBsb2FkTGF5ZXJUZXh0dXJlcygpIHsKICAgIGlmICh0ZXh0dXJlc0xvYWRlZCkgcmV0dXJuOwogICAgdGV4dHVyZXNMb2FkZWQgPSB0cnVlOwogICAgY29uc3QgbG9hZGVyID0gbmV3IFRIUkVFLlRleHR1cmVMb2FkZXIoKTsKICAgIExBWUVSUy5mb3JFYWNoKChsLCBpKSA9PiB7CiAgICAgIGxvYWRlci5sb2FkKGwuZmlsZSwgdCA9PiB7CiAgICAgICAgdC5jb2xvclNwYWNlID0gVEhSRUUuU1JHQkNvbG9yU3BhY2U7CiAgICAgICAgdC5hbmlzb3Ryb3B5ID0gTWF0aC5taW4oOCwgcmVuZGVyZXIuY2FwYWJpbGl0aWVzLmdldE1heEFuaXNvdHJvcHkoKSk7CiAgICAgICAgbGF5ZXJPYmpzW2ldLnRleCA9IHQ7CiAgICAgICAgbGF5ZXJPYmpzW2ldLmZhY2UubWFwID0gdDsKICAgICAgICBsYXllck9ianNbaV0uZmFjZS5jb2xvci5zZXRIZXgoMHhmZmZmZmYpOwogICAgICAgIGxheWVyT2Jqc1tpXS5mYWNlLm5lZWRzVXBkYXRlID0gdHJ1ZTsKICAgICAgICBpZiAoaSA9PT0gMCkgeyBjb25zdCBiID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3J0dS1zdGF0dXMnKTsgaWYgKGIpIGIudGV4dENvbnRlbnQgPSAnTElWRSAzRCc7IH0KICAgICAgfSwgdW5kZWZpbmVkLCAoKSA9PiB7fSk7CiAgICB9KTsKICB9CiAgd2luZG93LnJ0dUVuc3VyZVRleHR1cmVzID0gbG9hZExheWVyVGV4dHVyZXM7CgogIC8qIC0tLS0tLS0tLS0gMTUgY29tcG9uZW50cyBob3ZlciBhYm92ZSwgdGhlbiBzZWF0IG9uIHRoZSB0b3AgbGF5ZXIgLS0tLS0tLS0tLSAqLwogIGNvbnN0IGNoaXBNYXQgPSBuZXcgVEhSRUUuTWVzaFBoeXNpY2FsTWF0ZXJpYWwoeyBjb2xvcjogMHgxNTFhMjAsIHJvdWdobmVzczogMC4zNCwgbWV0YWxuZXNzOiAwLjIyLCBjbGVhcmNvYXQ6IDAuMzUsIGNsZWFyY29hdFJvdWdobmVzczogMC40NSB9KTsKICBjb25zdCBjaGlwVG9wTWF0ID0gbmV3IFRIUkVFLk1lc2hTdGFuZGFyZE1hdGVyaWFsKHsgY29sb3I6IDB4MmIzMzNjLCByb3VnaG5lc3M6IDAuNDIsIG1ldGFsbmVzczogMC4yOCB9KTsKICBjb25zdCBwaW5NYXQgPSBuZXcgVEhSRUUuTWVzaFN0YW5kYXJkTWF0ZXJpYWwoeyBjb2xvcjogMHhkMGFlNGEsIHJvdWdobmVzczogMC4yNiwgbWV0YWxuZXNzOiAwLjgyIH0pOwogIGNvbnN0IG1ldGFsTWF0ID0gbmV3IFRIUkVFLk1lc2hTdGFuZGFyZE1hdGVyaWFsKHsgY29sb3I6IDB4YjRiZmM5LCByb3VnaG5lc3M6IDAuMjgsIG1ldGFsbmVzczogMC44NSB9KTsKICBjb25zdCBncmVlbk1hdCA9IG5ldyBUSFJFRS5NZXNoU3RhbmRhcmRNYXRlcmlhbCh7IGNvbG9yOiAweDFkNmIzYSwgcm91Z2huZXNzOiAwLjY4IH0pOwogIGNvbnN0IHNlYXRNYXQgPSBuZXcgVEhSRUUuTWVzaFN0YW5kYXJkTWF0ZXJpYWwoeyBjb2xvcjogMHgxMjNhMjYsIHJvdWdobmVzczogMC44LCBtZXRhbG5lc3M6IDAuMDQgfSk7CiAgY29uc3Qgc2VhdEVkZ2VNYXQgPSBuZXcgVEhSRUUuTWVzaFN0YW5kYXJkTWF0ZXJpYWwoeyBjb2xvcjogMHhiOTlhM2YsIHJvdWdobmVzczogMC40NSwgbWV0YWxuZXNzOiAwLjU1IH0pOwogIC8vIOavj+S4qiAzRCDpm7bku7bkuIvpnaLljovkuIDlnZfnhIrnm5jlupXluqfvvIznm5bkvY/otLTlm77ph4zljp/mnInnmoQgZm9vdHByaW50c++8jOiQveS9jeWQjuaJjeS4jeS8muWDj+a1ruWcqOS4iumdogogIGZ1bmN0aW9uIGFkZFNlYXQoZywgdywgZCkgewogICAgY29uc3QgZWRnZSA9IG5ldyBUSFJFRS5NZXNoKG5ldyBUSFJFRS5Cb3hHZW9tZXRyeSh3ICsgMC4wNDYsIDAuMDAyLCBkICsgMC4wNDYpLCBzZWF0RWRnZU1hdCk7CiAgICBlZGdlLnBvc2l0aW9uLnkgPSBUT1BfWSArIDAuMDAxOyBnLmFkZChlZGdlKTsKICAgIGNvbnN0IHBhZCA9IG5ldyBUSFJFRS5NZXNoKG5ldyBUSFJFRS5Cb3hHZW9tZXRyeSh3ICsgMC4wMywgMC4wMDQsIGQgKyAwLjAzKSwgc2VhdE1hdCk7CiAgICBwYWQucG9zaXRpb24ueSA9IFRPUF9ZICsgMC4wMDM7IGcuYWRkKHBhZCk7CiAgfQoKICBsZXQgc2VlZCA9IDIwMjYxMTI1OwogIGZ1bmN0aW9uIHJuZCgpIHsgc2VlZCA9IChzZWVkICogMTY2NDUyNSArIDEwMTM5MDQyMjMpICUgNDI5NDk2NzI5NjsgcmV0dXJuIHNlZWQgLyA0Mjk0OTY3Mjk2OyB9CiAgY29uc3QgcGFydHMgPSBbXTsKICBmdW5jdGlvbiBhZGRQYXJ0KGdyb3VwKSB7CiAgICBjb25zdCBmID0gZ3JvdXAucG9zaXRpb24uY2xvbmUoKTsKICAgIGNvbnN0IGlkeCA9IHBhcnRzLmxlbmd0aDsKICAgIGNvbnN0IGNvbCA9IGlkeCAlIDYsIHJvdyA9IE1hdGguZmxvb3IoaWR4IC8gNik7CiAgICBjb25zdCBleCA9IG5ldyBUSFJFRS5WZWN0b3IzKAogICAgICAtMS4wMCArIGNvbCAqIDAuNDAgKyAocm5kKCkgLSAwLjUpICogMC4wNCwKICAgICAgMC40OCArIHJvdyAqIDAuMTYgKyAocm5kKCkgLSAwLjUpICogMC4wMywKICAgICAgLTAuNTAgKyByb3cgKiAwLjQ2CiAgICApOwogICAgY29uc3QgZ3VpZGVHZW8gPSBuZXcgVEhSRUUuQnVmZmVyR2VvbWV0cnkoKS5zZXRGcm9tUG9pbnRzKFtleCwgZi5jbG9uZSgpLnNldFkoVE9QX1kgKyAwLjAyKV0pOwogICAgY29uc3QgZ3VpZGUgPSBuZXcgVEhSRUUuTGluZShndWlkZUdlbywgbmV3IFRIUkVFLkxpbmVEYXNoZWRNYXRlcmlhbCh7CiAgICAgIGNvbG9yOiAweDhjYjhhNiwgZGFzaFNpemU6IDAuMDM1LCBnYXBTaXplOiAwLjAyOCwgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAsIGRlcHRoV3JpdGU6IGZhbHNlCiAgICB9KSk7CiAgICBndWlkZS5jb21wdXRlTGluZURpc3RhbmNlcygpOyBzY2VuZS5hZGQoZ3VpZGUpOwogICAgcGFydHMucHVzaCh7CiAgICAgIGdyb3VwLCBmaW5hbDogZiwgZXhwbG9kZTogZXgsIGd1aWRlLAogICAgICBkZWxheTogTWF0aC5taW4oMSwgTWF0aC5zcXJ0KGYueCAqIGYueCArIGYueiAqIGYueikgLyAxLjE1KSwKICAgICAgc3Bpblg6IChybmQoKSAtIDAuNSkgKiAxLjYsIHNwaW5ZOiAocm5kKCkgLSAwLjUpICogMi4wLAogICAgICBhcmM6IDAuMTAgKyBybmQoKSAqIDAuMTQsIHBoYXNlOiBybmQoKSAqIE1hdGguUEkgKiAyLAogICAgfSk7CiAgICBzY2VuZS5hZGQoZ3JvdXApOwogIH0KICBmdW5jdGlvbiBtYWtlQ2hpcCh4LCB6LCB3LCBkLCBoKSB7CiAgICBjb25zdCBnID0gbmV3IFRIUkVFLkdyb3VwKCk7CiAgICBhZGRTZWF0KGcsIHcsIGQpOwogICAgY29uc3QgYm9keSA9IG5ldyBUSFJFRS5NZXNoKG5ldyBUSFJFRS5Cb3hHZW9tZXRyeSh3LCBoLCBkKSwgY2hpcE1hdCk7CiAgICBib2R5LnBvc2l0aW9uLnkgPSBUT1BfWSArIDAuMDA2ICsgaCAvIDI7IGcuYWRkKGJvZHkpOwogICAgY29uc3QgdG9wID0gbmV3IFRIUkVFLk1lc2gobmV3IFRIUkVFLkJveEdlb21ldHJ5KHcgKiAwLjg2LCAwLjAwMywgZCAqIDAuODYpLCBjaGlwVG9wTWF0KTsKICAgIHRvcC5wb3NpdGlvbi55ID0gVE9QX1kgKyAwLjAwOCArIGg7IGcuYWRkKHRvcCk7CiAgICBjb25zdCBuID0gTWF0aC5tYXgoMywgTWF0aC5yb3VuZCh3IC8gMC4wNTUpKTsKICAgIGZvciAobGV0IGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICAgIGNvbnN0IHB4ID0gLXcgLyAyICsgKGkgKyAwLjUpICogdyAvIG47CiAgICAgIGZvciAoY29uc3QgcyBvZiBbLTEsIDFdKSB7CiAgICAgICAgY29uc3QgcGluID0gbmV3IFRIUkVFLk1lc2gobmV3IFRIUkVFLkJveEdlb21ldHJ5KHcgLyBuICogMC40MiwgMC4wMDYsIDAuMDI4KSwgcGluTWF0KTsKICAgICAgICBwaW4ucG9zaXRpb24uc2V0KHB4LCBUT1BfWSArIDAuMDA2LCBzICogKGQgLyAyICsgMC4wMTIpKTsgZy5hZGQocGluKTsKICAgICAgfQogICAgfQogICAgZy5wb3NpdGlvbi5zZXQoeCwgMCwgeik7IGFkZFBhcnQoZyk7CiAgfQogIGZ1bmN0aW9uIG1ha2VIZWFkZXIoeCwgeiwgcm93cywgY29scykgewogICAgY29uc3QgZyA9IG5ldyBUSFJFRS5Hcm91cCgpOwogICAgYWRkU2VhdChnLCAoY29scyAtIDEpICogMC4wNzIgKyAwLjAzLCAocm93cyAtIDEpICogMC4wNzIgKyAwLjAzKTsKICAgIGZvciAobGV0IHIgPSAwOyByIDwgcm93czsgcisrKSBmb3IgKGxldCBjID0gMDsgYyA8IGNvbHM7IGMrKykgewogICAgICBjb25zdCBwaW4gPSBuZXcgVEhSRUUuTWVzaChuZXcgVEhSRUUuQ3lsaW5kZXJHZW9tZXRyeSgwLjAxMSwgMC4wMTEsIDAuMDY1LCA4KSwgcGluTWF0KTsKICAgICAgcGluLnBvc2l0aW9uLnNldChjICogMC4wNzIsIFRPUF9ZICsgMC4wMzMsIHIgKiAwLjA3Mik7IGcuYWRkKHBpbik7CiAgICB9CiAgICBnLnBvc2l0aW9uLnNldCh4LCAwLCB6KTsgYWRkUGFydChnKTsKICB9CiAgZnVuY3Rpb24gbWFrZVRlcm1pbmFsKHgsIHosIHcpIHsKICAgIGNvbnN0IGcgPSBuZXcgVEhSRUUuR3JvdXAoKTsKICAgIGFkZFNlYXQoZywgdywgMC4xNyk7CiAgICBjb25zdCBiYXNlID0gbmV3IFRIUkVFLk1lc2gobmV3IFRIUkVFLkJveEdlb21ldHJ5KHcsIDAuMSwgMC4xNyksIGdyZWVuTWF0KTsKICAgIGJhc2UucG9zaXRpb24ueSA9IFRPUF9ZICsgMC4wMDYgKyAwLjA1OyBnLmFkZChiYXNlKTsKICAgIGNvbnN0IG4gPSBNYXRoLm1heCgyLCBNYXRoLmZsb29yKHcgLyAwLjEpKTsKICAgIGZvciAobGV0IGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICAgIGNvbnN0IHB4ID0gLXcgLyAyICsgKGkgKyAwLjUpICogdyAvIG47CiAgICAgIGNvbnN0IGhvbGUgPSBuZXcgVEhSRUUuTWVzaChuZXcgVEhSRUUuQ3lsaW5kZXJHZW9tZXRyeSgwLjAyNiwgMC4wMjYsIDAuMDEyLCAxMiksCiAgICAgICAgbmV3IFRIUkVFLk1lc2hTdGFuZGFyZE1hdGVyaWFsKHsgY29sb3I6IDB4MGEwYTBhIH0pKTsKICAgICAgaG9sZS5wb3NpdGlvbi5zZXQocHgsIFRPUF9ZICsgMC4xMTAsIDApOyBnLmFkZChob2xlKTsKICAgICAgY29uc3Qgc2NyZXcgPSBuZXcgVEhSRUUuTWVzaChuZXcgVEhSRUUuQ3lsaW5kZXJHZW9tZXRyeSgwLjAxOCwgMC4wMTgsIDAuMDEsIDEyKSwgbWV0YWxNYXQpOwogICAgICBzY3Jldy5wb3NpdGlvbi5zZXQocHgsIFRPUF9ZICsgMC4xMTcsIDApOyBnLmFkZChzY3Jldyk7CiAgICB9CiAgICBnLnBvc2l0aW9uLnNldCh4LCAwLCB6KTsgYWRkUGFydChnKTsKICB9CiAgZnVuY3Rpb24gbWFrZUhlYXRzaW5rKHgsIHopIHsKICAgIGNvbnN0IGcgPSBuZXcgVEhSRUUuR3JvdXAoKTsKICAgIGFkZFNlYXQoZywgMC4yOCwgMC4yOCk7CiAgICBjb25zdCBiYXNlID0gbmV3IFRIUkVFLk1lc2gobmV3IFRIUkVFLkJveEdlb21ldHJ5KDAuMjgsIDAuMDIsIDAuMjgpLCBtZXRhbE1hdCk7CiAgICBiYXNlLnBvc2l0aW9uLnkgPSBUT1BfWSArIDAuMDE0OyBnLmFkZChiYXNlKTsKICAgIGZvciAobGV0IGkgPSAwOyBpIDwgNzsgaSsrKSB7CiAgICAgIGNvbnN0IGZpbiA9IG5ldyBUSFJFRS5NZXNoKG5ldyBUSFJFRS5Cb3hHZW9tZXRyeSgwLjAyLCAwLjExLCAwLjI2KSwgbWV0YWxNYXQpOwogICAgICBmaW4ucG9zaXRpb24uc2V0KC0wLjEyICsgaSAqIDAuMDQsIFRPUF9ZICsgMC4wOCwgMCk7IGcuYWRkKGZpbik7CiAgICB9CiAgICBnLnBvc2l0aW9uLnNldCh4LCAwLCB6KTsgYWRkUGFydChnKTsKICB9CiAgZnVuY3Rpb24gbWFrZUxFRCh4LCB6LCBjb2xvcikgewogICAgY29uc3QgZyA9IG5ldyBUSFJFRS5Hcm91cCgpOwogICAgY29uc3QgbSA9IG5ldyBUSFJFRS5NZXNoKG5ldyBUSFJFRS5TcGhlcmVHZW9tZXRyeSgwLjAxNSwgMTAsIDEwKSwKICAgICAgbmV3IFRIUkVFLk1lc2hCYXNpY01hdGVyaWFsKHsgY29sb3IgfSkpOwogICAgbS5wb3NpdGlvbi55ID0gVE9QX1kgKyAwLjAxMjsgZy5hZGQobSk7CiAgICBnLnBvc2l0aW9uLnNldCh4LCAwLCB6KTsgYWRkUGFydChnKTsKICB9CiAgLy8g5L2N572u5a+56b2QIHRvcC53ZWJwIOmHjOecn+WuniBmb290cHJpbnRz77ya5Lit6Ze05Li75o6n44CB5Y+z5L6n5Zub6aKXIFFGUOOAgeS4iuaWueeUtea6kOOAgeS4i+aWueerr+WtkAogIG1ha2VDaGlwKC0wLjA2LCAtMC4xNCwgMC4yNiwgMC4yNiwgMC4wNTIpOwogIG1ha2VDaGlwKCAwLjM0LCAgMC4xNiwgMC4xNiwgMC4xNiwgMC4wMzIpOwogIG1ha2VDaGlwKCAwLjU0LCAgMC4xNiwgMC4xNiwgMC4xNiwgMC4wMzIpOwogIG1ha2VDaGlwKCAwLjc0LCAgMC4xNiwgMC4xNiwgMC4xNiwgMC4wMzIpOwogIG1ha2VDaGlwKCAwLjk0LCAgMC4xNiwgMC4xNSwgMC4xNSwgMC4wMzApOwogIG1ha2VDaGlwKCAwLjY2LCAtMC40MiwgMC4xNCwgMC4xNCwgMC4wMzApOwogIG1ha2VDaGlwKC0wLjYyLCAgMC40MCwgMC4xOCwgMC4xOCwgMC4wMzQpOwogIG1ha2VIZWFkZXIoLTEuMDAsIC0wLjUwLCAyLCA4KTsKICBtYWtlSGVhZGVyKCAxLjAwLCAtMC40MiwgMiwgNik7CiAgbWFrZVRlcm1pbmFsKC0wLjcyLCAwLjUwLCAwLjQ0KTsKICBtYWtlVGVybWluYWwoLTAuMTAsIDAuNTYsIDAuMzQpOwogIG1ha2VIZWF0c2luayggMC4yNCwgMC41Nik7CiAgW1stMS4wMiwwLjU2LDB4NGFkZTgwXSxbLTAuOTUsMC42MiwweGY4NzE3MV0sWy0wLjg4LDAuNTYsMHhmYmJmMjRdLAogICBbMC45OCwwLjMwLDB4NGFkZTgwXSxbMS4wNCwwLjMwLDB4NjBhNWZhXV0uZm9yRWFjaChwID0+IG1ha2VMRUQocFswXSwgcFsxXSwgcFsyXSkpOwoKICAvKiAtLS0tLS0tLS0tIGVkZ2Ugbm9kZSArIGNlbnRyZSArIGRhdGEgZmxvdyAtLS0tLS0tLS0tICovCiAgY29uc3QgZWRnZVBvcyA9IG5ldyBUSFJFRS5WZWN0b3IzKC0wLjA2LCBUT1BfWSArIDAuMTQsIC0wLjE0KTsKICBjb25zdCBlZGdlTm9kZSA9IG5ldyBUSFJFRS5NZXNoKG5ldyBUSFJFRS5TcGhlcmVHZW9tZXRyeSgwLjA0NSwgMTYsIDE2KSwKICAgIG5ldyBUSFJFRS5NZXNoQmFzaWNNYXRlcmlhbCh7IGNvbG9yOiAweDJmOWU3YSwgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAgfSkpOwogIGVkZ2VOb2RlLnBvc2l0aW9uLmNvcHkoZWRnZVBvcyk7IHNjZW5lLmFkZChlZGdlTm9kZSk7CiAgY29uc3QgaGFsbyA9IG5ldyBUSFJFRS5NZXNoKG5ldyBUSFJFRS5SaW5nR2VvbWV0cnkoMC4wNywgMC4wOTUsIDMyKSwKICAgIG5ldyBUSFJFRS5NZXNoQmFzaWNNYXRlcmlhbCh7IGNvbG9yOiAweDJmOWU3YSwgc2lkZTogVEhSRUUuRG91YmxlU2lkZSwgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAgfSkpOwogIGhhbG8ucm90YXRpb24ueCA9IC1NYXRoLlBJIC8gMjsgaGFsby5wb3NpdGlvbi5zZXQoZWRnZVBvcy54LCBUT1BfWSArIDAuMDA0LCBlZGdlUG9zLnopOyBzY2VuZS5hZGQoaGFsbyk7CgogIC8vIOi+uee8mOe9keWFs++8muWNleWPsOe0p+WHkeiuvuWkhyArIOWkqee6v+ebtOaOpeaPkuWcqOacuuWjs+S4iu+8jOS4jeWGjeWDj+aCrOepuueahOacjeWKoeWZqOWhlAogIGNvbnN0IGNlbnRyZSA9IG5ldyBUSFJFRS5Hcm91cCgpOwogIGNvbnN0IGd3QmFzZSA9IG5ldyBUSFJFRS5NZXNoKG5ldyBUSFJFRS5Cb3hHZW9tZXRyeSgwLjQyLCAwLjAxOCwgMC4zNCksCiAgICBuZXcgVEhSRUUuTWVzaFN0YW5kYXJkTWF0ZXJpYWwoeyBjb2xvcjogMHg4ZmE1OWMsIHJvdWdobmVzczogMC42LCBtZXRhbG5lc3M6IDAuMywgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAgfSkpOwogIGd3QmFzZS5wb3NpdGlvbi55ID0gMC4wMDk7IGNlbnRyZS5hZGQoZ3dCYXNlKTsKICBjb25zdCBnd1NoZWxsID0gbmV3IFRIUkVFLk1lc2gobmV3IFRIUkVFLkJveEdlb21ldHJ5KDAuMzQsIDAuMTEsIDAuMjYpLAogICAgbmV3IFRIUkVFLk1lc2hTdGFuZGFyZE1hdGVyaWFsKHsgY29sb3I6IDB4MjczMjNjLCByb3VnaG5lc3M6IDAuNDIsIG1ldGFsbmVzczogMC40MiwgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAgfSkpOwogIGd3U2hlbGwucG9zaXRpb24ueSA9IDAuMDc1OyBjZW50cmUuYWRkKGd3U2hlbGwpOwogIGNvbnN0IGd3VG9wID0gbmV3IFRIUkVFLk1lc2gobmV3IFRIUkVFLkJveEdlb21ldHJ5KDAuMzAsIDAuMDA2LCAwLjIyKSwKICAgIG5ldyBUSFJFRS5NZXNoU3RhbmRhcmRNYXRlcmlhbCh7IGNvbG9yOiAweDNjNGE1NSwgcm91Z2huZXNzOiAwLjUsIG1ldGFsbmVzczogMC4zNSwgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAgfSkpOwogIGd3VG9wLnBvc2l0aW9uLnkgPSAwLjEzMzsgY2VudHJlLmFkZChnd1RvcCk7CiAgZm9yIChsZXQgaSA9IDA7IGkgPCAzOyBpKyspIHsKICAgIGNvbnN0IGxlZCA9IG5ldyBUSFJFRS5NZXNoKG5ldyBUSFJFRS5TcGhlcmVHZW9tZXRyeSgwLjAwOSwgOCwgOCksCiAgICAgIG5ldyBUSFJFRS5NZXNoQmFzaWNNYXRlcmlhbCh7IGNvbG9yOiBpID09PSAxID8gMHhkOTliMmIgOiAweDJmOWU3YSwgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAgfSkpOwogICAgbGVkLnBvc2l0aW9uLnNldCgtMC4xMCArIGkgKiAwLjA5LCAwLjA3NiwgMC4xMzQpOyBjZW50cmUuYWRkKGxlZCk7CiAgfQogIGNvbnN0IGFudGVubmEgPSBuZXcgVEhSRUUuTWVzaChuZXcgVEhSRUUuQ3lsaW5kZXJHZW9tZXRyeSgwLjAwNSwgMC4wMDUsIDAuMzIsIDgpLAogICAgbmV3IFRIUkVFLk1lc2hTdGFuZGFyZE1hdGVyaWFsKHsgY29sb3I6IDB4OWFhOWI2LCBtZXRhbG5lc3M6IDAuNjUsIHRyYW5zcGFyZW50OiB0cnVlLCBvcGFjaXR5OiAwIH0pKTsKICBhbnRlbm5hLnBvc2l0aW9uLnNldCgtMC4xMiwgMC4zMCwgLTAuMDkpOyBjZW50cmUuYWRkKGFudGVubmEpOwogIGNlbnRyZS5wb3NpdGlvbi5zZXQoMS41NiwgMC4wMiwgMC4wOCk7IHNjZW5lLmFkZChjZW50cmUpOwoKICBjb25zdCBmbG93Q3VydmUgPSBuZXcgVEhSRUUuUXVhZHJhdGljQmV6aWVyQ3VydmUzKAogICAgZWRnZVBvcy5jbG9uZSgpLCBuZXcgVEhSRUUuVmVjdG9yMygwLjgwLCAwLjg2LCAwLjAyKSwgbmV3IFRIUkVFLlZlY3RvcjMoMS41NiwgMC4yNiwgMC4wOCkKICApOwogIGNvbnN0IHBhdGhNZXNoID0gbmV3IFRIUkVFLk1lc2goCiAgICBuZXcgVEhSRUUuVHViZUdlb21ldHJ5KGZsb3dDdXJ2ZSwgNDgsIDAuMDA1LCA2LCBmYWxzZSksCiAgICBuZXcgVEhSRUUuTWVzaEJhc2ljTWF0ZXJpYWwoeyBjb2xvcjogMHgyZjllN2EsIHRyYW5zcGFyZW50OiB0cnVlLCBvcGFjaXR5OiAwIH0pCiAgKTsKICBzY2VuZS5hZGQocGF0aE1lc2gpOwogIGNvbnN0IHBhcnRpY2xlcyA9IFtdOwogIGZvciAobGV0IGkgPSAwOyBpIDwgOTsgaSsrKSB7CiAgICBjb25zdCBtID0gbmV3IFRIUkVFLk1lc2gobmV3IFRIUkVFLlNwaGVyZUdlb21ldHJ5KDAuMDIsIDEwLCAxMCksCiAgICAgIG5ldyBUSFJFRS5NZXNoQmFzaWNNYXRlcmlhbCh7IGNvbG9yOiAweDJmOWU3YSwgdHJhbnNwYXJlbnQ6IHRydWUsIG9wYWNpdHk6IDAgfSkpOwogICAgc2NlbmUuYWRkKG0pOyBwYXJ0aWNsZXMucHVzaCh7IG1lc2g6IG0sIHQ6IGkgLyA5IH0pOwogIH0KCiAgLyogLS0tLS0tLS0tLSBhc3NlbWJseSBzdGF0ZTog5by557Cn6Zi75bC86Lef6ZqPIC0tLS0tLS0tLS0gKi8KICBsZXQgYXNzZW1ibHkgPSAwLCB0YXJnZXRBc3NlbWJseSA9IDAsIGFzc2VtYmx5VmVsID0gMCwgZm9jdXNMYXllciA9IC0xLCBvdmVyU2Nyb2xsID0gMCwgYXNzZW1ibHlNYXJrZWQgPSBmYWxzZSwgYXNzZW1ibHlNYXJrZWRBdCA9IDA7CiAgd2luZG93LnJ0dVNldEFzc2VtYmx5ID0gZnVuY3Rpb24gKHYpIHsgdGFyZ2V0QXNzZW1ibHkgPSBjbGFtcCh2LCAwLCAxKTsgfTsKICB3aW5kb3cucnR1QXNzZW1ibHkgPSBmdW5jdGlvbiAoKSB7IHJldHVybiBhc3NlbWJseTsgfTsKICB3aW5kb3cucnR1VGFyZ2V0ID0gZnVuY3Rpb24gKCkgeyByZXR1cm4gdGFyZ2V0QXNzZW1ibHk7IH07CiAgd2luZG93LnJ0dUFzc2VtYmxlZCA9IGZ1bmN0aW9uICgpIHsgcmV0dXJuIGFzc2VtYmx5ID49IDAuOTA7IH07CiAgd2luZG93LnJ0dVJlc2V0ID0gZnVuY3Rpb24gKCkgeyB0YXJnZXRBc3NlbWJseSA9IDA7IGFzc2VtYmx5ID0gMDsgYXNzZW1ibHlWZWwgPSAwOyBmb2N1c0xheWVyID0gLTE7IG92ZXJTY3JvbGwgPSAwOyBhc3NlbWJseU1hcmtlZCA9IGZhbHNlOyBhc3NlbWJseU1hcmtlZEF0ID0gMDsgfTsKICAvLyDlkIjmiJDlkI7ngrnliIblsYLvvJrmioror6XlsYLljZXni6zmiqzotbflsZXnpLrvvIjnnJ/mraPnnIvliLDov5nkuIDlsYLvvIkKICB3aW5kb3cucnR1U2V0TGF5ZXIgPSBmdW5jdGlvbiAoaSkgewogICAgaWYgKGFzc2VtYmx5IDwgMC45MCkgcmV0dXJuOwogICAgZm9jdXNMYXllciA9IGNsYW1wKGksIDAsIExBWUVSUy5sZW5ndGggLSAxKTsKICB9OwoKICBjb250cm9scy5lbmFibGVab29tID0gZmFsc2U7IC8vIOiInuWPsOa7mui9ruS4k+eUqOS6juaLhuijhe+8jOmVnOWktOeUseeoi+W6j+W5s+a7keaOp+WItu+8m+S7jeWPr+aLluaLveaXi+i9rAogIHN0YWdlLmFkZEV2ZW50TGlzdGVuZXIoJ3doZWVsJywgZSA9PiB7CiAgICBpZiAoIXdpbmRvdy5ydHVBY3RpdmUpIHJldHVybjsKICAgIGUucHJldmVudERlZmF1bHQoKTsgZS5zdG9wUHJvcGFnYXRpb24oKTsKICAgIC8vIOadv+WtkOaLvOWlveS5i+WQjue7p+e7reS4i+a7ke+8mue0r+enr+mineWklua7muWKqOmHj++8jOWkn+S6huWwseWFs+mXreaVtOW8oOWNoQogICAgaWYgKGUuZGVsdGFZID4gMCAmJiB0YXJnZXRBc3NlbWJseSA+PSAwLjk5ICYmIGFzc2VtYmx5ID49IDAuOTApIHsKICAgICAgLy8g5p2/5a2Q5ou85aW944CB5o+Q56S65YiH5o2i5ZCO5YaN5ruR5omN5pS26LW377yM6YG/5YWN5LiA5qyh6L+e57ut5omL5Yq/55u05o6l5oqK5Y2h54mH5bim6LWwCiAgICAgIGlmIChwZXJmb3JtYW5jZS5ub3coKSAtIGFzc2VtYmx5TWFya2VkQXQgPj0gMzIwKSB7CiAgICAgICAgb3ZlclNjcm9sbCArPSBlLmRlbHRhWTsKICAgICAgICBpZiAob3ZlclNjcm9sbCA+IDE1MCAmJiB3aW5kb3cucnR1Q2xvc2VSZXF1ZXN0KSB3aW5kb3cucnR1Q2xvc2VSZXF1ZXN0KCk7CiAgICAgIH0KICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgKGUuZGVsdGFZIDwgMCkgb3ZlclNjcm9sbCA9IDA7CiAgICBjb25zdCBzdGVwID0gY2xhbXAoTWF0aC5hYnMoZS5kZWx0YVkpIC8gOTAwLCAwLjAyLCAwLjExKTsKICAgIHRhcmdldEFzc2VtYmx5ID0gY2xhbXAodGFyZ2V0QXNzZW1ibHkgKyAoZS5kZWx0YVkgPiAwID8gc3RlcCA6IC1zdGVwKSwgMCwgMSk7CiAgfSwgeyBwYXNzaXZlOiBmYWxzZSwgY2FwdHVyZTogdHJ1ZSB9KTsKCiAgbGV0IHRvdWNoWSA9IG51bGw7CiAgc3RhZ2UuYWRkRXZlbnRMaXN0ZW5lcigndG91Y2hzdGFydCcsIGUgPT4geyB0b3VjaFkgPSBlLnRvdWNoZXNbMF0gPyBlLnRvdWNoZXNbMF0uY2xpZW50WSA6IG51bGw7IH0sIHsgcGFzc2l2ZTogdHJ1ZSB9KTsKICBzdGFnZS5hZGRFdmVudExpc3RlbmVyKCd0b3VjaG1vdmUnLCBlID0+IHsKICAgIGlmICghd2luZG93LnJ0dUFjdGl2ZSB8fCB0b3VjaFkgPT09IG51bGwpIHJldHVybjsKICAgIGNvbnN0IHQgPSBlLnRvdWNoZXNbMF07IGlmICghdCkgcmV0dXJuOwogICAgY29uc3QgZHkgPSB0LmNsaWVudFkgLSB0b3VjaFk7CiAgICBpZiAoZHkgPCAwKSBvdmVyU2Nyb2xsID0gMDsKICAgIC8vIOaLvOWlveS5i+WQjue7p+e7reS4i+a7ke+8mue0r+enr+S9jeenu++8jOWkn+S6huWwseWFs+mXreaVtOW8oOWNoQogICAgaWYgKGR5ID4gMCAmJiB0YXJnZXRBc3NlbWJseSA+PSAwLjk5ICYmIGFzc2VtYmx5ID49IDAuOTApIHsKICAgICAgZS5wcmV2ZW50RGVmYXVsdCgpOyBlLnN0b3BQcm9wYWdhdGlvbigpOwogICAgICBpZiAocGVyZm9ybWFuY2Uubm93KCkgLSBhc3NlbWJseU1hcmtlZEF0ID49IDMyMCkgewogICAgICAgIG92ZXJTY3JvbGwgKz0gZHk7CiAgICAgICAgaWYgKG92ZXJTY3JvbGwgPiA2MCAmJiB3aW5kb3cucnR1Q2xvc2VSZXF1ZXN0KSB3aW5kb3cucnR1Q2xvc2VSZXF1ZXN0KCk7CiAgICAgIH0KICAgICAgdG91Y2hZID0gdC5jbGllbnRZOwogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoTWF0aC5hYnMoZHkpID4gNCAmJiAoZHkgPCAwIHx8IGFzc2VtYmx5IDwgMC45OSkpIHsKICAgICAgZS5wcmV2ZW50RGVmYXVsdCgpOyBlLnN0b3BQcm9wYWdhdGlvbigpOwogICAgICB0YXJnZXRBc3NlbWJseSA9IGNsYW1wKHRhcmdldEFzc2VtYmx5ICsgZHkgLyAzMjAsIDAsIDEpOwogICAgICB0b3VjaFkgPSB0LmNsaWVudFk7CiAgICB9CiAgfSwgeyBwYXNzaXZlOiBmYWxzZSwgY2FwdHVyZTogdHJ1ZSB9KTsKICBzdGFnZS5hZGRFdmVudExpc3RlbmVyKCd0b3VjaGVuZCcsICgpID0+IHsgdG91Y2hZID0gbnVsbDsgfSwgeyBwYXNzaXZlOiB0cnVlIH0pOwoKICAvKiAtLS0tLS0tLS0tIGxvb3AgLS0tLS0tLS0tLSAqLwogIGNvbnN0IGNsb2NrID0gbmV3IFRIUkVFLkNsb2NrKCk7CiAgd2luZG93LnJ0dUFjdGl2ZSA9IGZhbHNlOwogIHdpbmRvdy5ydHVSZXNpemUgPSBmdW5jdGlvbiAoKSB7CiAgICBjYW1lcmEuYXNwZWN0ID0gVygpIC8gSCgpOyBjYW1lcmEudXBkYXRlUHJvamVjdGlvbk1hdHJpeCgpOwogICAgcmVuZGVyZXIuc2V0U2l6ZShXKCksIEgoKSk7CiAgICBpZiAoIXdpbmRvdy5fX3J0dVVzZXJNb3ZlZCkgewogICAgICBjb25zdCBoID0gY2FtUG9zZShhc3NlbWJseSk7CiAgICAgIGNhbWVyYS5wb3NpdGlvbi5zZXQoLi4uaC5wKTsgY29udHJvbHMudGFyZ2V0LnNldCguLi5oLnQpOyBjb250cm9scy51cGRhdGUoKTsKICAgIH0KICB9OwogIHdpbmRvdy5fX3J0dUNhbSA9IHsgY2FtZXJhLCBjb250cm9scywgc2NlbmUsIHJlbmRlcmVyIH07CiAgLy8g5Y+q5Zyo55So5oi355yf5q2j5ouW5ou95peL6L2s5pe26ZSB5a6a6ZWc5aS077yb6KOF6YWN55So55qE5rua6L2u5LiN566XCiAgcmVuZGVyZXIuZG9tRWxlbWVudC5hZGRFdmVudExpc3RlbmVyKCdwb2ludGVyZG93bicsIGUgPT4gewogICAgaWYgKGUuYnV0dG9uID09PSAwIHx8IGUucG9pbnRlclR5cGUgPT09ICd0b3VjaCcpIHsKICAgICAgY29uc3QgZHggPSBlLm1vdmVtZW50WCB8fCAwLCBkeSA9IGUubW92ZW1lbnRZIHx8IDA7CiAgICAgIGlmIChkeCB8fCBkeSkgd2luZG93Ll9fcnR1VXNlck1vdmVkID0gdHJ1ZTsKICAgIH0KICB9KTsKICByZW5kZXJlci5kb21FbGVtZW50LmFkZEV2ZW50TGlzdGVuZXIoJ3BvaW50ZXJtb3ZlJywgZSA9PiB7CiAgICBpZiAoZS5idXR0b25zID09PSAxICYmIChlLm1vdmVtZW50WCB8fCBlLm1vdmVtZW50WSkpIHdpbmRvdy5fX3J0dVVzZXJNb3ZlZCA9IHRydWU7CiAgfSk7CgogIC8vIOaJi+acuuerr+mZkOWItuWIsOe6piAzMGZwc++8muecgeeUtemZjea4qe+8jOS4jemZjSBEUFIgLyDmipfplK/pvb8gLyDnurnnkIbotKjph48KICBjb25zdCBNT0JJTEVfRlJBTUVfR0FQID0gd2luZG93Lm1hdGNoTWVkaWEoJyhtYXgtd2lkdGg6NzYwcHgpJykubWF0Y2hlcyA/IDMyIDogMDsKICBsZXQgbGFzdERyYXcgPSAwOwogIGxldCBydHVSYWYgPSAwOwogIGZ1bmN0aW9uIGFuaW1hdGUodHMpIHsKICAgIGlmICghd2luZG93LnJ0dUFjdGl2ZSkgeyBydHVSYWYgPSAwOyByZXR1cm47IH0KICAgIHJ0dVJhZiA9IHJlcXVlc3RBbmltYXRpb25GcmFtZShhbmltYXRlKTsKICAgIGlmIChNT0JJTEVfRlJBTUVfR0FQICYmIHRzICYmIHRzIC0gbGFzdERyYXcgPCBNT0JJTEVfRlJBTUVfR0FQKSByZXR1cm47CiAgICBsYXN0RHJhdyA9IHRzIHx8IHBlcmZvcm1hbmNlLm5vdygpOwoKICAgIGNvbnN0IGR0ID0gTWF0aC5taW4oY2xvY2suZ2V0RGVsdGEoKSwgMC4wNSk7CiAgICBjb25zdCBrID0gNDYsIGMgPSAyICogTWF0aC5zcXJ0KGspICogMC45MjsKICAgIGFzc2VtYmx5VmVsICs9ICgodGFyZ2V0QXNzZW1ibHkgLSBhc3NlbWJseSkgKiBrIC0gYXNzZW1ibHlWZWwgKiBjKSAqIGR0OwogICAgYXNzZW1ibHkgPSBjbGFtcChhc3NlbWJseSArIGFzc2VtYmx5VmVsICogZHQsIDAsIDEpOwogICAgaWYgKChhc3NlbWJseSA9PT0gMCB8fCBhc3NlbWJseSA9PT0gMSkgJiYgTWF0aC5zaWduKHRhcmdldEFzc2VtYmx5IC0gYXNzZW1ibHkpICE9PSBNYXRoLnNpZ24oYXNzZW1ibHlWZWwpKSBhc3NlbWJseVZlbCA9IDA7CiAgICBpZiAoIWFzc2VtYmx5TWFya2VkICYmIGFzc2VtYmx5ID49IDAuOTApIHsgYXNzZW1ibHlNYXJrZWQgPSB0cnVlOyBhc3NlbWJseU1hcmtlZEF0ID0gcGVyZm9ybWFuY2Uubm93KCk7IH0KICAgIGlmIChhc3NlbWJseSA8IDAuODYpIGFzc2VtYmx5TWFya2VkID0gZmFsc2U7CiAgICAvLyDoo4XphY3ov4fnqIvkuK3plZzlpLTljIDpgJ/ot5/pmo/vvIznlKjmiLfmiYvliqjmi5bliqjlkI7kuI3lho3lubLpooQKICAgIGlmICghd2luZG93Ll9fcnR1VXNlck1vdmVkKSB7CiAgICAgIGNvbnN0IHBvc2UgPSBjYW1Qb3NlKGFzc2VtYmx5KTsKICAgICAgY29uc3QgbGVycCA9IE1hdGgubWluKDEsIGR0ICogNCk7CiAgICAgIGNhbWVyYS5wb3NpdGlvbi54ICs9IChwb3NlLnBbMF0gLSBjYW1lcmEucG9zaXRpb24ueCkgKiBsZXJwOwogICAgICBjYW1lcmEucG9zaXRpb24ueSArPSAocG9zZS5wWzFdIC0gY2FtZXJhLnBvc2l0aW9uLnkpICogbGVycDsKICAgICAgY2FtZXJhLnBvc2l0aW9uLnogKz0gKHBvc2UucFsyXSAtIGNhbWVyYS5wb3NpdGlvbi56KSAqIGxlcnA7CiAgICAgIGNvbnRyb2xzLnRhcmdldC54ICs9IChwb3NlLnRbMF0gLSBjb250cm9scy50YXJnZXQueCkgKiBsZXJwOwogICAgICBjb250cm9scy50YXJnZXQueSArPSAocG9zZS50WzFdIC0gY29udHJvbHMudGFyZ2V0LnkpICogbGVycDsKICAgICAgY29udHJvbHMudGFyZ2V0LnogKz0gKHBvc2UudFsyXSAtIGNvbnRyb2xzLnRhcmdldC56KSAqIGxlcnA7CiAgICB9CiAgICBjb250cm9scy51cGRhdGUoKTsKCiAgICBjb25zdCBub3cgPSBwZXJmb3JtYW5jZS5ub3coKTsKICAgIC8vIOWxguWPoOWKqOS9nO+8mueojeaXqeS6jumbtuS7tuiQveS9jeWujOaIkO+8jOWQiOaLouWQjuaYr+S4gOW8oOaVtOadvwogICAgY29uc3Qgc3RhY2tBID0gZWFzZShjbGFtcChhc3NlbWJseSAvIDAuODYsIDAsIDEpKTsKICAgIGNvbnN0IGJmID0gZWFzZShjbGFtcChhc3NlbWJseSAvIDAuMjIsIDAsIDEpKTsKICAgIGNvbnN0IGZvY3VzT24gPSBmb2N1c0xheWVyID49IDAgJiYgYXNzZW1ibHkgPj0gMC45MDsKICAgIGZvciAobGV0IGkgPSAwOyBpIDwgbGF5ZXJPYmpzLmxlbmd0aDsgaSsrKSB7CiAgICAgIGNvbnN0IG8gPSBsYXllck9ianNbaV07CiAgICAgIGxldCB5ID0gbGF5ZXJZKG8uTC5wb3MsIHN0YWNrQSk7CiAgICAgIGxldCBvcCA9IDAuNTggKyAwLjM4ICogYmY7ICAgLy8g54K45byA5pe25Lmf6IO955yL5riF5q+P5bGC55S16Lev5Zu+CiAgICAgIGlmIChmb2N1c09uKSB7CiAgICAgICAgaWYgKGkgPT09IGZvY3VzTGF5ZXIpIHsgeSA9IDAuNDQ7IG9wID0gMTsgfSAgICAgLy8g5oq95Ye65bGV56S66L+Z5LiA5bGCCiAgICAgICAgZWxzZSBvcCAqPSAwLjI2OyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8g5YW25L2Z5bGC5reh5Ye65L2c6IOM5pmvCiAgICAgIH0KICAgICAgby5tZXNoLnBvc2l0aW9uLnkgKz0gKHkgLSBvLm1lc2gucG9zaXRpb24ueSkgKiBNYXRoLm1pbigxLCBkdCAqIDcpOwogICAgICBvLmZhY2Uub3BhY2l0eSA9IG9wOwogICAgICByaW1NYXQub3BhY2l0eSA9IDA7IC8vIOmAkOWxgueUsSBmYWNlIOaOp+WItgogICAgfQogICAgcmltTWF0Lm9wYWNpdHkgPSAwLjYyICogYmY7CgogICAgY29uc3QgU1BBTiA9IDAuNTY7CiAgICBmb3IgKGNvbnN0IHAgb2YgcGFydHMpIHsKICAgICAgY29uc3QgdCA9IGNsYW1wKChhc3NlbWJseSAtIHAuZGVsYXkgKiAwLjQwKSAvIFNQQU4sIDAsIDEpOwogICAgICBjb25zdCBlID0gZWFzZSh0KTsKICAgICAgcC5ncm91cC5wb3NpdGlvbi5sZXJwVmVjdG9ycyhwLmV4cGxvZGUsIHAuZmluYWwsIGUpOwogICAgICBjb25zdCBhcmMgPSBNYXRoLnNpbihNYXRoLlBJICogdCkgKiBwLmFyYzsKICAgICAgY29uc3Qgc2V0dGxlID0gdCA+IDAuODIgPyBNYXRoLnNpbigodCAtIDAuODIpIC8gMC4xOCAqIE1hdGguUEkpICogMC4wMTIgOiAwOwogICAgICBwLmdyb3VwLnBvc2l0aW9uLnkgKz0gYXJjICsgc2V0dGxlOwogICAgICBwLmdyb3VwLnJvdGF0aW9uLnggPSBwLnNwaW5YICogTWF0aC5wb3coMSAtIGUsIDEuNCk7CiAgICAgIHAuZ3JvdXAucm90YXRpb24ueSA9IHAuc3BpblkgKiBNYXRoLnBvdygxIC0gZSwgMS40KSArICh0ID4gMC44ID8gTWF0aC5zaW4oKHQgLSAwLjgpIC8gMC4yICogTWF0aC5QSSkgKiAwLjA2IDogMCk7CiAgICAgIGlmICh0IDwgMSkgcC5ncm91cC5wb3NpdGlvbi55ICs9IE1hdGguc2luKG5vdyAqIDAuMDAxNiArIHAucGhhc2UpICogMC4wMTQgKiBNYXRoLnBvdygxIC0gZSwgMS41KTsKICAgICAgcC5ndWlkZS5tYXRlcmlhbC5vcGFjaXR5ID0gMC4zMCAqIE1hdGguc2luKE1hdGguUEkgKiB0KSAqICgxIC0gYmYgKiAwLjQpOwogICAgfQoKICAgIGNvbnN0IGZmID0gZWFzZShjbGFtcCgoYXNzZW1ibHkgLSAwLjg2KSAvIDAuMTQsIDAsIDEpKTsKICAgIGVkZ2VOb2RlLm1hdGVyaWFsLm9wYWNpdHkgPSAwLjk1ICogZmY7CiAgICBoYWxvLm1hdGVyaWFsLm9wYWNpdHkgPSAwLjUgKiBmZjsKICAgIGNlbnRyZS5jaGlsZHJlbi5mb3JFYWNoKGMgPT4geyBpZiAoYy5tYXRlcmlhbCkgYy5tYXRlcmlhbC5vcGFjaXR5ID0gZmY7IH0pOwogICAgcGF0aE1lc2gubWF0ZXJpYWwub3BhY2l0eSA9IDAuMjggKiBmZjsKICAgIGVkZ2VOb2RlLnNjYWxlLnNldFNjYWxhcigxICsgMC4xOCAqIE1hdGguc2luKG5vdyAqIDAuMDA0KSk7CiAgICBoYWxvLnNjYWxlLnNldFNjYWxhcigxICsgMC4xMiAqIE1hdGguc2luKG5vdyAqIDAuMDAzKSk7CiAgICBmb3IgKGNvbnN0IHAgb2YgcGFydGljbGVzKSB7CiAgICAgIHAudCA9IChwLnQgKyBkdCAqIDAuMjYpICUgMTsKICAgICAgcC5tZXNoLnBvc2l0aW9uLmNvcHkoZmxvd0N1cnZlLmdldFBvaW50KHAudCkpOwogICAgICBwLm1lc2guc2NhbGUuc2V0U2NhbGFyKDAuNyArIDAuNSAqIE1hdGguc2luKHAudCAqIE1hdGguUEkpKTsKICAgICAgcC5tZXNoLm1hdGVyaWFsLm9wYWNpdHkgPSBmZiAqIE1hdGguc2luKHAudCAqIE1hdGguUEkpICogMC45NTsKICAgIH0KCiAgICByZW5kZXJlci5yZW5kZXIoc2NlbmUsIGNhbWVyYSk7CiAgfQogIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCdyZXNpemUnLCAoKSA9PiB7IGlmICh3aW5kb3cucnR1QWN0aXZlKSB3aW5kb3cucnR1UmVzaXplKCk7IH0pOwogIC8qIOWPquWcqOWNoeeJh+aJk+W8gOaXtui3kea4suafk+W+queOr++8m+WFs+mXreWQjuW9u+W6leWBnOaOiSBSQUbvvIzmiYvmnLrkuIrkuI3mjIHnu63ljaDnlKggR1BVL0NQVeOAgiAqLwogIHdpbmRvdy5ydHVTdGFydExvb3AgPSBmdW5jdGlvbiAoKSB7CiAgICBsb2FkTGF5ZXJUZXh0dXJlcygpOyAgICAgICAgICAgICAvLyDpppbmrKHmiZPlvIDmiY3or7fmsYLkupTlsYLnlLXot6/mnb/otLTlm74KICAgIGlmIChydHVSYWYpIHJldHVybjsKICAgIGNsb2NrLmdldERlbHRhKCk7ICAgICAgICAgICAgICAgLy8g5Lii5byD5YWz6Zet5pyf6Ze057Sv56ev55qE5pe26Ze077yM6YG/5YWN5oGi5aSN556s6Ze06Lez5binCiAgICB3aW5kb3cucnR1QWN0aXZlID0gdHJ1ZTsKICAgIGFuaW1hdGUoKTsKICB9Owp9Cg==
+/* =========================================================
+   RTU · Edge Computing — real five-layer PCB
+   Open: 15 components hover above, five copper layers spread
+   apart below (each showing its own EDA artwork). Scroll down
+   in the stage: layers stack into ONE board and components seat
+   on top; tap a layer to lift it out. Scroll up reverses it.
+   ========================================================= */
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const stage = document.getElementById('rtu-stage');
+if (stage) {
+  // pos = physical stack position, 0 = top layer, 4 = bottom layer
+  const LAYERS = [
+    { key: 'top',       en: '01  TOP LAYOUT',     zh: '01  顶层布局',  file: './assets/rtu/top-enh.webp',       pos: 0 },
+    { key: 'topcopper', en: '02  TOP COPPER',     zh: '02  顶层铜箔',  file: './assets/rtu/topcopper-enh.webp', pos: 1 },
+    { key: 'bottom',    en: '03  BOTTOM LAYER',   zh: '03  底层',      file: './assets/rtu/bottom-enh.webp',    pos: 4 },
+    { key: 'signal1',   en: '04  SIGNAL LAYER 1', zh: '04  信号层 1',  file: './assets/rtu/signal1-enh.webp',   pos: 2 },
+    { key: 'signal2',   en: '05  SIGNAL LAYER 2', zh: '05  信号层 2',  file: './assets/rtu/signal2-enh.webp',   pos: 3 },
+  ];
+
+  const scene = new THREE.Scene();
+  scene.background = null;                       // 透出浅色磨砂玻璃舞台
+  const W = () => Math.max(1, stage.clientWidth);
+  const H = () => Math.max(1, stage.clientHeight);
+
+  const camera = new THREE.PerspectiveCamera(45, W() / H(), 0.01, 30);
+  // 炸开时退远看全局；合拢时推近看板子细节（用户手动旋转后不再干预）
+  const camPose = function (a) {
+    const mobile = window.innerWidth <= 860;
+    const open = mobile ? { p:[0.40,1.75,4.7], t:[0.30,0.02,0] }
+                        : { p:[0.34,1.38,3.55], t:[0.30,0.00,0] };
+    // 手机上卡片收起标题后，镜头略微推近并下移视点，让整块 PCB 居中占满舞台。
+    const close = mobile
+      ? (window.__rtuFullView ? { p:[0.42,1.32,3.45], t:[0.40,-0.28,0] }
+                              : { p:[0.42,1.55,3.6],  t:[0.40,0.02,0] })
+      : { p:[0.30,1.10,2.75], t:[0.42,0.02,0] };
+    const q = Math.max(0, Math.min(1, a / 0.9));
+    const k = q < 0.5 ? 4*q*q*q : 1 - Math.pow(-2*q + 2, 3)/2;
+    return {
+      p: open.p.map((v, i) => v + (close.p[i] - v) * k),
+      t: open.t.map((v, i) => v + (close.t[i] - v) * k)
+    };
+  };
+  {
+    const h = camPose(0);
+    camera.position.set(...h.p);
+  }
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: window.matchMedia('(max-width:760px)').matches ? 'default' : 'high-performance' });
+  renderer.setClearAlpha(0);
+  renderer.setSize(W(), H());
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  stage.appendChild(renderer.domElement);
+
+  const controls = new OrbitControls(camera, renderer.domElement);
+  {
+    const h = camPose(0);
+    controls.target.set(...h.t);
+  }
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.07;
+  controls.minDistance = 1.6;
+  controls.maxDistance = 8;
+  controls.maxPolarAngle = Math.PI * 0.49;
+  controls.update();
+
+  scene.add(new THREE.AmbientLight(0xffffff, 0.78));
+  const key = new THREE.DirectionalLight(0xffffff, 1.45);
+  key.position.set(1.6, 2.8, 1.6); scene.add(key);
+  const fill = new THREE.DirectionalLight(0x9fc4ff, 0.42);
+  fill.position.set(-1.5, 1.4, -1.4); scene.add(fill);
+  const rim = new THREE.PointLight(0x7fd8b8, 0.5, 7);
+  rim.position.set(1.7, 1.1, 0); scene.add(rim);
+
+  /* ---------- five physical PCB layers ---------- */
+  const BOARD_W = 2.4, BOARD_D = 1.5, LAYER_T = 0.014;
+  const CLOSE_GAP = 0.019;              // 合拢时层间距（叠成一块厚板）
+  const CLOSED_TOP = 0.043;             // 合拢时最上层中心 y
+  const EXPLODE_TOP = 0.10, SPREAD = 0.25; // 炸开时最上层 y 与层间距
+  const TOP_Y = CLOSED_TOP + LAYER_T / 2;   // 零件落位的板面高度
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const ease = t => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+  function layerY(pos, a) {
+    const open = EXPLODE_TOP - pos * SPREAD;
+    const closed = CLOSED_TOP - pos * CLOSE_GAP;
+    return open + (closed - open) * a;
+  }
+
+  const rimMat = new THREE.MeshStandardMaterial({
+    color: 0xa9cbb9, roughness: 0.55, metalness: 0.05,
+    transparent: true, opacity: 0, depthWrite: true
+  });
+  const layerObjs = LAYERS.map(L => {
+    const face = new THREE.MeshStandardMaterial({
+      color: 0xeaf6f1, roughness: 0.5, metalness: 0.02,
+      transparent: true, opacity: 0, depthWrite: true
+    });
+    // BoxGeometry faces: +x -x +y -y +z -z  → 顶面(+y)放电路图
+    const mats = [rimMat, rimMat, face, rimMat, rimMat, rimMat];
+    const mesh = new THREE.Mesh(new THREE.BoxGeometry(BOARD_W, LAYER_T, BOARD_D), mats);
+    mesh.position.y = layerY(L.pos, 0);
+    scene.add(mesh);
+    return { L, mesh, face, tex: null };
+  });
+  // 每层各自贴自己的 EDA 图，炸开时即可逐层看清。
+  // 贴图只在卡片首次打开时下载，首屏不为没人看的 3D 卡浪费流量。
+  let texturesLoaded = false;
+  function loadLayerTextures() {
+    if (texturesLoaded) return;
+    texturesLoaded = true;
+    const loader = new THREE.TextureLoader();
+    LAYERS.forEach((l, i) => {
+      loader.load(l.file, t => {
+        t.colorSpace = THREE.SRGBColorSpace;
+        t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+        layerObjs[i].tex = t;
+        layerObjs[i].face.map = t;
+        layerObjs[i].face.color.setHex(0xffffff);
+        layerObjs[i].face.needsUpdate = true;
+        if (i === 0) { const b = document.getElementById('rtu-status'); if (b) b.textContent = 'LIVE 3D'; }
+      }, undefined, () => {});
+    });
+  }
+  window.rtuEnsureTextures = loadLayerTextures;
+
+  /* ---------- 15 components hover above, then seat on the top layer ---------- */
+  const chipMat = new THREE.MeshPhysicalMaterial({ color: 0x151a20, roughness: 0.34, metalness: 0.22, clearcoat: 0.35, clearcoatRoughness: 0.45 });
+  const chipTopMat = new THREE.MeshStandardMaterial({ color: 0x2b333c, roughness: 0.42, metalness: 0.28 });
+  const pinMat = new THREE.MeshStandardMaterial({ color: 0xd0ae4a, roughness: 0.26, metalness: 0.82 });
+  const metalMat = new THREE.MeshStandardMaterial({ color: 0xb4bfc9, roughness: 0.28, metalness: 0.85 });
+  const greenMat = new THREE.MeshStandardMaterial({ color: 0x1d6b3a, roughness: 0.68 });
+  const seatMat = new THREE.MeshStandardMaterial({ color: 0x123a26, roughness: 0.8, metalness: 0.04 });
+  const seatEdgeMat = new THREE.MeshStandardMaterial({ color: 0xb99a3f, roughness: 0.45, metalness: 0.55 });
+  // 每个 3D 零件下面压一块焊盘底座，盖住贴图里原有的 footprints，落位后才不会像浮在上面
+  function addSeat(g, w, d) {
+    const edge = new THREE.Mesh(new THREE.BoxGeometry(w + 0.046, 0.002, d + 0.046), seatEdgeMat);
+    edge.position.y = TOP_Y + 0.001; g.add(edge);
+    const pad = new THREE.Mesh(new THREE.BoxGeometry(w + 0.03, 0.004, d + 0.03), seatMat);
+    pad.position.y = TOP_Y + 0.003; g.add(pad);
+  }
+
+  let seed = 20261125;
+  function rnd() { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; }
+  const parts = [];
+  function addPart(group) {
+    const f = group.position.clone();
+    const idx = parts.length;
+    const col = idx % 6, row = Math.floor(idx / 6);
+    const ex = new THREE.Vector3(
+      -1.00 + col * 0.40 + (rnd() - 0.5) * 0.04,
+      0.48 + row * 0.16 + (rnd() - 0.5) * 0.03,
+      -0.50 + row * 0.46
+    );
+    const guideGeo = new THREE.BufferGeometry().setFromPoints([ex, f.clone().setY(TOP_Y + 0.02)]);
+    const guide = new THREE.Line(guideGeo, new THREE.LineDashedMaterial({
+      color: 0x8cb8a6, dashSize: 0.035, gapSize: 0.028, transparent: true, opacity: 0, depthWrite: false
+    }));
+    guide.computeLineDistances(); scene.add(guide);
+    parts.push({
+      group, final: f, explode: ex, guide,
+      delay: Math.min(1, Math.sqrt(f.x * f.x + f.z * f.z) / 1.15),
+      spinX: (rnd() - 0.5) * 1.6, spinY: (rnd() - 0.5) * 2.0,
+      arc: 0.10 + rnd() * 0.14, phase: rnd() * Math.PI * 2,
+    });
+    scene.add(group);
+  }
+  function makeChip(x, z, w, d, h) {
+    const g = new THREE.Group();
+    addSeat(g, w, d);
+    const body = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), chipMat);
+    body.position.y = TOP_Y + 0.006 + h / 2; g.add(body);
+    const top = new THREE.Mesh(new THREE.BoxGeometry(w * 0.86, 0.003, d * 0.86), chipTopMat);
+    top.position.y = TOP_Y + 0.008 + h; g.add(top);
+    const n = Math.max(3, Math.round(w / 0.055));
+    for (let i = 0; i < n; i++) {
+      const px = -w / 2 + (i + 0.5) * w / n;
+      for (const s of [-1, 1]) {
+        const pin = new THREE.Mesh(new THREE.BoxGeometry(w / n * 0.42, 0.006, 0.028), pinMat);
+        pin.position.set(px, TOP_Y + 0.006, s * (d / 2 + 0.012)); g.add(pin);
+      }
+    }
+    g.position.set(x, 0, z); addPart(g);
+  }
+  function makeHeader(x, z, rows, cols) {
+    const g = new THREE.Group();
+    addSeat(g, (cols - 1) * 0.072 + 0.03, (rows - 1) * 0.072 + 0.03);
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+      const pin = new THREE.Mesh(new THREE.CylinderGeometry(0.011, 0.011, 0.065, 8), pinMat);
+      pin.position.set(c * 0.072, TOP_Y + 0.033, r * 0.072); g.add(pin);
+    }
+    g.position.set(x, 0, z); addPart(g);
+  }
+  function makeTerminal(x, z, w) {
+    const g = new THREE.Group();
+    addSeat(g, w, 0.17);
+    const base = new THREE.Mesh(new THREE.BoxGeometry(w, 0.1, 0.17), greenMat);
+    base.position.y = TOP_Y + 0.006 + 0.05; g.add(base);
+    const n = Math.max(2, Math.floor(w / 0.1));
+    for (let i = 0; i < n; i++) {
+      const px = -w / 2 + (i + 0.5) * w / n;
+      const hole = new THREE.Mesh(new THREE.CylinderGeometry(0.026, 0.026, 0.012, 12),
+        new THREE.MeshStandardMaterial({ color: 0x0a0a0a }));
+      hole.position.set(px, TOP_Y + 0.110, 0); g.add(hole);
+      const screw = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.01, 12), metalMat);
+      screw.position.set(px, TOP_Y + 0.117, 0); g.add(screw);
+    }
+    g.position.set(x, 0, z); addPart(g);
+  }
+  function makeHeatsink(x, z) {
+    const g = new THREE.Group();
+    addSeat(g, 0.28, 0.28);
+    const base = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.02, 0.28), metalMat);
+    base.position.y = TOP_Y + 0.014; g.add(base);
+    for (let i = 0; i < 7; i++) {
+      const fin = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.11, 0.26), metalMat);
+      fin.position.set(-0.12 + i * 0.04, TOP_Y + 0.08, 0); g.add(fin);
+    }
+    g.position.set(x, 0, z); addPart(g);
+  }
+  function makeLED(x, z, color) {
+    const g = new THREE.Group();
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.015, 10, 10),
+      new THREE.MeshBasicMaterial({ color }));
+    m.position.y = TOP_Y + 0.012; g.add(m);
+    g.position.set(x, 0, z); addPart(g);
+  }
+  // 位置对齐 top.webp 里真实 footprints：中间主控、右侧四颗 QFP、上方电源、下方端子
+  makeChip(-0.06, -0.14, 0.26, 0.26, 0.052);
+  makeChip( 0.34,  0.16, 0.16, 0.16, 0.032);
+  makeChip( 0.54,  0.16, 0.16, 0.16, 0.032);
+  makeChip( 0.74,  0.16, 0.16, 0.16, 0.032);
+  makeChip( 0.94,  0.16, 0.15, 0.15, 0.030);
+  makeChip( 0.66, -0.42, 0.14, 0.14, 0.030);
+  makeChip(-0.62,  0.40, 0.18, 0.18, 0.034);
+  makeHeader(-1.00, -0.50, 2, 8);
+  makeHeader( 1.00, -0.42, 2, 6);
+  makeTerminal(-0.72, 0.50, 0.44);
+  makeTerminal(-0.10, 0.56, 0.34);
+  makeHeatsink( 0.24, 0.56);
+  [[-1.02,0.56,0x4ade80],[-0.95,0.62,0xf87171],[-0.88,0.56,0xfbbf24],
+   [0.98,0.30,0x4ade80],[1.04,0.30,0x60a5fa]].forEach(p => makeLED(p[0], p[1], p[2]));
+
+  /* ---------- edge node + centre + data flow ---------- */
+  const edgePos = new THREE.Vector3(-0.06, TOP_Y + 0.14, -0.14);
+  const edgeNode = new THREE.Mesh(new THREE.SphereGeometry(0.045, 16, 16),
+    new THREE.MeshBasicMaterial({ color: 0x2f9e7a, transparent: true, opacity: 0 }));
+  edgeNode.position.copy(edgePos); scene.add(edgeNode);
+  const halo = new THREE.Mesh(new THREE.RingGeometry(0.07, 0.095, 32),
+    new THREE.MeshBasicMaterial({ color: 0x2f9e7a, side: THREE.DoubleSide, transparent: true, opacity: 0 }));
+  halo.rotation.x = -Math.PI / 2; halo.position.set(edgePos.x, TOP_Y + 0.004, edgePos.z); scene.add(halo);
+
+  // 边缘网关：单台紧凑设备 + 天线直接插在机壳上，不再像悬空的服务器塔
+  const centre = new THREE.Group();
+  const gwBase = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.018, 0.34),
+    new THREE.MeshStandardMaterial({ color: 0x8fa59c, roughness: 0.6, metalness: 0.3, transparent: true, opacity: 0 }));
+  gwBase.position.y = 0.009; centre.add(gwBase);
+  const gwShell = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.11, 0.26),
+    new THREE.MeshStandardMaterial({ color: 0x27323c, roughness: 0.42, metalness: 0.42, transparent: true, opacity: 0 }));
+  gwShell.position.y = 0.075; centre.add(gwShell);
+  const gwTop = new THREE.Mesh(new THREE.BoxGeometry(0.30, 0.006, 0.22),
+    new THREE.MeshStandardMaterial({ color: 0x3c4a55, roughness: 0.5, metalness: 0.35, transparent: true, opacity: 0 }));
+  gwTop.position.y = 0.133; centre.add(gwTop);
+  for (let i = 0; i < 3; i++) {
+    const led = new THREE.Mesh(new THREE.SphereGeometry(0.009, 8, 8),
+      new THREE.MeshBasicMaterial({ color: i === 1 ? 0xd99b2b : 0x2f9e7a, transparent: true, opacity: 0 }));
+    led.position.set(-0.10 + i * 0.09, 0.076, 0.134); centre.add(led);
+  }
+  const antenna = new THREE.Mesh(new THREE.CylinderGeometry(0.005, 0.005, 0.32, 8),
+    new THREE.MeshStandardMaterial({ color: 0x9aa9b6, metalness: 0.65, transparent: true, opacity: 0 }));
+  antenna.position.set(-0.12, 0.30, -0.09); centre.add(antenna);
+  centre.position.set(1.56, 0.02, 0.08); scene.add(centre);
+
+  const flowCurve = new THREE.QuadraticBezierCurve3(
+    edgePos.clone(), new THREE.Vector3(0.80, 0.86, 0.02), new THREE.Vector3(1.56, 0.26, 0.08)
+  );
+  const pathMesh = new THREE.Mesh(
+    new THREE.TubeGeometry(flowCurve, 48, 0.005, 6, false),
+    new THREE.MeshBasicMaterial({ color: 0x2f9e7a, transparent: true, opacity: 0 })
+  );
+  scene.add(pathMesh);
+  const particles = [];
+  for (let i = 0; i < 9; i++) {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(0.02, 10, 10),
+      new THREE.MeshBasicMaterial({ color: 0x2f9e7a, transparent: true, opacity: 0 }));
+    scene.add(m); particles.push({ mesh: m, t: i / 9 });
+  }
+
+  /* ---------- assembly state: 弹簧阻尼跟随 ---------- */
+  let assembly = 0, targetAssembly = 0, assemblyVel = 0, focusLayer = -1, overScroll = 0, assemblyMarked = false, assemblyMarkedAt = 0;
+  window.rtuSetAssembly = function (v) { targetAssembly = clamp(v, 0, 1); };
+  window.rtuAssembly = function () { return assembly; };
+  window.rtuTarget = function () { return targetAssembly; };
+  window.rtuAssembled = function () { return assembly >= 0.90; };
+  window.rtuReset = function () { targetAssembly = 0; assembly = 0; assemblyVel = 0; focusLayer = -1; overScroll = 0; assemblyMarked = false; assemblyMarkedAt = 0; };
+  // 合成后点分层：把该层单独抬起展示（真正看到这一层）
+  window.rtuSetLayer = function (i) {
+    if (assembly < 0.90) return;
+    focusLayer = clamp(i, 0, LAYERS.length - 1);
+  };
+
+  controls.enableZoom = false; // 舞台滚轮专用于拆装，镜头由程序平滑控制；仍可拖拽旋转
+  stage.addEventListener('wheel', e => {
+    if (!window.rtuActive) return;
+    e.preventDefault(); e.stopPropagation();
+    // 板子拼好之后继续下滑：累积额外滚动量，够了就关闭整张卡
+    if (e.deltaY > 0 && targetAssembly >= 0.99 && assembly >= 0.90) {
+      // 板子拼好、提示切换后再滑才收起，避免一次连续手势直接把卡片带走
+      if (performance.now() - assemblyMarkedAt >= 320) {
+        overScroll += e.deltaY;
+        if (overScroll > 150 && window.rtuCloseRequest) window.rtuCloseRequest();
+      }
+      return;
+    }
+    if (e.deltaY < 0) overScroll = 0;
+    const step = clamp(Math.abs(e.deltaY) / 900, 0.02, 0.11);
+    targetAssembly = clamp(targetAssembly + (e.deltaY > 0 ? step : -step), 0, 1);
+  }, { passive: false, capture: true });
+
+  let touchY = null;
+  stage.addEventListener('touchstart', e => { touchY = e.touches[0] ? e.touches[0].clientY : null; }, { passive: true });
+  stage.addEventListener('touchmove', e => {
+    if (!window.rtuActive || touchY === null) return;
+    const t = e.touches[0]; if (!t) return;
+    const dy = t.clientY - touchY;
+    if (dy < 0) overScroll = 0;
+    // 拼好之后继续下滑：累积位移，够了就关闭整张卡
+    if (dy > 0 && targetAssembly >= 0.99 && assembly >= 0.90) {
+      e.preventDefault(); e.stopPropagation();
+      if (performance.now() - assemblyMarkedAt >= 320) {
+        overScroll += dy;
+        if (overScroll > 60 && window.rtuCloseRequest) window.rtuCloseRequest();
+      }
+      touchY = t.clientY;
+      return;
+    }
+    if (Math.abs(dy) > 4 && (dy < 0 || assembly < 0.99)) {
+      e.preventDefault(); e.stopPropagation();
+      targetAssembly = clamp(targetAssembly + dy / 320, 0, 1);
+      touchY = t.clientY;
+    }
+  }, { passive: false, capture: true });
+  stage.addEventListener('touchend', () => { touchY = null; }, { passive: true });
+
+  /* ---------- loop ---------- */
+  const clock = new THREE.Clock();
+  window.rtuActive = false;
+  window.rtuResize = function () {
+    camera.aspect = W() / H(); camera.updateProjectionMatrix();
+    renderer.setSize(W(), H());
+    if (!window.__rtuUserMoved) {
+      const h = camPose(assembly);
+      camera.position.set(...h.p); controls.target.set(...h.t); controls.update();
+    }
+  };
+  window.__rtuCam = { camera, controls, scene, renderer };
+  // 只在用户真正拖拽旋转时锁定镜头；装配用的滚轮不算
+  renderer.domElement.addEventListener('pointerdown', e => {
+    if (e.button === 0 || e.pointerType === 'touch') {
+      const dx = e.movementX || 0, dy = e.movementY || 0;
+      if (dx || dy) window.__rtuUserMoved = true;
+    }
+  });
+  renderer.domElement.addEventListener('pointermove', e => {
+    if (e.buttons === 1 && (e.movementX || e.movementY)) window.__rtuUserMoved = true;
+  });
+
+  // 手机端限制到约 30fps：省电降温，不降 DPR / 抗锯齿 / 纹理质量
+  const MOBILE_FRAME_GAP = window.matchMedia('(max-width:760px)').matches ? 32 : 0;
+  let lastDraw = 0;
+  let rtuRaf = 0;
+  function animate(ts) {
+    if (!window.rtuActive) { rtuRaf = 0; return; }
+    rtuRaf = requestAnimationFrame(animate);
+    if (MOBILE_FRAME_GAP && ts && ts - lastDraw < MOBILE_FRAME_GAP) return;
+    lastDraw = ts || performance.now();
+
+    const dt = Math.min(clock.getDelta(), 0.05);
+    const k = 46, c = 2 * Math.sqrt(k) * 0.92;
+    assemblyVel += ((targetAssembly - assembly) * k - assemblyVel * c) * dt;
+    assembly = clamp(assembly + assemblyVel * dt, 0, 1);
+    if ((assembly === 0 || assembly === 1) && Math.sign(targetAssembly - assembly) !== Math.sign(assemblyVel)) assemblyVel = 0;
+    if (!assemblyMarked && assembly >= 0.90) { assemblyMarked = true; assemblyMarkedAt = performance.now(); }
+    if (assembly < 0.86) assemblyMarked = false;
+    // 装配过程中镜头匀速跟随，用户手动拖动后不再干预
+    if (!window.__rtuUserMoved) {
+      const pose = camPose(assembly);
+      const lerp = Math.min(1, dt * 4);
+      camera.position.x += (pose.p[0] - camera.position.x) * lerp;
+      camera.position.y += (pose.p[1] - camera.position.y) * lerp;
+      camera.position.z += (pose.p[2] - camera.position.z) * lerp;
+      controls.target.x += (pose.t[0] - controls.target.x) * lerp;
+      controls.target.y += (pose.t[1] - controls.target.y) * lerp;
+      controls.target.z += (pose.t[2] - controls.target.z) * lerp;
+    }
+    controls.update();
+
+    const now = performance.now();
+    // 层叠动作：稍早于零件落位完成，合拢后是一张整板
+    const stackA = ease(clamp(assembly / 0.86, 0, 1));
+    const bf = ease(clamp(assembly / 0.22, 0, 1));
+    const focusOn = focusLayer >= 0 && assembly >= 0.90;
+    for (let i = 0; i < layerObjs.length; i++) {
+      const o = layerObjs[i];
+      let y = layerY(o.L.pos, stackA);
+      let op = 0.58 + 0.38 * bf;   // 炸开时也能看清每层电路图
+      if (focusOn) {
+        if (i === focusLayer) { y = 0.44; op = 1; }     // 抽出展示这一层
+        else op *= 0.26;                                // 其余层淡出作背景
+      }
+      o.mesh.position.y += (y - o.mesh.position.y) * Math.min(1, dt * 7);
+      o.face.opacity = op;
+      rimMat.opacity = 0; // 逐层由 face 控制
+    }
+    rimMat.opacity = 0.62 * bf;
+
+    const SPAN = 0.56;
+    for (const p of parts) {
+      const t = clamp((assembly - p.delay * 0.40) / SPAN, 0, 1);
+      const e = ease(t);
+      p.group.position.lerpVectors(p.explode, p.final, e);
+      const arc = Math.sin(Math.PI * t) * p.arc;
+      const settle = t > 0.82 ? Math.sin((t - 0.82) / 0.18 * Math.PI) * 0.012 : 0;
+      p.group.position.y += arc + settle;
+      p.group.rotation.x = p.spinX * Math.pow(1 - e, 1.4);
+      p.group.rotation.y = p.spinY * Math.pow(1 - e, 1.4) + (t > 0.8 ? Math.sin((t - 0.8) / 0.2 * Math.PI) * 0.06 : 0);
+      if (t < 1) p.group.position.y += Math.sin(now * 0.0016 + p.phase) * 0.014 * Math.pow(1 - e, 1.5);
+      p.guide.material.opacity = 0.30 * Math.sin(Math.PI * t) * (1 - bf * 0.4);
+    }
+
+    const ff = ease(clamp((assembly - 0.86) / 0.14, 0, 1));
+    edgeNode.material.opacity = 0.95 * ff;
+    halo.material.opacity = 0.5 * ff;
+    centre.children.forEach(c => { if (c.material) c.material.opacity = ff; });
+    pathMesh.material.opacity = 0.28 * ff;
+    edgeNode.scale.setScalar(1 + 0.18 * Math.sin(now * 0.004));
+    halo.scale.setScalar(1 + 0.12 * Math.sin(now * 0.003));
+    for (const p of particles) {
+      p.t = (p.t + dt * 0.26) % 1;
+      p.mesh.position.copy(flowCurve.getPoint(p.t));
+      p.mesh.scale.setScalar(0.7 + 0.5 * Math.sin(p.t * Math.PI));
+      p.mesh.material.opacity = ff * Math.sin(p.t * Math.PI) * 0.95;
+    }
+
+    renderer.render(scene, camera);
+  }
+  window.addEventListener('resize', () => { if (window.rtuActive) window.rtuResize(); });
+  /* 只在卡片打开时跑渲染循环；关闭后彻底停掉 RAF，手机上不持续占用 GPU/CPU。 */
+  window.rtuStartLoop = function () {
+    loadLayerTextures();             // 首次打开才请求五层电路板贴图
+    if (rtuRaf) return;
+    clock.getDelta();               // 丢弃关闭期间累积的时间，避免恢复瞬间跳帧
+    window.rtuActive = true;
+    animate();
+  };
+}
