@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zihan Wang — Systems that see &amp; decide</title>
+<meta name="description" content="ThermoSight: drone thermography that turns invisible dam seepage into georeferenced defect reports. The project, and the experience behind it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Back to top">
+    <span class="brand-mark">ZW</span>
+    <span class="brand-name">Zihan Wang</span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#project">Project</a>
+    <a href="#pipeline">How it works</a>
+    <a href="#experience">Experience</a>
+    <a href="#capabilities">Capabilities</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <div class="eyebrow reveal"><span class="dot"></span> COMPUTER VISION <span class="sep">×</span> EDGE SYSTEMS <span class="sep">/</span> 2026</div>
+      <h1 class="reveal">I build systems<br>that <em>see</em> —<br>and <em>decide</em>.</h1>
+      <p class="lede reveal"><strong>ThermoSight</strong> turns invisible dam seepage into a georeferenced defect report, then lets AI write the inspection note. This is the project — and the path that made it possible.</p>
+      <div class="hero-actions reveal">
+        <a href="#project" class="btn-solid">Explore the project <span aria-hidden="true">↓</span></a>
+        <a href="#experience" class="btn-quiet">Meet the builder <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-meta reveal">
+        <span>MSc Artificial Intelligence · XJTLU</span>
+        <span class="meta-sep"></span>
+        <span>Open to 2027 roles &amp; pilots</span>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="probe-card">
+        <div class="probe-stage" id="heroStage">
+          <img src="assets/images/thermal.webp" alt="Infrared frame of a dam slope with a cool seepage band">
+          <div class="crosshair" id="heroCrosshair" aria-hidden="true"><i></i></div>
+          <div class="readout" id="heroReadout" aria-hidden="true"><b>--.- °C</b><small>PALETTE-DERIVED</small></div>
+          <div class="scan-line" aria-hidden="true"></div>
+        </div>
+        <div class="probe-caption">
+          <span class="cap-tag"><i></i> LIVE PIXEL PROBE</span>
+          <span class="cap-copy">Move or click anywhere on the frame</span>
+          <span class="cap-icon" aria-hidden="true">⌖</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT -->
+  <section class="section" id="project">
+    <div class="section-head reveal">
+      <span class="num">01 <span>/</span> THE PROJECT</span>
+      <h2>A dam can look fine.<br><em>Its temperature says otherwise.</em></h2>
+      <p>In daylight the concrete looks intact. Under infrared, a cold seam reveals water moving behind the surface. ThermoSight turns that difference into something an engineer can act on.</p>
+    </div>
+
+    <div class="value-grid">
+      <article class="value-card reveal">
+        <span class="value-icon" aria-hidden="true">◉</span>
+        <h3>See</h3>
+        <p>A drone thermal frame makes the invisible visible — seepage and piping show up as cool zones against the surrounding concrete.</p>
+      </article>
+      <article class="value-card reveal">
+        <span class="value-icon" aria-hidden="true">⌖</span>
+        <h3>Locate</h3>
+        <p>Each cool region is boxed, measured, and tied to an RTK/EXIF coordinate. Crews navigate straight to the problem point — no guesswork.</p>
+      </article>
+      <article class="value-card reveal">
+        <span class="value-icon" aria-hidden="true">✦</span>
+        <h3>Decide</h3>
+        <p>Structured findings go to a language model that writes the inspection note a human would sign — reviewable, repeatable, fast.</p>
+      </article>
+    </div>
+
+    <!-- Interactive compare -->
+    <div class="compare-wrap reveal">
+      <div class="compare" id="compare">
+        <div class="compare-layer compare-base">
+          <img src="assets/images/visible.webp" alt="Visible-light photo of the dam slope">
+          <span class="image-chip">VISIBLE LIGHT</span>
+        </div>
+        <div class="compare-layer compare-overlay" id="compareOverlay">
+          <img src="assets/images/thermal.webp" alt="Infrared frame of the same dam slope">
+          <span class="image-chip image-chip-dark">INFRARED</span>
+        </div>
+        <div class="compare-divider" id="compareDivider" aria-hidden="true"></div>
+        <button class="compare-handle" id="compareHandle" role="slider" aria-label="Drag to compare visible light and infrared" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0"><span>‹ ›</span></button>
+      </div>
+      <div class="compare-foot">
+        <span><i></i> Drag the handle — same slope, two truths</span>
+        <span>Imagery anonymised from a real Hunan survey</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIPELINE -->
+  <section class="section section-tint" id="pipeline">
+    <div class="section-head reveal">
+      <span class="num">02 <span>/</span> HOW IT WORKS</span>
+      <h2>From a frame<br><em>to a decision.</em></h2>
+      <p>Four steps. Everything before the final report runs in the browser — the uploaded image never leaves the device.</p>
+    </div>
+
+    <div class="steps" id="steps">
+      <button class="step reveal" data-step="0" type="button" aria-expanded="false">
+        <span class="step-num">01</span>
+        <span class="step-icon" aria-hidden="true">⬡</span>
+        <h3>Ingest</h3>
+        <p>Upload a thermal frame — or use the anonymised demo data.</p>
+        <span class="step-more">JPG · PNG · WebP · HEIC</span>
+      </button>
+      <button class="step reveal" data-step="1" type="button" aria-expanded="false">
+        <span class="step-num">02</span>
+        <span class="step-icon" aria-hidden="true">≈</span>
+        <h3>Measure</h3>
+        <p>Read each pixel and invert the ironbow palette into an estimated temperature field.</p>
+        <span class="step-more">PALETTE-DERIVED °C</span>
+      </button>
+      <button class="step reveal" data-step="2" type="button" aria-expanded="false">
+        <span class="step-num">03</span>
+        <span class="step-icon" aria-hidden="true">▧</span>
+        <h3>Locate</h3>
+        <p>Flood-fill cold regions into labelled boxes; decode GPS locally into map links.</p>
+        <span class="step-more">NO UPLOAD · EXIF / HEIC GPS</span>
+      </button>
+      <button class="step reveal" data-step="3" type="button" aria-expanded="false">
+        <span class="step-num">04</span>
+        <span class="step-icon" aria-hidden="true">✦</span>
+        <h3>Report</h3>
+        <p>A language model turns the structured findings into an inspection note.</p>
+        <span class="step-more">LIVE AI · DEEPSEEK</span>
+      </button>
+    </div>
+    <p class="steps-note reveal">This is a transparent heuristic, not a trained detector and not raw radiometric data — findings are for engineer review.</p>
+  </section>
+
+  <!-- WHY / NUMBERS -->
+  <section class="section" id="impact">
+    <div class="impact-grid">
+      <div class="impact-copy reveal">
+        <span class="num">03 <span>/</span> WHY IT MATTERS</span>
+        <h2>Inspection is slow,<br><em>subjective, and visual.</em></h2>
+        <p>Thousands of reservoirs still rely on visual walks and human judgement. ThermoSight makes the invisible measurable and hands inspectors a report they can act on — the same pipeline generalises to wildfire hotspots, solar-farm faults and any surface where temperature tells a story.</p>
+        <a href="#contact" class="btn-quiet inline">Seeking a first pilot site <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="impact-stats reveal">
+        <div class="stat"><b data-count="0.5" data-decimals="1">0.0</b><span>°C thermal stability threshold</span></div>
+        <div class="stat"><b data-count="1">0</b><span>step · pixel → map coordinate</span></div>
+        <div class="stat"><b data-count="1">0</b><span>click · structured AI report</span></div>
+        <div class="stat"><b data-count="8">0</b><span>real roles behind the build</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-tint" id="experience">
+    <div class="section-head reveal">
+      <span class="num">04 <span>/</span> THE BUILDER</span>
+      <h2>Eight roles.<br><em>One through-line.</em></h2>
+      <p>I work where hardware meets intelligence — water, drones, vision and edge devices. Tap a role to see what it added to the toolchain.</p>
+    </div>
+
+    <div class="timeline" id="timeline">
+      <!-- rendered by js/ui/timeline.js -->
+    </div>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section class="section" id="capabilities">
+    <div class="section-head reveal">
+      <span class="num">05 <span>/</span> CAPABILITIES</span>
+      <h2>The stack<br><em>behind the story.</em></h2>
+      <p>Drawn from real coursework, jobs and field work — not a keyword list.</p>
+    </div>
+
+    <div class="cap-grid">
+      <div class="cap-col reveal">
+        <h3>Code</h3>
+        <div class="chips"><span>Python</span><span>Java</span><span>C++</span><span>PyTorch</span><span>YOLO</span><span>OpenCV</span><span>DeepSeek API</span><span>STM32</span><span>UI / UX</span></div>
+      </div>
+      <div class="cap-col reveal">
+        <h3>AI / ML</h3>
+        <div class="chips"><span>Computer vision</span><span>Logistic regression</span><span>Deep learning</span><span>Time-series</span><span>Data mining</span><span>Thermal palette inversion</span></div>
+      </div>
+      <div class="cap-col reveal">
+        <h3>Domain</h3>
+        <div class="chips"><span>Drone thermography</span><span>Dam seepage</span><span>RTK / EXIF geo</span><span>Edge RTU</span><span>Water tendering</span><span>Digital twins</span></div>
+      </div>
+      <div class="cap-col reveal">
+        <h3>Languages &amp; teaching</h3>
+        <div class="chips"><span>中文 · English</span><span>Technical translation</span><span>Simultaneous interpreting</span><span>TA · 5 classes / ~150 students</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="contact-inner reveal">
+      <span class="num">06 <span>/</span> CONTACT</span>
+      <h2>Have a problem<br><em>worth seeing clearly?</em></h2>
+      <p>I'm looking for a 2027 role or a first pilot site — and I'm happiest where an image, a sensor and a decision need to meet. If that sounds like your challenge, let's talk.</p>
+      <div class="contact-actions">
+        <a class="btn-solid" href="mailto:zihan.wang2604@student.xjtlu.edu.cn">Email me <span aria-hidden="true">↗</span></a>
+        <a class="btn-quiet" href="https://github.com/c00280203" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="contact-lines">
+        <a href="mailto:zihan.wang2604@student.xjtlu.edu.cn">zihan.wang2604@student.xjtlu.edu.cn</a>
+        <a href="mailto:zhw001128@gmail.com">zhw001128@gmail.com</a>
+        <a href="tel:+8618573996621">+86 185 7399 6621</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>ZIHAN WANG <span class="brand-thin">/ 2026</span></span>
+  <span>Suzhou, China · Built with AI · Imagery anonymised</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
